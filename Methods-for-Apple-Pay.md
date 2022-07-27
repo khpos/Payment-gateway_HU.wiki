@@ -9,7 +9,7 @@
 
 The diagram below indicates the progress of Apple Pay payment:
 
-[[img/hu_EN/applepay-at-shop-highlevel-en.png | height=850px]]
+[[img/hu_HU/applepay-at-shop-highlevel-en.png | height=850px]]
 
 The customer pays for his order on the e-shop. The merchant offers the customer the option to pay using Apple Pay payments, while obtaining the parameters for initialization by calling the operation `applepay/echo` (0).
 
