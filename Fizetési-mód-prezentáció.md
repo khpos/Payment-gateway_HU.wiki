@@ -4,14 +4,13 @@ Az Apple Pay & Google Pay tárcákhoz, saját logók és szabályok tartoznak.
 
 ## Fizetési kártyák (Visa, Mastercard)
 
-[[img/shared/mastercard/mastercard-logo.png | height=30px]]  [[img/shared/visa/visa-logo.png | height=30px
+[[img/shared/mastercard/mastercard-logo.png | height=30px]]  [[img/shared/visa/visa-logo.png | height=30px]]
 
 Az embléma csomagok az alábbi logókat tartalmazzák:
 * Mastercard
 * Maestro
 * Visa
 * Visa V Pay
-* 
 
 A két kártyatársaság más-más nevet használ a 3D Secure fizetés hitelesítési technológia megnevezésére, ezekhez külön logók tartoznak:
 * Mastercard Identity Check
