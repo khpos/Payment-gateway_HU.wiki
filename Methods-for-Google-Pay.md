@@ -9,7 +9,7 @@
 
 The diagram below indicates the process of Google Pay payments:
 
-[[img/hu_EN/googlepay-at-shop-highlevel-en.png | height=850px]]
+[[img/hu_HU/googlepay-at-shop-highlevel-en.png | height=850px]]
 
 The customer pays for his order on the e-shop. The merchant offers the customer the option to pay with Google Pay, while obtaining the parameters for initialization by calling the operation `googlepay/echo` (0).
 
