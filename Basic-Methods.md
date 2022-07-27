@@ -14,7 +14,7 @@
 
 The following diagram shows the course of payment by card at the gateway:
 
-[[img/hu_EN/card-at-bank-highlevel-en.png | height=850px]]
+[[img/hu_HU/card-at-bank-highlevel-en.png | height=850px]]
 
 The customer makes an order payment on the e-shop. After selecting the card payment, the e-shop initiates a payment at the payment gateway using the `payment/init` operation. In response the payment identification `payId` (1) is received. After payment initialization, the customer is redirected from the e-shop to the payment gateway using the `payment/process` (2) operation. 
 
