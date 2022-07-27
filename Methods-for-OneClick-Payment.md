@@ -9,7 +9,7 @@
 
 The following diagram shows the progress of a OneClick payment if the payment is made in the presence of the customer:
 
-[[img/hu_EN/oneclick-at-shop-highlevel-en.png | height=850px]]
+[[img/hu_HU/oneclick-at-shop-highlevel-en.png | height=850px]]
 
 The customer pays for his order on the e-shop. The merchant shows the customer the option to pay using Oneclick payments based on a previously created Oneclick template, and can optionally validate the template using the `oneclick/echo` (0) operation.
 
