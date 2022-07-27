@@ -1,0 +1,110 @@
+## Az eAPI hívásakor mindig 401 (Nem engedélyezett) HTTP-állapotot kapok
+
+Ezt az esetek többségében a helytelen aláírás okozza. A leggyakoribb hibák:
+
+– helytelen az aláírás kiszámításához használt karakterlánc, vagy hibás az aláírást kiszámoló algoritmus. További részletekért olvassa el az [integrációt és az API biztonságát](Integration-and-API-security) ismertető szakaszt.
+– helytelen titkos kulcsot használtak a kérés aláírásához (pl. Összekeveredtek az integrációs és az éles környezetben használt kulcsok).
+– 'payment/init' művelet során (pontosabban a 'closePayment' paraméterben) nem használható az alapesetben engedélyezett 'true', illetve 'false' érték – helyettük (php esetén) '1', illetve '0' használandó.
+
+
+
+## Milyen algoritmusra van szükség az aláírás létrehozásához és ellenőrzéséhez?
+
+Az aláírás létrehozásához és ellenőrzéséhez SHA-256 alapú algoritmust kell használni. Például Java-ban használja a „SHA256withRSA” algoritmust a `java.security.Signature` osztály inicializálásához, PHP-ban pedig az „OPENSSL_ALGO_SHA256” algoritmust az `openssl_sign()` és az `openssl_verify()` funkcióhoz.
+
+ [Példa Java-ban megvalósított titkosítási műveletre](https://github.com/khps/paymentgateway/blob/master/examples/eAPI%20v1.0/java/eAPI-v10-connector/src/main/java/cz/monetplus/mips/eapi/v10/service/CryptoServiceImpl.java)
+
+[Példa .NET keretrendszerben megvalósított titkosítási műveletre](https://github.com/khps/paymentgateway/blob/master/examples/eAPI%20v1.0/dotNET/KhpsGatewayExampleSnippet.cs)
+
+## Hány tétel adható hozzá a kosárhoz?
+
+Az v1.0 eAPI használatakor minimum egy tételt (pl. „egyenlegfeltöltés”) hozzá kell adni a kosárhoz, és a hozzáadott tételek száma maximum kettő lehet (pl. „mobiltelefon” és „szállítási költségek”). A későbbi verziók be fognak vezetni egy többféle lehetőséget kínáló új kosarat. 
+
+## A payment/init művelet meghívásakor 900-as válaszkódot kapok
+
+Ügyeljen arra, hogy a kosárban lévő tételek helyes formátumban legyenek megadva. A fizetőoldal egy listát vár a 'cart' (kosár) paraméterhez rendelt tételekről, vagyis a tételeket abban az esetben is `[` és `]` közé kell tenni, ha csak egyetlen tétel van a kosárban.
+
+Helyes formátum: 
+```
+"cart":[ { "name":"Reservation", "quantity":1, "amount":10000 } ]
+```
+
+Helytelen formátum: 
+```
+"cart": { "name":"Reservation", "quantity":1, "amount":10000 }
+```
+
+
+## Hogyan kell betölteni a PEM-formátumú nyilvános kulcsot?
+
+A fizetőoldal nyilvános kulcsa szöveges PEM-formátumban kerül kiosztásra. Az inicializálást a következő példakódokkal végezheti el:
+
+### JAVA
+
+```
+String publicKeyFileName = "test.pub";
+String content = FileUtils.readFileToString(new File(publicKeyFileName));
+content = StringUtils.remove(content, "-----BEGIN PUBLIC KEY-----");
+content = StringUtils.remove(content, "-----END PUBLIC KEY-----");
+X509EncodedKeySpec keySpec = new X509EncodedKeySpec(Base64.decodeBase64(content));
+KeyFactory keyFactory = KeyFactory.getInstance("RSA");
+PublicKey publicKey = keyFactory.generatePublic(keySpec);
+```
+
+### PHP
+
+```
+$publicKeyFileName = "test.pub";
+$fp = fopen ($publicKeyFileName, "r" );
+if (! $fp) {
+    throw new Exception ( "Public key " . $publicKeyFileName . " not found" );
+}
+$content = fread ($fp, filesize ( $publicKeyFileName ) );
+fclose ( $fp );
+$publicKey = openssl_get_publickey ( $content );
+```
+
+### .NET
+
+
+Example of sign() and verify() operations [in this snippet](https://github.com/khps/paymentgateway/blob/master/examples/eAPI%20v1.0/dotNET/KhpsGatewayExampleSnippet.cs).
+
+## A fizetés/feldolgozás hívás „404 Nem található” HTTP-állapottal tér vissza
+
+A [`payment/process`](Basic-Methods#payment-process-operation) művelet meghívása a `GET` metódussal történik. Ügyeljen arra, hogy az URL-cím utolsó része – a `signature` (aláírás) paraméter – ez legyen: „URL encoded”. A fizetőoldalnak küldött aláírás base64 kódolású formában kerül továbbításra, ezért `/` karaktert is tartalmazhat. A fizetőoldal nem fogad el helytelenül formázott kérést (mivel nem tudja betölteni az `aláírás` értékét).
+
+## Milyen időzónát használjak a dttm paraméterben?
+Használja a [`CET/CEST` időzónát](API-Integration#dttm-validation). A fizetőoldal által küldött válaszok is ugyanezeket a beállításokat használják. Ennek az a fő előnye a kereskedő számára, hogy leegyszerűsíti az elküldött kérések nyomon követését. A paraméter elsősorban az aláírások kiszámításához használatos.
+
+## Milyen kódolás alkalmazandó a JSON kérésekben?
+Az eAPI hívásokban szereplő JSON kérésekben UTF-8 kódolást kell használni.
+
+## SSL hiba miatt sikertelen a fizetés konfigurálása
+Lehetséges, hogy nem támogatott/régi OpenSSL verziót, esetleg SSL v2/v3, TLS v1.0, illetve TLS v1.1 titkosítási protokollt használ. Ha a rendszer SSL hibát jelez, javasoljuk, hogy frissítsen egy TLS v1.2 protokollt támogató OpenSSL verzióra.
+```
+reason: error:14077410:SSL routines:SSL23 _GET_SERVER_HELLO:sslv3 alert handshake failure
+```
+
+## A fizetés konfigurálása sikertelen egy, az API-val folytatott kommunikációban használt nem megbízható tanúsítvány miatt.
+
+A kereskedő kiszolgálója – az a rendszer, amelyen a kereskedő webáruháza fut – a következő URL-címen keresztül kommunikál az eAPI-val: `https://api.khpos.hu`. Ezt a webhelyet HTTPS protokoll védi. Az integrációhoz a kereskedőnek mindössze a fizetőoldal címét kell megadnia a webáruház oldalon, azonban az alkalmazott technológiától függően (például Java használata esetén), további konfigurálás is szükséges, ami a `https://api.khpos.hu` részére kiadott tanúsítványok úgynevezett *truststore* fájlhoz adásával végezhető el. A webáruház oldalon ez biztosítja, hogy a `https://api.khpos.hu` kiszolgálóval létrehozandó biztonságos kapcsolat kiépítése során a webáruház megbízhatónak tekintse a kiszolgálót. Az, hogy a megbízható tanúsítványok hogyan vannak implementálva, a harmadik fél alkalmazásának programozójától függ. Javasoljuk, hogy biztonsági okokból ezt az integrációt használják.
+A `https://api.khpos.hu` részére létrehozott tanúsítványok csak korlátozott időre szólnak. A tanúsítványok érvényességét és cseréjét a következő, _Tanúsítványcsere_ című szakasz ismerteti.
+
+Amennyiben kapcsolódási probléma merülne fel a `https://api.khpos.hu` kiszolgálóval, le kell tölteni egy új tanúsítványt a [https://api.khpos.hu](https://api.khpos.hu/api) webhelyről az új tanúsítvány aláírásához használt összes CA tanúsítvánnyal együtt. Ezt a CA tanúsítványokat is tartalmazó új tanúsítványt azután hozzá kell adni a truststore fájlhoz (például Java).
+ 
+A tanúsítvány vagy tanúsítványok truststore fájlhoz adására vonatkozó követelményt a kereskedő webáruházát futtató rendszerek konkrét konfigurációja határozza meg. Előfordulhat, hogy a kereskedő webáruházát futtató rendszer – Java technológia alkalmazása esetén – azt az alapértelmezett *cacerts* fájlt használja erre a célra, amelyben a Java csomag telepítése során a gyökértanúsítványokat eltárolta. Ebben az esetben elképzelhető, hogy semmilyen módosításra nincs szükség (a `https://api.khpos.hu`új tanúsítványa már alá van írva a hitelesítésszolgáltató tanúsítványa segítségével, amelyet a *cacerts* fájlban korábban elmentett gyökértanúsítvánnyal írtak alá. A `https://api.khpos.hu részére kiadott eredeti és új tanúsítvány esetében is ugyanaz lesz a gyökértanúsítvány). Mindehhez azonban szükséges, hogy frissített JAVA csomag legyen telepítve, amely tartalmazza az aktuálisan érvényes CA tanúsítványokat.
+
+
+### Tanúsítványcsere [https://api.khpos.hu](https://api.khpos.hu/api)
+
+Ez azon ügyfelek számára fontos, akik beállították a megbízható tanúsítványok ellenőrzését a [https://api.khpos.hu](https://api.khpos.hu/api) webhelyen.
+
+A kiszolgáló tanúsítványának érvényessége 2023. június 22-án, hétfőn lejár. Egy hónappal e dátum előtt közzétesszük a kiszolgálótanúsítvány cseréjének határidejét. Felhívjuk a figyelmét, hogy az új tanúsítványokkal együtt az összes felső szintű CA tanúsítvány is cserére kerül.
+
+Az aktuálisan érvényes tanúsítvány megtalálható a [https://api.khpos.hu](https://api.khpos.hu/api) webhelyen.
+
+
+
+
+## A generált kulcsot nem lehet letölteni Safari böngészővel
+A Safari régebbi verziói nem töltik le automatikusan a [kulcsgeneráló alkalmazás](https://pay.khpos.hu/keygen/) segítségével létrehozott kulcsokat, és a kulcs csak a böngészőben jelenik meg. Amennyiben nem tudja a Safarit újabb verzióra frissíteni, javasoljuk, hogy manuálisan tárolja a kulcsot a ⌘+S billentyűkombináció segítségével.
