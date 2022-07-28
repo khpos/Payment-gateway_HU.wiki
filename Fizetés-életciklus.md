@@ -20,7 +20,7 @@ A tranzakció életciklusa <a name="trx-life-cycle">&nbsp;</a>
 **2) Fizetés folyamatban / Payment in progress** – a státusz miután a vevő átirányításra került a payment gateway-re / fizetőoldalra. A háttérben számos fizetési lépés zajlik, ezek azonban rejtve maradnak a kereskedők előtt, mivel őket kizárólag az eredmény érdekli. Az eredmény a következő lehet: 
 
 - [3) Fizetés törölve / Payment cancelled](Fizetés-életciklus/Payment-lifecycle#payment-cancelled-state) – a vevő a payment gateway-en / fizetőoldalon törölte a fizetést;
-- [6) Fizetés visszautasítva / Payment denied](Fizetés-életciklus/Payment-lifecycle#payment-denied-state) – a tranzakciót a bank visszautasította például: fedezet hiányában, a 3D biztonsági kód megerősítésének elmaradása miatt, vagy más okból a fizetési folyamat megszakadt, (például, mert a vevő bezárta a böngészőt); 
+- [6) Fizetés visszautasítva / Payment denied](Fizetés-életciklus#payment-denied-state) – a tranzakciót a bank visszautasította például: fedezet hiányában, a 3D biztonsági kód megerősítésének elmaradása miatt, vagy más okból a fizetési folyamat megszakadt, (például, mert a vevő bezárta a böngészőt); 
 - [4) Fizetés megerősítve / Payment confirmed](Fizetés-életciklus/Payment-lifecycle#payment-confirmed-state) –  sikeres fizetés, a tranzakció várakozik, amíg a kereskedő beküldi (Waiting for settlement státuszra állítással) a este elszámolandó tételek közé.a. A sikeres fizetések akkor kerülnek ilyen státuszba, ha az elszámolandó tételek közé bekerülés nem automatikus.;
 - [7) Elszámolásra vár / Waiting for settlement](Fizetés-életciklus/Payment-lifecycle#waiting-for-settlement-state) – a fizetés megtörtént, és automatikusan bekerül az este elszámolandó tételek közé.
 
