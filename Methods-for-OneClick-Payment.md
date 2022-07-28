@@ -90,7 +90,7 @@ The operation detects the status of the OneClick template. It is recommended to 
 Return values relevant for the `oneclick/echo` operation (codes 700-750) are listed [in the return code list](API-Integration#operation-return-code).
 
 
-In response to the `oneclick/echo` call the payment gateway may return an extension [Card data for OneClick Payment](Card-data-for-OneClick-Payment).
+In response to the `oneclick/echo` call the payment gateway may return an extension [Card data for OneClick Payment](Adatok-Oneclick-fizetéshez).
 
 --------
 ### <i class="icon-refresh"></i>`oneclick/init` method <a name="oneclick-init-operation">&nbsp;</a>
