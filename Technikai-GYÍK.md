@@ -12,9 +12,9 @@ Ezt az esetek többségében a helytelen aláírás okozza. A leggyakoribb hibá
 
 Az aláírás létrehozásához és ellenőrzéséhez SHA-256 alapú algoritmust kell használni. Például Java-ban használja a „SHA256withRSA” algoritmust a `java.security.Signature` osztály inicializálásához, PHP-ban pedig az „OPENSSL_ALGO_SHA256” algoritmust az `openssl_sign()` és az `openssl_verify()` funkcióhoz.
 
- [Példa Java-ban megvalósított titkosítási műveletre](https://github.com/khps/paymentgateway/blob/master/examples/eAPI%20v1.0/java/eAPI-v10-connector/src/main/java/cz/monetplus/mips/eapi/v10/service/CryptoServiceImpl.java)
+ [Példa Java-ban megvalósított titkosítási műveletre](https://github.com/khpos/Payment-gateway_HU/blob/master/examples/eAPI%20v1.0/java/eAPI-v10-connector/src/main/java/cz/monetplus/mips/eapi/v10/service/CryptoServiceImpl.java)
 
-[Példa .NET keretrendszerben megvalósított titkosítási műveletre](https://github.com/khps/paymentgateway/blob/master/examples/eAPI%20v1.0/dotNET/KhpsGatewayExampleSnippet.cs)
+[Példa .NET keretrendszerben megvalósított titkosítási műveletre](https://github.com/khpos/Payment-gateway_HU/blob/master/examples/eAPI%20v1.0/dotNET/KhpsGatewayExampleSnippet.cs)
 
 ## Hány tétel adható hozzá a kosárhoz?
 
