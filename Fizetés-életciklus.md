@@ -15,7 +15,7 @@ A tranzakció életciklusa <a name="trx-life-cycle">&nbsp;</a>
 
 [[img/hu_HU/state-transitions-hu.png | height=662px]]
 
-**1) Fizetés kezdeményezése / Payment initiated** – ez a tranzakció kezdeti státusza a [`payment/init`](Basic-Methods#payment-init-operation) fizetési mód meghívását követően. Amennyiben a payment/init sikeres, a vevőnek várnia kell, amíg átirányítják a webshop oldaláról a fizetőoldalra / payment gateway-re. Amennyiben a tranzakció kezdeményezése sikertelen, például azért, mert a vevő helytelen adatokat adott meg, vagy a kereskedő nem jogosult ilyen művelet végrehajtására, a fizetési igény [6) Fizetés visszautasítva / Payment denied](Fizetés-életciklus/Payment-lifecycle#payment-denied-state) fizetés elutasítva státuszúvá változik.
+**1) Fizetés kezdeményezése / Payment initiated** – ez a tranzakció kezdeti státusza a [`payment/init`](Basic-Methods#payment-init-operation) fizetési mód meghívását követően. Amennyiben a payment/init sikeres, a vevőnek várnia kell, amíg átirányítják a webshop oldaláról a fizetőoldalra / payment gateway-re. Amennyiben a tranzakció kezdeményezése sikertelen, például azért, mert a vevő helytelen adatokat adott meg, vagy a kereskedő nem jogosult ilyen művelet végrehajtására, a fizetési igény [6) Fizetés visszautasítva / Payment denied](Fizetés-életciklus#payment-denied-state) fizetés elutasítva státuszúvá változik.
 
 **2) Fizetés folyamatban / Payment in progress** – a státusz miután a vevő átirányításra került a payment gateway-re / fizetőoldalra. A háttérben számos fizetési lépés zajlik, ezek azonban rejtve maradnak a kereskedők előtt, mivel őket kizárólag az eredmény érdekli. Az eredmény a következő lehet: 
 
