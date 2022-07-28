@@ -7,7 +7,7 @@ A fizetőoldal ismeri azt a *nyilvános kulcsot*, amelynek segítségével ellen
 [[img/hu_HU/keys-concept-hu.png | height=718px]]
 
 
-**Tesztkulcs létrehozása** A tesztkulcs létrehozásához használható eszközök itt érhetőek el:  [Kulcsgenerálás a Teszt környezethez](https://sandbox.khpos.hu/keygen). A kereskedő letölti saját weboldalára a kulcslétrehozó programot tartalmazó JavaScript alkalmazást. A kulcs generáló program végrehajtja a következő lépéseket:
+**Tesztkulcs létrehozása** A tesztkulcs létrehozásához használható eszközök itt érhetőek el: [Kulcsgenerálás a Teszt környezethez](https://sandbox.khpos.hu/keygen). A kereskedő letölti saját weboldalára a kulcslétrehozó programot tartalmazó JavaScript alkalmazást. A kulcs generáló program végrehajtja a következő lépéseket:
 
  1. Kéri a felhasználót, hogy adja meg a merchantID / kereskedő azonosítót és a regisztrált e-mail címet;
  2. A payment gateway-en / fizető oldalon ellenőrzi, hogy regisztrálva van-e a kereskedő, és milyen szakaszban van a regisztrációja;
@@ -20,7 +20,7 @@ A fizetőoldal ismeri azt a *nyilvános kulcsot*, amelynek segítségével ellen
 
 > **Integrációs környezet (teszteléshez)**
 >
-> A webshop tesztelése és a fizetőoldal eAPI-be való integrálása érdekében a kereskedő a `https://[api.sandbox.khpos.hu](http://api.sandbox.khpos.hu/)`` webhelyen elérhető integrációs környezet (az ún. Sandbox) használatával történik.
+> A webshop tesztelése és a fizetőoldal eAPI-be való integrálása érdekében a kereskedő a `https://[api.sandbox.khpos.hu](http://api.sandbox.khpos.hu/)` webhelyen elérhető integrációs környezet (az ún. Sandbox) használatával történik.
 >
 > A 3DS hitelesítés és fizetés engedélyezés feldolgozása szimulátor segítségével történik, továbbá a fizetőoldal más funkcionalitásai, ezen belül az eAPI és a felhasználói felület is ugyanolyanok, mint az éles környezetben. A kereskedő tesztelheti a webshopból a fizetőoldalra való átirányítást és fordítva (paraméterek cseréje), továbbá ellenőrizheti a fizetőoldal felhasználói felületét – a kereskedő, elérhetőségi adatait, a bevásárló kosár tartalmát.
 
