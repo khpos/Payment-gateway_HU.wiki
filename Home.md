@@ -1,6 +1,6 @@
 ## Üdvözöljük a K&H Pénzforgalmi Szolgáltató új online fizetőoldalán!
 
-:arrow_right:  _Please use the navigation on the right_ 
+:arrow_right:  _Kérjük a jobb oldali tartalomjegyzéket használja navigációhoz_
 _ 
 
 A K&H Pénzforgalmi Szolgáltató új online fizetési megoldást vezet be, amely jelentősen kibővíti az Ön webáruházában vagy mobilalkalmazásában, az ügyfelek fizetési tranzakcióinak kényelmes lebonyolítására vonatkozó lehetőségeket . 
