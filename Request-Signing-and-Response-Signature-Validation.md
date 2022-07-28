@@ -1,4 +1,4 @@
-The security and trustworthiness of the communication between the merchant and the gateway is guaranteed by the signing of the calls (and responses) using the keys. The description of the process for obtaining the required keys can be found on the page [Integration and API security](Integration-and-API-security). 
+The security and trustworthiness of the communication between the merchant and the gateway is guaranteed by the signing of the calls (and responses) using the keys. The description of the process for obtaining the required keys can be found on the page [Integration and API security](Integráció-és-biztonság). 
 
 [Signing requests by the merchant](Request-Signing-and-Response-Signature-Validation#request-signing) is mandatory, [verification of the signatures](Request-Signing-and-Response-Signature-Validation#response-verification) of the payment gateway responses is recommended. 
 
