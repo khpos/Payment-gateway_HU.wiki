@@ -67,7 +67,7 @@ $publicKey = openssl_get_publickey ( $content );
 ### .NET
 
 
-Example of sign() and verify() operations [in this snippet](https://github.com/khps/paymentgateway/blob/master/examples/eAPI%20v1.0/dotNET/KhpsGatewayExampleSnippet.cs).
+Example of sign() and verify() operations [in this snippet](https://github.com/khpos/Payment-gateway_HU/blob/master/examples/eAPI%20v1.0/dotNET/KhpsGatewayExampleSnippet.cs).
 
 ## A fizetés/feldolgozás hívás „404 Nem található” HTTP-állapottal tér vissza
 
