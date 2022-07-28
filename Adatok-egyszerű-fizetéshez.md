@@ -1,4 +1,4 @@
-Ez a [bővítmény](Bővítmény-koncepció/Extensions-concept) az engedélyezett (authorizált)  fizetési tranzakciókhoz kapcsolódóan a [`payment/status`](Basic-Methods#payment-status-operation) az eredményen kívül további információkat is küld a kereskedőnek. A fizetési tranzakció sikeres engedélyezése után a bővítmény megküldi a részben kitakart kártyaszámot és a lejárati dátumot.
+Ez a [bővítmény](Bővítmény-koncepció) az engedélyezett (authorizált)  fizetési tranzakciókhoz kapcsolódóan a [`payment/status`](Basic-Methods#payment-status-operation) az eredményen kívül további információkat is küld a kereskedőnek. A fizetési tranzakció sikeres engedélyezése után a bővítmény megküldi a részben kitakart kártyaszámot és a lejárati dátumot.
 
 Ez a bővítmény nem része az alapcsomagnak. Amennyiben aktiválni szeretné ezt a bővítményt a kereskedői számlájához, kérjük, küldjön e-mailt a [saleskhpos@kh.hu](mailto:saleskhpos@kh.hu) vagy a [khpos@kh.hu](mailto:khpos@kh.hu) címre. 
 
