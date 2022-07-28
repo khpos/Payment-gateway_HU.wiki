@@ -2,7 +2,7 @@
 
 Ezt az esetek többségében a helytelen aláírás okozza. A leggyakoribb hibák:
 
-– helytelen az aláírás kiszámításához használt karakterlánc, vagy hibás az aláírást kiszámoló algoritmus. További részletekért olvassa el az [integrációt és az API biztonságát](Integration-and-API-security) ismertető szakaszt.
+– helytelen az aláírás kiszámításához használt karakterlánc, vagy hibás az aláírást kiszámoló algoritmus. További részletekért olvassa el az [integrációt és az API biztonságát](Integráció-és-biztonság) ismertető szakaszt.
 – helytelen titkos kulcsot használtak a kérés aláírásához (pl. Összekeveredtek az integrációs és az éles környezetben használt kulcsok).
 – 'payment/init' művelet során (pontosabban a 'closePayment' paraméterben) nem használható az alapesetben engedélyezett 'true', illetve 'false' érték – helyettük (php esetén) '1', illetve '0' használandó.
 
