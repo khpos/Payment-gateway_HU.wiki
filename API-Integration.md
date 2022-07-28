@@ -6,7 +6,7 @@ Migration to the production environment (after approval of the solution by the b
 
 > **Authorisation restrictions in the integration environment**
 > 
-> In order to avoid unintentional confusion between the integration and production environment, successful payment authorization in the integration environment is limited to [Test cards and credentials](Test-cards-and-credentials). In the integration environment, payment authorisation is performed against the simulator, real "live" payment cards cannot be used. The payment rejection simulation in the authorisation, according to the CVC code, remains unchanged.
+> In order to avoid unintentional confusion between the integration and production environment, successful payment authorization in the integration environment is limited to [Test cards and credentials](Teszt-kártyák-és-hitelesítési-adatok). In the integration environment, payment authorisation is performed against the simulator, real "live" payment cards cannot be used. The payment rejection simulation in the authorisation, according to the CVC code, remains unchanged.
 > 
 > This restriction minimises any potential damage caused in the event that the "live e-shop" accidentally switches from the production environment back to integration. 
 
