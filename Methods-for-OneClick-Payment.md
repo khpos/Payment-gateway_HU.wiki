@@ -34,7 +34,7 @@ The parameters in **bold** are mandatory for calls.
 
 ```POST https://api.khpos.hu/api/v1.0/oneclick/echo```
 
-The operation detects the status of the OneClick template. It is recommended to use the template status check before offering OneClick payment in the cart or when viewing saved cards in the customer account ([more information in the general description of OneClick payment](OneClick-payment#oneclick-checking-template-status)). Use this operation to check the status of the template, do not call the status of the initial OneClick payment.
+The operation detects the status of the OneClick template. It is recommended to use the template status check before offering OneClick payment in the cart or when viewing saved cards in the customer account ([more information in the general description of OneClick payment](OneClick-fizetés#oneclick-checking-template-status)). Use this operation to check the status of the template, do not call the status of the initial OneClick payment.
 
 | Item | Type | Description
 |---|---|---
