@@ -17,7 +17,7 @@ Az Apple Pay a böngészőben (csak a Safarin a Mac OS, iOS, iPadOS rendszereken
  
 ## Apple Pay tranzakciók kezelése a K&H Pénzforgalmi szogáltató payment gateway / vPOS-által
  
-Az Apple Pay fizetés - az ügyfél beavatkozásától eltekintve - minden szempontból szabályos kártyás fizetésnek minősül. A fizetés engedélyezések, és az olyan műveletek, mint a [manuális tranzakció lezárás](Basic-Methods#payment-close-operation), [Részfizetések kezelése](Részfizetések-kezelése/Collecting-partial-card-payment) és [visszatérítések végrehajtása] (Basic-Methods#payment-refund-operation) megegyeznek a szokásos kártyás tranzakciókkal.
+Az Apple Pay fizetés - az ügyfél beavatkozásától eltekintve - minden szempontból szabályos kártyás fizetésnek minősül. A fizetés engedélyezések, és az olyan műveletek, mint a [manuális tranzakció lezárás](Basic-Methods#payment-close-operation), [Részfizetések kezelése](Részfizetések-kezelése) és [visszatérítések végrehajtása] (Basic-Methods#payment-refund-operation) megegyeznek a szokásos kártyás tranzakciókkal.
  
 ## Apple Pay vagy OneClick
  
@@ -43,7 +43,7 @@ Az Apple Pay fizetéseket Face ID, Touch ID vagy Apple Watch segítségével hit
 ### Ellenőrzés iOS / Android mobilalkalmazásokban és az SDK használata
 
 A natív mobilalkalmazásokban történő Apple Pay fizetésekhez az EMV platformon globálisan technikailag szabványosított mobil SDK-t kell használni. Ez az SDK technikai adatokat gyűjt a felhasználó eszközéről (a kártyakibocsátó kockázatelemzéséhez).
-Az SDK nincs payment gateway-hez / vPOShoz kötve, így bármilyen EMC által tanúsított SDK-t használhat. Szolgáltatóik listáját a következő helyen találja [egy listában](https://www.emvco.com/approved-registered/approved-products/?action=search_products&px_search=&emvco_product_3dsecure%5B%5D=3ds-sdk-products). K&H Pénzforgalmi szolgáltató a NetCetera mobil SDK-jával működik együtt - ha érdekli, kérjük, vegye fel a kapcsolatot emailben a [saleskhpos@kh.hu](mailto:saleskhpos@kh.hu), vagy [khpos@kh.hu](mailto:khpos@kh.hu) címen. Az SDK illesztésével kapcsolaban [az Apple Pay technikal leírása ad útmutatást](Methods-for-Apple-Pay). 
+Az SDK nincs payment gateway-hez / vPOShoz kötve, így bármilyen EMC által tanúsított SDK-t használhat. Szolgáltatóik listáját a következő helyen találja [egy listában](https://www.emvco.com/approved-registered/approved-products/?action=search_products&px_search=&emvco_product_3dsecure%5B%5D=3ds-sdk-products). K&H Pénzforgalmi szolgáltató a NetCetera mobil SDK-jával működik együtt - ha érdekli, kérjük, vegye fel a kapcsolatot emailben a saleskhpos@kh.hu, vagy khpos@kh.hu címen. Az SDK illesztésével kapcsolaban [az Apple Pay technikal leírása ad útmutatást](Methods-for-Apple-Pay). 
 
 ## Megvalósítás - A kereskedő regisztrációja az Apple Pay-be
  
