@@ -6,8 +6,8 @@ A bővítmények nem külön API műveletek, hanem átlátható módon, a már m
 
 ### Jelenleg elérhető bővítmények / Currently available extensions
 
-[Dátum és idő adatok az autorizációhoz / Exact date and time of transaction authorization](Dátum-és-idő-adatok-az-autorizációhoz)
+[Dátum és idő adatok az autorizációhoz](Dátum-és-idő-adatok-az-autorizációhoz)
 
-[Adatok Oneclick fizetéshez / Card data for OneClick Payment](Adatok-Oneclick-fizetéshez)
+[Adatok Oneclick fizetéshez](Adatok-Oneclick-fizetéshez)
 
-[Adatok egyszerű fizetéshez / Card data for Basic Payment](Adatok-egyszerű-fizetéshez)
+[Adatok egyszerű fizetéshez](Adatok-egyszerű-fizetéshez)
