@@ -2,7 +2,7 @@ A fizető oldalon történő fizetés a K&H payment gateway-en / fizető oldalon
 
 ## Fizetési módok
 
-A payment gatewayhez történő átirányítás után az ügyfél fizethet bankkártyával (megadva annak adatait – kártyaszám, érvényesség és CVC kód), vagy választhatja az [Apple Pay](Apple-Pay) mobiltárca használatát. A különböző fizetési módok elérhetősége a szerződött szolgáltatások beállításaitól függ. Ha úgy érzi, hogy beállítása nem megfelelő, vagy szeretne több fizetési módot kínálni ügyfeleinek, kérjük, lépjen kapcsolatba velünk, írjon a [saleskhpos@kh.hu](mailto:saleskhpos@kh.hu) vagy [khpos@kh.hu](mailto:khpos@kh.hu) email címre. 
+A payment gatewayhez történő átirányítás után az ügyfél fizethet bankkártyával (megadva annak adatait – kártyaszám, érvényesség és CVC kód), vagy választhatja az [Apple Pay](Apple-Pay) mobiltárca használatát. A különböző fizetési módok elérhetősége a szerződött szolgáltatások beállításaitól függ. Ha úgy érzi, hogy beállítása nem megfelelő, vagy szeretne több fizetési módot kínálni ügyfeleinek, kérjük, lépjen kapcsolatba velünk, írjon a saleskhpos@kh.hu vagy khpos@kh.hu email címre. 
 
 ## Fizetések hitelesítése
 
