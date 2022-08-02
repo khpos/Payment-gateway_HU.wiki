@@ -274,5 +274,3 @@ Return code list <a name="operation-return-code">&nbsp;</a>
 |810	|**Customer found, no saved card(s)** (the customer identified using the `customerId` was found but has no previously stored cards at the payment gateway)
 |820	|**Customer found, found saved card(s)** (the customer identified using `customerId` was found and has cards stored on the payment gateway)
 |900	|**Internal error** (internal request processing error)
-
-
