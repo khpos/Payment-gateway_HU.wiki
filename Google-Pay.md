@@ -16,7 +16,7 @@ A Google Pay bevezetése egy webáruházban egyszerű. Az első lépés a Google
 
 A teljes fizetési és authentikálási folyamat a háttérben zajlik, az ügyfél csak a Google Pay-ből történő kártya kiválasztását végzi el, majd a sikeres vásárlást tapasztalja a webshopban - mobilban történő vásárláskor. Ha az ügyfél az Android környezeten kívül (nem mobilon keresztül) fizet, akkor előfordulhat, hogy az ügyfél kártyakibocsátó bankja a tranzakció ismételt megerősítését kéri.
 
-A fizetés további feldolgozása ugyanaz, mint egy normál kártyás tranzakció esetében, azaz lehetőség van a [Részfizetések kezelése / Collecting partial card payment](Részfizetések-kezelése/Collecting-partial-card-payment), valamint a részleges és teljes visszatérítés használatára. A tranzakciók elszámolása a számlán és a kibocsátás a kártyás fizetésekkel megegyező módon történik.
+A fizetés további feldolgozása ugyanaz, mint egy normál kártyás tranzakció esetében, azaz lehetőség van a [Részfizetések kezelése](Részfizetések-kezelése), valamint a részleges és teljes visszatérítés használatára. A tranzakciók elszámolása a számlán és a kibocsátás a kártyás fizetésekkel megegyező módon történik.
 
 ### Google Pay fizetések hitelesítése
 
@@ -74,7 +74,7 @@ Ha más fiókot használ regisztrációjához, mindenképpen tegyen meg még egy
 6. Alakítsa ki a Google Pay pénztár és fizetési folyamatok front-end részét. Kérjük, ügyeljen arra, hogy a fenti 1. és 2. pontokban felsorolt szabályok szerint és tanácsoknak (best practice) megfelelően járjon el. Kérjük, használja a [`googlepay/echo`](Methods-for-Google-Pay#googlepay-echo-operation) műveletet a Google Pay fizetéshez szükséges paraméterek lekérdezésére a payment gateway-től. A hívásra adott válaszban megkapja az összes szükséges paramétert, amelyre szüksége van a Google Pay API tartalom feltöltéséhez. Kérjük, vegye figyelembe, hogy [`googlepay/echo`](Methods-for-Google-Pay#googlepay-echo-operation) művelet a payment gateway API-on csak az 5. lépésben szereplő fizetési mód aktiválása után fog működni.
 
 7. Alakítsa ki az új API módszereket a K&H payment gatewayhez csatlakozó back-end interfészén 
-([`googlepay/echo`](Methods-for-Google-Pay#googlepay-echo-operation); 
+[`googlepay/echo`](Methods-for-Google-Pay#googlepay-echo-operation); 
 [`googlepay/init`](Methods-for-Google-Pay#googlepay-init-operation); 
 [`googlepay/process`](Methods-for-Google-Pay#googlepay-process-operation)). A fejlesztéshez és teszteléshez kérjük, használja az integrációs környezetet („sandbox”). Az integrációs környezet automatikusan visszaadja a Google Pay tesztkörnyezetének paraméterezését (környezet: „TEST”). A teszteléshez használhatja telefonját és valódi kártyáit – a Google Pay tesztkörnyezet nem fogja ezeket a kártyákat a payment gateway-nak átadni (a számlája nem kerül terhelésre). Kérjük, figyelmesen olvassa el a [specification of API methods for Google Pay](Methods-for-Google-Pay).
 
@@ -90,4 +90,4 @@ Webáruház weboldala esetén: Kattintson az „Integrate with your website” g
 
 10. Kattintson az oldal tetején a „Submit for approval” gombra, és várja meg a Google jóváhagyását. 
 
-**Ha megkapta az integráció jóváhagyását a Google-től, tesztelje a bevezetést az éles payment gateway-jel. Ezután már engedélyezheti a Google Pay fizetéseket az ügyfelei számára!**
+**Ha megkapta az integráció jóváhagyását a Google-től, tesztelje a bevezetést az éles payment gateway-jel. Ezután már engedélyezheti a Google Pay fizetéseket az ügyfelei számára!*
