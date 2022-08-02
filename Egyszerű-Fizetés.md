@@ -6,7 +6,7 @@ A payment gatewayhez történő átirányítás után az ügyfél fizethet bankk
 
 ## Fizetések hitelesítése
 
-A kártyás fizetést a payment gatewayen 3-D Secure használatával kell hitelesíteni. Miután átirányította az ügyfelet a payment gateway / fizetőoldal felé, a payment gateway maga gondoskodik a teljes 3-D S2 hitelesítési folyamatról. Javasoljuk, a lehető legtöbb [fizetési adat](Purchase-metadata) megadását, így növelve annak valószínűségét, hogy a fizetést a kártyakibocsátó hitelesíti [frictionless hitelesítés](Fizetés-hitelesítése/Payment-Authentication#auth-frictionless) és nem kér megerősítést a kártyabirtokos részéről.
+A kártyás fizetést a payment gatewayen 3-D Secure használatával kell hitelesíteni. Miután átirányította az ügyfelet a payment gateway / fizetőoldal felé, a payment gateway maga gondoskodik a teljes 3-D S2 hitelesítési folyamatról. Javasoljuk, a lehető legtöbb [fizetési adat](Purchase-metadata) megadását, így növelve annak valószínűségét, hogy a fizetést a kártyakibocsátó hitelesíti [frictionless hitelesítés](Fizetés-hitelesítése#auth-frictionless) és nem kér megerősítést a kártyabirtokos részéről.
 
 Az [Apple Pay](Apple-Pay) fizetés ellenőrzése Touch ID, Face ID vagy Apple Watch segítségével történik.
 
