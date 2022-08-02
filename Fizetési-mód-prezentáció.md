@@ -36,5 +36,3 @@ A Google Pay egy logót, egy fizetési kártya formátumú szimbólumot és egy 
 A logóhasználatra, a fizetési mód feltüntetésére és a fizetési gombra vonatkozó szabályok különböznek a webes felület és az Androidos felület tekintetében. Az aktuális szabályok a GooglePay ([for web](https://developers.google.com/pay/api/web/guides/brand-guidelines) és a [for Android application](https://developers.google.com/pay/api/android/guides/brand-guidelines)) oldalon elérhetőek.
 
 A logó és a szimbólum elérhető a Google Pay weboldalon: [letöltésre - for download](https://developers.google.com/pay/api/download-assets/Google-Pay-Acceptance.zip). A Google Pay JavaScript módszer biztosítja a fizetés gombhoz szükséges grafikát, amit integrálni kell a webshopba. A gomb nyelvi beállításai a felhasználó böngésző beállításaihoz igazodnak.
-
-
