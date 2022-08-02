@@ -56,7 +56,7 @@ A következő teszteket az integrációs környezetben (`https://[api.sandbox.kh
 
 ## Tesztesetek végrehajtása és integrációs teszt kérése
 
-Amint befejezte az összes forgatókönyv tesztelését vagy kérdése van, kérjük, írjon a [vpos_khpos@kh.hu](mailto:vpos_khpos@kh.hu) címre. Ezt követően a Pénzforgalmi szolgáltató is teszteli az Ön webshopját és Payment gateway / vpos integrációt. 
+Amint befejezte az összes forgatókönyv tesztelését vagy kérdése van, kérjük, írjon a vpos_khpos@kh.hu címre. Ezt követően a Pénzforgalmi szolgáltató is teszteli az Ön webshopját és Payment gateway / vpos integrációt. 
 
 ## Az éles környezet aktiválása
 
