@@ -1,5 +1,3 @@
-
-
 A fizetőoldal lehetővé teszi, hogy a fizetéskor engedélyezett és hitelesített összegnél alacsonyabb összeget számítson fel az ügyfélnek. Az engedélyezett összeg 7 napig zárolásra kerül az ügyfél számláján, azaz a kereskedő számára a fizetés erre az időszakra garantált.
 
 ## Felhasználási esetek
