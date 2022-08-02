@@ -1,3 +1,5 @@
+
+
 A fizetőoldal lehetővé teszi, hogy a fizetéskor engedélyezett és hitelesített összegnél alacsonyabb összeget számítson fel az ügyfélnek. Az engedélyezett összeg 7 napig zárolásra kerül az ügyfél számláján, azaz a kereskedő számára a fizetés erre az időszakra garantált.
 
 ## Felhasználási esetek
@@ -14,7 +16,7 @@ Figyelem! A tranzakciót a fizetés engedélyezését követő hét naptári nap
 ## A funkció elérhetősége
 
 Az alábbi fizetési módok esetén elérhető:
-* [Egyszerű Fizetés / Basic Payment](Egyszerű-Fizetés/Basic-Payment)
-* [OneClick fizetés / OneClick Payment](OneClick-fizetés/OneClick-Payment)
+* [Egyszerű Fizetés](Egyszerű-Fizetés)
+* [OneClick fizetés](OneClick-fizetés)
 * [Apple Pay](Apple-Pay)
 * [Google Pay](Google-Pay)
