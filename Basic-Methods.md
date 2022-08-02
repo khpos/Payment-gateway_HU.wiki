@@ -170,9 +170,9 @@ The parameters in **bold** are mandatory for calls.
 |**dttm**|*String*|Date and time of reply in the format `YYYYMMDDHHMMSS`.
 |**resultCode**|*Number*|The result of the operation, [see list](API-integration#operation-return-code).
 |**resultMessage**|*String*|Text description of the operation result.
-|paymentStatus|*Number*|Payment status, see [payment lifecycle](Fizetés életciklus / Payment lifecycle#trx-life-cycle).
+|paymentStatus|*Number*|Payment status, see [payment lifecycle](Fizetés-életciklus#trx-life-cycle).
 |customerCode|*String*|Custom payment code for delivery to the customer. Returns only in the response for `payOperation` set to `customPayment` and only if the payment is in the *Payment created* (1) state.
-|statusDetail|*String*|The detailed status of the payment contains, for example, the reason for the payment being rejected, see [description](Fizetés életciklus / Payment lifecycle#status-detail).
+|statusDetail|*String*|The detailed status of the payment contains, for example, the reason for the payment being rejected, see [description](Fizetés-életciklus#status-detail).
 |**signature**|*String*|Response signature, encoded in BASE64.
 
 ------
@@ -254,10 +254,10 @@ At this point, it is appropriate to specify what parameters will be included in 
 |**dttm**|*String*|Date and time of the response in the format `YYYYMMDDHHMMSS`.
 |**resultCode**|*Number*|The result of the operation, [see list](API-Integration#operation-return-code).
 |**resultMessage**|*String*|Text description of the operation result.
-|paymentStatus|*Number*|Payment status, see [payment lifecycle](Fizetés életciklus / Payment lifecycle#trx-life-cycle).
+|paymentStatus|*Number*|Payment status, see [payment lifecycle](Fizetés-életciklus#trx-life-cycle).
 |authCode|*String*|Payment authorisation code. It is returned only if the payment is in the Payment confirmed (4) status or in the Waiting for settlement (7) state or in the Payment settled (8) state.
 |merchantData|*String*|Data received from the merchant in a `payment/init` operation. They can be used, for example, to maintain the continuity of the process on the e-shop, coded in BASE64. Maximum length after encoding 255 characters.
-|statusDetail|*String*|Detailed status of payment, it includes, for example, the reason for the declined payment, see [description](Fizetés életciklus / Payment lifecycle#status-detail).
+|statusDetail|*String*|Detailed status of payment, it includes, for example, the reason for the declined payment, see [description](Fizetés-életciklus#status-detail).
 |**signature**|*String*|Response signature, encoded in BASE64.
 
 The parameters are passed to the return address of the e-shop (parameter `returnUrl` obtained in` payment/init`) via the payer's browser using the `POST` or` GET` method (parameter `returnMethod`).
@@ -314,9 +314,9 @@ curl -v -X GET https://api.khpos.hu/api/v1.0/payment/status/M1MIPS0000/ff41e84b7
 |**dttm**|*String*|Date and time of the response in the format `YYYYMMDDHHMMSS`.
 |**resultCode**|*Number*|The result of the operation, [see list](API-Integration#operation-return-code).
 |**resultMessage**|*String*|Text description of the operation result.
-|paymentStatus|*Number*|Payment status, see [payment lifecycle](Fizetés életciklus / Payment lifecycle#trx-life-cycle).
+|paymentStatus|*Number*|Payment status, see [payment lifecycle](Fizetés-életciklus#trx-life-cycle).
 |authCode|*String*|Payment authorisation code. It is returned only if the payment is in the Payment confirmed (4) status or in the Waiting for settlement (7) state or in the Payment settled (8) state.
-|statusDetail|*String*|Detailed status of payment, it includes, for example, the reason for the declined payment, see [description](Fizetés életciklus / Payment lifecycle#status-detail).
+|statusDetail|*String*|Detailed status of payment, it includes, for example, the reason for the declined payment, see [description](Fizetés-életciklus#status-detail).
 |actions|*Object*|Structure for transmitting the necessary data for execution _confirmation_ within _payment confirmation_, relevant for oneclick@shop, applepay@shop a googlepay@shop payment methods. See structure [actions](Methods-for-OneClick-payment#actions).
 |**signature**|*String*|Response signature, encoded in BASE64.
 
@@ -371,8 +371,8 @@ The reversal of an already authorised payment (cancelled prior to sending into b
 |**dttm**|*String*|Date and time of the response in the format `YYYYMMDDHHMMSS`.
 |**resultCode**|*Number*|The result of the operation, [see list](API-Integration#operation-return-code).
 |**resultMessage**|*String*|Text description of the operation result.
-|paymentStatus|*Number*|Payment status, see [payment lifecycle](Fizetés életciklus / Payment lifecycle#trx-life-cycle).
-|statusDetail|*String*|Detailed status of payment, it contains the reason for the rejection to pay, see [description](Fizetés életciklus / Payment lifecycle#status-detail).
+|paymentStatus|*Number*|Payment status, see [payment lifecycle](Fizetés-életciklus#trx-life-cycle).
+|statusDetail|*String*|Detailed status of payment, it contains the reason for the rejection to pay, see [description](Fizetés-életciklus#status-detail).
 |**signature**|*String*|Response signature, encoded in BASE64.
 
 
@@ -438,9 +438,9 @@ Operation inserts payments into settlement.
 |**dttm**|*String*|Date and time of the response in the format `YYYYMMDDHHMMSS`.
 |**resultCode**|*Number*|The result of the operation, see [list](API-Integration#operation-return-code).
 |**resultMessage**|*String*|Text description of the operation result.
-|paymentStatus|*Number*|Payment status, see [payment lifecycle](Fizetés életciklus / Payment lifecycle#trx-life-cycle).
+|paymentStatus|*Number*|Payment status, see [payment lifecycle](Fizetés-életciklus#trx-life-cycle).
 |authCode|*String*|Payment authorisation code. It is returned only if the payment is in the Payment confirmed (4) status or in the Waiting for settlement (7) state or in the Payment settled (8) state.
-|statusDetail|*String*|Detailed status of payment, it contains the reason for the rejection to pay, see [description](Fizetés életciklus / Payment lifecycle#status-detail).
+|statusDetail|*String*|Detailed status of payment, it contains the reason for the rejection to pay, see [description](Fizetés-életciklus#status-detail).
 |**signature**|*String*|Response signature, encoded in BASE64.
 
 ***Example of return values for payment/close operation:***
@@ -506,9 +506,9 @@ As of eAPI v1.0, a so-called partial refund can be made by filling in the option
 |**dttm**|*String*|Date and time of the response in the format `YYYYMMDDHHMMSS`.
 |**resultCode**|*Number*|The result of the operation, [see list](API-Integration#operation-return-code).
 |**resultMessage**|*String*|Text description of the operation result.
-|paymentStatus|*Number*|Payment status, see [payment lifecycle](Fizetés életciklus / Payment lifecycle#trx-life-cycle).
+|paymentStatus|*Number*|Payment status, see [payment lifecycle](Fizetés-életciklus#trx-life-cycle).
 |authCode|*String*|Payment authorisation code. It is returned only if the payment is in the Payment confirmed (4) status or in the Waiting for settlement (7) state or in the Payment settled (8) state.
-|statusDetail|*String*|Detailed status of payment, contains reason for the payment decline, see [description](Fizetés életciklus / Payment lifecycle#status-detail).
+|statusDetail|*String*|Detailed status of payment, contains reason for the payment decline, see [description](Fizetés-életciklus#status-detail).
 |**signature**|*String*|Response signature, encoded in BASE64.
 
 Processing for this operation is asynchronous, the `paymentStatus` parameter in the return values therefore contains the current status of the payment request (*Payment settled*), the status of the payment request can be monitored via `payment/status`.
