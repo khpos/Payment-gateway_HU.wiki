@@ -32,5 +32,5 @@
 1. [Adatok egyszerű fizetéshez](Adatok-egyszerű-fizetéshez)
 
 ### :wrench: GYIK_Frequently Asked Questions
-1. [GYÍK_Payment methods and processing FAQ](GYÍK)
+1. [GYÍK](GYÍK)
 1. [Technikai GYÍK](Technikai-GYÍK)
