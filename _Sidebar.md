@@ -1,16 +1,16 @@
- ### :credit_card: Payment gateway 
-1. [Fizetés életciklus_Payment lifecycle](Fizetés-életciklus)
-1. [Integráció és biztonság_Integration and API security](Integráció-és-biztonság)
-1. [Éles környezet aktiválása_Activation of the production environment](Éles-környezet-aktiválása)
-1. [Teszt kártyák és hitelesítési adatok_Test cards and credentials](Teszt-kártyák-és-hitelesítési-adatok)
+### :credit_card: Payment gateway 
+1. [Fizetés életciklus](Fizetés-életciklus)
+1. [Integráció és biztonság](Integráció-és-biztonság)
+1. [Éles környezet aktiválása](Éles-környezet-aktiválása)
+1. [Teszt kártyák és hitelesítési adatok](Teszt-kártyák-és-hitelesítési-adatok)
 
-### :moneybag: Fizetések_Payments
-1. [Fizetés hitelesítése_Payment Authentication](Fizetés-hitelesítése)
-1. [Egyszerű Fizetés_Basic Payment](Egyszerű-Fizetés)
-1. [OneClick fizetés_OneClick Payment](OneClick-fizetés)
+### :moneybag: Fizetések
+1. [Fizetés hitelesítése](Fizetés-hitelesítése)
+1. [Egyszerű Fizetés](Egyszerű-Fizetés)
+1. [OneClick fizetés](OneClick-fizetés)
 1. [Apple Pay](Apple-Pay)
 1. [Google Pay](Google-Pay)
-1. [Részfizetések kezelése_Collecting partial card payment](Részfizetések-kezelése)
+1. [Részfizetések kezelése](Részfizetések-kezelése)
 
 ### :microscope: API 1.0
 1. [API Integration](API-Integration)
@@ -22,15 +22,15 @@
 1. [Methods for Google Pay](Methods-for-Google-Pay)
 1. [Purchase metadata](Purchase-metadata)
 
-### :triangular_ruler: Hasznos dolgok_Tools & how-to
-1. [Fizetési mód prezentáció_Payment method presentation](Fizetési-mód-prezentáció)
+### :triangular_ruler: Hasznos dolgok
+1. [Fizetési mód prezentáció](Fizetési-mód-prezentáció)
 
-### :pager: API bővítmények_API extensions
-1. [Bővítmény koncepció_Extensions concept](Bővítmény-koncepció)
-1. [Dátum és idő adatok az autorizációhoz_Exact date and time of transaction authorization](Dátum-és-idő-adatok-az-autorizációhoz)
-1. [Adatok Oneclick fizetéshez_Card data for OneClick Payment](Adatok-Oneclick-fizetéshez)
-1. [Adatok egyszerű fizetéshez_Card data for Basic Payment](Adatok-egyszerű-fizetéshez)
+### :pager: API bővítmények
+1. [Bővítmény koncepció](Bővítmény-koncepció)
+1. [Dátum és idő adatok az autorizációhoz](Dátum-és-idő-adatok-az-autorizációhoz)
+1. [Adatok Oneclick fizetéshez](Adatok-Oneclick-fizetéshez)
+1. [Adatok egyszerű fizetéshez](Adatok-egyszerű-fizetéshez)
 
 ### :wrench: GYIK_Frequently Asked Questions
 1. [GYÍK_Payment methods and processing FAQ](GYÍK)
-1. [Technikai GYÍK_Technical FAQ](Technikai-GYÍK)
+1. [Technikai GYÍK](Technikai-GYÍK)
