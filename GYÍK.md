@@ -10,11 +10,12 @@ A pénznemek és számlák meghatározása a szerződésben történik. Ha bárm
 ### Hogyan garantálhatja az online fizetések biztonságát?
 
 Az ügyfelek és a fizetőoldal közötti kommunikáció a szabványos https kapcsolat használatával biztosított. A integrációs interfészen titkosítási kulcsok használata szükséges, amelyek mindkét irányban aláírják a továbbított üzeneteket, azaz a fizetőoldal biztos lehet abban, hogy a kereskedővel kommunikál (és nem egy hackerrel), a kereskedő pedig ellenőrizni tudja a banki üzenetek hitelességét. 
-A tranzakció támogatja a Visa és a Mastercard  általelvárt 3D Secure a kártyabirtokos hitelesítésére használt technológiát
+A tranzakció támogatja a Visa és a Mastercard  által elvárt 3D Secure a kártyabirtokos hitelesítésére használt technológiát.
 
 ### Mi az a 3D-Secure?
 
-A 3D-Secure a kártyás fizetésekesetében [authentikálásra használt ](Payment-Authentication)  technológia, amely megfelel az Európai Unió [PSD2](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32015L2366&from=EN)) irányelvének.
+A 3D-Secure a kártyás fizetésekesetében [authentikálásra használt ](Fizetés-hitelesítése)
+  technológia, amely megfelel az Európai Unió [PSD2](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32015L2366&from=EN)) irányelvének.
 
 A Visa és a Mastercard által kifejlesztett biztonsági technológia. Minden bizalmas kártyabirtokosi adatot a webshopon kívül dolgoznak fel, és (amennyiben a kibocsátó támogatja) az ügyfélnek hitelesítenie kell a tranzakciót (pl. az ügyfél telefonjára szöveges üzenetben küldött egyszeri kóddal és egy tudása alapú kóddal). A technológia Mastercard SecureCode és Verified by Visa néven is ismert.
 
