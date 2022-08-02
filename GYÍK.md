@@ -1,11 +1,11 @@
 ### Elfogadhatunk EUR fizetéseket? 
 
-Természetesen, amennyiben Ön EUR elfogadásra szerződött a webshopjával. A bejövő fizetéseket az Ön EUR számláján írjuk jóvá. A pénznemeket és a számlákat a szerződésben határozzuk meg. Ha bármilyen változtatásra van szüksége a számla vagy a szolgáltatás beállításával kapcsolatban, kérjük, írjon a [saleskhpos@kh.hu](mailto:saleskhpos@kh.hu) vagy a [khpos@kh.hu](mailto:khpos@kh.hu) email címre.
+Természetesen, amennyiben Ön EUR elfogadásra szerződött a webshopjával. A bejövő fizetéseket az Ön EUR számláján írjuk jóvá. A pénznemeket és a számlákat a szerződésben határozzuk meg. Ha bármilyen változtatásra van szüksége a számla vagy a szolgáltatás beállításával kapcsolatban, kérjük, írjon a saleskhpos@kh.hu vagy a khpos@kh.hu email címre.
 
 ### Mely pénznemek támogatottak? 
 
 A fizetőoldal jelenleg HUF, EUR, USD pénznemekben fogad el fizetéseket.
-A pénznemek és számlák meghatározása a szerződésben történik. Ha bármilyen változtatásra van szüksége a számla vagy a szolgáltatás beállításában, kérjük, írjon az [saleskhpos@kh.hu](mailto:saleskhpos@kh.hu) vagy a [khpos@kh.hu](mailto:khpos@kh.hu) email címre.
+A pénznemek és számlák meghatározása a szerződésben történik. Ha bármilyen változtatásra van szüksége a számla vagy a szolgáltatás beállításában, kérjük, írjon az saleskhpos@kh.hu vagy a khpos@kh.hu email címre.
 
 ### Hogyan garantálhatja az online fizetések biztonságát?
 
