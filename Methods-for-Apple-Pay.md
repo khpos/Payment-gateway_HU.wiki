@@ -182,8 +182,8 @@ See also description of payment method [Apple Pay](Apple-Pay).
 |**dttm**|*String*|Date and time of the response in the format `YYYYMMDDHHMMSS`.
 |**resultCode**|*Number*|The result of the operation, [`see list`](API-Integration#operation-return-code).
 |**resultMessage**|*String*|Text description of the operation result.
-|paymentStatus|*Number*|Payment status, see [`payment lifecycle`](Fizetés életciklus / Payment lifecycle#trx-life-cycle).
-|statusDetail|*String*|Detailed status of payment (detailed status), contains, for example, the reason for the refusal to pay, see [description](Fizetés életciklus / Payment lifecycle#status-detail).
+|paymentStatus|*Number*|Payment status, see [`payment lifecycle`](Fizetés-életciklus#trx-life-cycle).
+|statusDetail|*String*|Detailed status of payment (detailed status), contains, for example, the reason for the refusal to pay, see [description](Fizetés-életciklus#status-detail).
 |actions|*Object*|Structure for transmitting the necessary data for performing _device fingerprint_.  See structure [actions](Methods-for-OneClick-payment#actions).
 |**signature**|*String*|Response signature, encoded in BASE64.
 
@@ -311,8 +311,8 @@ The operation starts processing an Apple Pay payment.
 |**dttm**|*String*|Date and time of the response in the format `YYYYMMDDHHMMSS`.
 |**resultCode**|*Number*|The result of the operation, [see list](API-Integration#operation-return-code).
 |**resultMessage**|*String*|Text description of the operation result.
-|paymentStatus|*Number*|Payment status, see [payment lifecycle](Fizetés életciklus / Payment lifecycle#trx-life-cycle).
-|statusDetail|*String*|Detailed status of payment, contains, for example, the reason for the refusal to pay, see [description](Fizetés életciklus / Payment lifecycle#status-detail).
+|paymentStatus|*Number*|Payment status, see [payment lifecycle](Fizetés-életciklus#trx-life-cycle).
+|statusDetail|*String*|Detailed status of payment, contains, for example, the reason for the refusal to pay, see [description](Fizetés-életciklus#status-detail).
 |actions|*Object*|The structure for transmitting the necessary data for the execution of _confirmation_ within _payment authentication_. See structure [actions](Methods-for-OneClick-payment#actions).
 |**signature**|*String*|Response signature, encoded in BASE64.
 
