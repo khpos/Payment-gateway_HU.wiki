@@ -68,4 +68,3 @@ Az Apple Pay és Google Pay fizetések esetében nem a valódi kártyaszámot ha
 ### Lejárati dátum
 
 Bármilyen jelenlegi vagy jövőbeli értéket megadhat HH/ÉÉ értékként. Az érték semmilyen módon nem befolyásolja az engedélyezés eredményét.
-
