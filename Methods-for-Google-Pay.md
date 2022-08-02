@@ -467,8 +467,8 @@ The operation will initialise a Google Pay payment for googlepay@shop, called af
 |**dttm**|*String*|Date and time of the response in the format `YYYYMMDDHHMMSS`.
 |**resultCode**|*Number*|The result of the operation, [see list](API-Integration#operation-return-code).
 |**resultMessage**|*String*|Text description of the operation result.
-|paymentStatus|*Number*|Payment status, see [payment lifecycle](Fizetés életciklus / Payment lifecycle#trx-life-cycle).
-|statusDetail|*String*|Detailed status of payment (detailed status), contains, for example, the reason for the payment refusal, see [description](Fizetés életciklus / Payment lifecycle#status-detail).
+|paymentStatus|*Number*|Payment status, see [payment lifecycle](Fizetés-életciklus#trx-life-cycle).
+|statusDetail|*String*|Detailed status of payment (detailed status), contains, for example, the reason for the payment refusal, see [description](Fizetés-életciklus#status-detail).
 |actions|*Object*|Structure for transmitting the necessary data for performing _device fingerprint_.  See structure [actions](Methods-for-OneClick-payment#actions).
 |**signature**|*String*|Response signature, encoded in BASE64.
 
@@ -601,8 +601,8 @@ The merchant passes parameters in the request after the 3DS SDK has been initial
 |**dttm**|*String*|Date and time of the response in the format `YYYYMMDDHHMMSS`.
 |**resultCode**|*Number*|The result of the operation, [see list](API-Integration#operation-return-code).
 |**resultMessage**|*String*|Text description of the operation result.
-|paymentStatus|*Number*|Payment status, see [payment lifecycle](Fizetés életciklus / Payment lifecycle#trx-life-cycle).
-|statusDetail|*String*|Detailed status of payment (detailed status), contains, for example, the reason for the payment refusal, see [description](Fizetés életciklus / Payment lifecycle#status-detail).
+|paymentStatus|*Number*|Payment status, see [payment lifecycle](Fizetés-életciklus#trx-life-cycle).
+|statusDetail|*String*|Detailed status of payment (detailed status), contains, for example, the reason for the payment refusal, see [description](Fizetés-életciklus#status-detail).
 |actions|*Object*|The structure for transmitting the necessary data for the execution of _confirmation_ within _payment authentication_. See structure [actions](Methods-for-OneClick-payment#actions).
 |**signature**|*String*|Response signature, encoded in BASE64.
 
