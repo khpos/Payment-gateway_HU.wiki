@@ -6,8 +6,6 @@ Ezt az esetek többségében a helytelen aláírás okozza. A leggyakoribb hibá
 – helytelen titkos kulcsot használtak a kérés aláírásához (pl. Összekeveredtek az integrációs és az éles környezetben használt kulcsok).
 – 'payment/init' művelet során (pontosabban a 'closePayment' paraméterben) nem használható az alapesetben engedélyezett 'true', illetve 'false' érték – helyettük (php esetén) '1', illetve '0' használandó.
 
-
-
 ## Milyen algoritmusra van szükség az aláírás létrehozásához és ellenőrzéséhez?
 
 Az aláírás létrehozásához és ellenőrzéséhez SHA-256 alapú algoritmust kell használni. Például Java-ban használja a „SHA256withRSA” algoritmust a `java.security.Signature` osztály inicializálásához, PHP-ban pedig az „OPENSSL_ALGO_SHA256” algoritmust az `openssl_sign()` és az `openssl_verify()` funkcióhoz.
@@ -33,7 +31,6 @@ Helytelen formátum:
 ```
 "cart": { "name":"Reservation", "quantity":1, "amount":10000 }
 ```
-
 
 ## Hogyan kell betölteni a PEM-formátumú nyilvános kulcsot?
 
@@ -66,7 +63,6 @@ $publicKey = openssl_get_publickey ( $content );
 
 ### .NET
 
-
 Example of sign() and verify() operations [in this snippet](https://github.com/khpos/Payment-gateway_HU/blob/master/examples/eAPI%20v1.0/dotNET/KhpsGatewayExampleSnippet.cs).
 
 ## A fizetés/feldolgozás hívás „404 Nem található” HTTP-állapottal tér vissza
@@ -74,9 +70,11 @@ Example of sign() and verify() operations [in this snippet](https://github.com/k
 A [`payment/process`](Basic-Methods#payment-process-operation) művelet meghívása a `GET` metódussal történik. Ügyeljen arra, hogy az URL-cím utolsó része – a `signature` (aláírás) paraméter – ez legyen: „URL encoded”. A fizetőoldalnak küldött aláírás base64 kódolású formában kerül továbbításra, ezért `/` karaktert is tartalmazhat. A fizetőoldal nem fogad el helytelenül formázott kérést (mivel nem tudja betölteni az `aláírás` értékét).
 
 ## Milyen időzónát használjak a dttm paraméterben?
+
 Használja a [`CET/CEST` időzónát](API-Integration#dttm-validation). A fizetőoldal által küldött válaszok is ugyanezeket a beállításokat használják. Ennek az a fő előnye a kereskedő számára, hogy leegyszerűsíti az elküldött kérések nyomon követését. A paraméter elsősorban az aláírások kiszámításához használatos.
 
 ## Milyen kódolás alkalmazandó a JSON kérésekben?
+
 Az eAPI hívásokban szereplő JSON kérésekben UTF-8 kódolást kell használni.
 
 ## SSL hiba miatt sikertelen a fizetés konfigurálása
@@ -94,7 +92,6 @@ Amennyiben kapcsolódási probléma merülne fel a `https://api.khpos.hu` kiszol
  
 A tanúsítvány vagy tanúsítványok truststore fájlhoz adására vonatkozó követelményt a kereskedő webáruházát futtató rendszerek konkrét konfigurációja határozza meg. Előfordulhat, hogy a kereskedő webáruházát futtató rendszer – Java technológia alkalmazása esetén – azt az alapértelmezett *cacerts* fájlt használja erre a célra, amelyben a Java csomag telepítése során a gyökértanúsítványokat eltárolta. Ebben az esetben elképzelhető, hogy semmilyen módosításra nincs szükség (a `https://api.khpos.hu` új tanúsítványa már alá van írva a hitelesítésszolgáltató tanúsítványa segítségével, amelyet a *cacerts* fájlban korábban elmentett gyökértanúsítvánnyal írtak alá. A `https://api.khpos.hu` részére kiadott eredeti és új tanúsítvány esetében is ugyanaz lesz a gyökértanúsítvány). Mindehhez azonban szükséges, hogy frissített JAVA csomag legyen telepítve, amely tartalmazza az aktuálisan érvényes CA tanúsítványokat.
 
-
 ### Tanúsítványcsere [https://api.khpos.hu](https://api.khpos.hu/api)
 
 Ez azon ügyfelek számára fontos, akik beállították a megbízható tanúsítványok ellenőrzését a [https://api.khpos.hu](https://api.khpos.hu/api) webhelyen.
@@ -104,7 +101,6 @@ A kiszolgáló tanúsítványának érvényessége 2023. június 22-án, hétfő
 Az aktuálisan érvényes tanúsítvány megtalálható a [https://api.khpos.hu](https://api.khpos.hu/api) webhelyen.
 
 
-
-
 ## A generált kulcsot nem lehet letölteni Safari böngészővel
+
 A Safari régebbi verziói nem töltik le automatikusan a [kulcsgeneráló alkalmazás](https://pay.khpos.hu/keygen/) segítségével létrehozott kulcsokat, és a kulcs csak a böngészőben jelenik meg. Amennyiben nem tudja a Safarit újabb verzióra frissíteni, javasoljuk, hogy manuálisan tárolja a kulcsot a ⌘+S billentyűkombináció segítségével.
