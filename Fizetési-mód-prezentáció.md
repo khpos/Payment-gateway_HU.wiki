@@ -37,3 +37,4 @@ A logóhasználatra, a fizetési mód feltüntetésére és a fizetési gombra v
 
 A logó és a szimbólum elérhető a Google Pay weboldalon: [letöltésre - for download](https://developers.google.com/pay/api/download-assets/Google-Pay-Acceptance.zip). A Google Pay JavaScript módszer biztosítja a fizetés gombhoz szükséges grafikát, amit integrálni kell a webshopba. A gomb nyelvi beállításai a felhasználó böngésző beállításaihoz igazodnak.
 
+
