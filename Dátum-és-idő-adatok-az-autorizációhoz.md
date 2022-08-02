@@ -1,6 +1,6 @@
 A [bővítmények](Bővítmény-koncepció) a [`payment/status`](Basic-Methods#payment-status-operation) válaszon túl új információként a tranzakció létrehozásának és engedélyezésének dátumát és időpontját, valamint az elszámolás dátumát is megküldi a kereskedőnek. 
 
-Ez a bővítmény nem része az alapcsomagnak. Amennyiben aktiválni szeretné ezt a bővítményt a kereskedői számlájához, kérjük, küldjön e-mailt a [saleskhpos@kh.hu](mailto:saleskhpos@kh.hu) vagy a [khpos@kh.hu](mailto:khpos@kh.hu) címre.
+Ez a bővítmény nem része az alapcsomagnak. Amennyiben aktiválni szeretné ezt a bővítményt a kereskedői számlájához, kérjük, küldjön e-mailt a saleskhpos@kh.hu vagy a khpos@kh.hu címre.
 
 ### Transaction creation date
 
