@@ -43,7 +43,7 @@ Ezt követő OneClick fizetéskor a visszaigazolás eredményének szimulációj
 
 ## Apple Pay és Google Pay fizetések tesztelése integrációs környezetben
 
-Az Apple Pay és Google Pay fizetések esetében nem a valódi kártyaszámot használjuk az integrációs környezetben, a tesztkártya cseréje a fizetés teljes összegétől függ – a [`totalAmount` paraméter beállítása itt: [`applepay/init`](Methods-for-Apple-Pay#applepay-init-operation) or [`googlepay/init`](Methods-for-Google-Pay#googlepay-init-operation’] történik, az alábbi táblázatban megadott megfelelő értékre (a fizetési tétel teljes értéke az alap devizanem századrészében kifejezve, míg a ` currency ` paraméter tetszőlegesen választható).
+Az Apple Pay és Google Pay fizetések esetében nem a valódi kártyaszámot használjuk az integrációs környezetben, a tesztkártya cseréje a fizetés teljes összegétől függ – a [`totalAmount` paraméter beállítása itt: [`applepay/init`](Methods-for-Apple-Pay#applepay-init-operation) or [`googlepay/init`](Methods-for-Google-Pay#googlepay-init-operation) történik, az alábbi táblázatban megadott megfelelő értékre (a fizetési tétel teljes értéke az alap devizanem századrészében kifejezve, míg a ` currency ` paraméter tetszőlegesen választható).
 
 | teljes összeg | Ismertetés
 |:-:|---
