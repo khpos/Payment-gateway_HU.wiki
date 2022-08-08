@@ -13,7 +13,7 @@ Az [Apple Pay](Apple-Pay) fizetés ellenőrzése Touch ID, Face ID vagy Apple Wa
 
 ## A fizetési idő hosszának megválasztása
 
-Alapértelmezés szerint az ügyfélnek 30 perc áll rendelkezésére a fizetés befejezésére a payment gatewayen / fizetőoldalon. Ha olyan időérzékeny alkalmazással rendelkezik (pl. foglalási rendszer), amely gyorsabb fizetést igényel, akkor a payment gatewayen / fizetőoldalon történő fizetés létrehozásakor lerövidítheti a fizetésre rendelkezésre álló időt a ( [`payment/init`](Basic-Methods#payment-init-operation) funkció paramétere.
+Alapértelmezés szerint az ügyfélnek 30 perc áll rendelkezésére a fizetés befejezésére a payment gatewayen / fizetőoldalon. Ha olyan időérzékeny alkalmazással rendelkezik (pl. foglalási rendszer), amely gyorsabb fizetést igényel, akkor a payment gatewayen / fizetőoldalon történő fizetés létrehozásakor lerövidítheti a fizetésre rendelkezésre álló időt a [`payment/init`](Basic-Methods#payment-init-operation) funkció paramétere.
 
 ## Várakozás az ügyfél visszairányítására és a fizetés állapotának ellenőrzése
 
