@@ -70,7 +70,7 @@ Description of the parameters of the `checkoutParams` object, the merchant fills
 | Item | Type | Description
 |---|---|---
 |**apiVersion**|*Number*|The version of the Google Pay API used.
-|**apiVersionMinor**|*Number*Minor version of Google Pay API used.
+|**apiVersionMinor**|*Number*|Minor version of Google Pay API used.
 |**paymentMethodType**|*String*|The means of payment type used in Google Pay will be pre-filled based on the payment gateway settings, for example: `CARD`.
 |**allowedCardNetworks**|*String*|The list of accepted card brands that Google Pay will accept from the customer will be pre-filled by the payment gateway based on the merchant's settings, for example: `[ "VISA", "MASTERCARD" ]`.
 |**allowedCardAuthMethods**|*String*|The list of accepted card types stored within Google Pay will be pre-filled based on the payment gateway settings, for example: `[ "CRYPTOGRAM_3DS" ]`.
