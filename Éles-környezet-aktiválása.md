@@ -2,7 +2,7 @@ Az integrációs környezetből az éles rendszerre történő átálláshoz az 
 
 ⚠️ Ha szeretné megtudni, hogyan kell tesztelni a fejlesztés során, integrációs környezetben, kérjük, látogasson el a [következő](Teszt-kártyák-és-hitelesítési-adatok) webhelyre. Ezek a kártyák nem használhatók éles környezetben.
 
-A következő teszteket az integrációs környezetben (`https://[api.sandbox.khpos.hu](http://api.sandbox.khpos.hu/)`) szükséges elvégezni. Ezek a tesztek csak annyiban különböznek a fejlesztés során elvégzett tesztektől, hogy konkrét megadott kártyaszámokat használnak a teszthez.
+A következő teszteket az integrációs környezetben (`https://api.sandbox.khpos.hu`) szükséges elvégezni. Ezek a tesztek csak annyiban különböznek a fejlesztés során elvégzett tesztektől, hogy konkrét megadott kártyaszámokat használnak a teszthez.
 
 ## Kommunikációs teszt - echo (GET)
 
