@@ -60,7 +60,7 @@ Amint befejezte az összes forgatókönyv tesztelését vagy kérdése van, kér
 
 ## Az éles környezet aktiválása
 
-A tesztek sikeres befejezésének ellenőrzése után tájékoztatjuk Önt az éles környezet aktiválásáról. Ettől a ponttól kezdve tényleges fizetéseket végezhet és pénzösszegeket fogadhat az ügyfelektől. Ne felejtse el átkonfigurálni a fizetőoldal behívását az integrációs környezetről (`https://[api.sandbox.khpos.hu](http://api.sandbox.khpos.hu/)`) az éles fizetőoldalra (`https://api[.khpos.hu](http://api.khpos.hu/)`).
+A tesztek sikeres befejezésének ellenőrzése után tájékoztatjuk Önt az éles környezet aktiválásáról. Ettől a ponttól kezdve tényleges fizetéseket végezhet és pénzösszegeket fogadhat az ügyfelektől. Ne felejtse el átkonfigurálni a fizetőoldal behívását az integrációs környezetről (`https://api.sandbox.khpos.hu`) az éles fizetőoldalra (`https://api.khpos.hu`).
 
 ## Az éles környezet tesztje
 
