@@ -69,8 +69,3 @@ A jelenleg támogatott verzió az 1.0. A fizetőoldal integráció régi API-ja,
 | A fizetőoldal elérhetőségének ellenőrzése |`echo`|✔️
 | Ügyfél ellenőrzése |`echo/customer`|✔️
 
-## Csak szeretné kipróbálni, hogyan működik a fizetőoldal?
-
-A webáruház és az eAPI fizetőoldal közötti kapcsolat integrálásához és teszteléséhez a kereskedő számára rendelkezésre áll egy integrációs környezet (iGateway néven), amely a `https://iapi.iplatebnibrana.csob.cz`címen fut. **Az iGateway nem más, mint egy nyílt homokozó, ahol játszhat - nincs szerződés és nincsenek bonyodalmak.** A dokumentációt és a titkosítási kulcsgeneráló eszközt itt találja a Git-en, ahol kipróbálhatja fizetőoldalunkat.   
-
-Ebben a környezetben a 3DS hitelesítés és a fizetés engedélyezése a szimulátorral szemben történik (ezért kérjük, használja [ezeket a kártyák](Test-cards-and-credentials)). A fizetőoldal funkcionalitása, beleértve az eAPI-t és a felhasználói felületet is, megegyezik az éles környezettel. Nemcsak a webáruházból a fizetőoldalra és vissza történő átváltást tesztelheti (paraméterek átadása az API segítségével), hanem a fizetőoldal végső megjelenését is - a kereskedő logójának és elérhetőségeinek megjelenítését, a kosár megjelenítését és a színösszeállítást.
