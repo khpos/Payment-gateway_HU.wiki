@@ -62,10 +62,10 @@ This operation enables obtaining of the parameters to initialise Google Pay paym
 |**dttm**|*String*|Date and time of the response in the format `YYYYMMDDHHMMSS`.
 |**resultCode**|*Number*|The result of the operation, [see the list](API-Integration#operation-return-code).
 |**resultMessage**|*String*|Text description of the operation result.
-|checkoutParams|*Object*|Parameters for initialising javascript for Google Pay payment, filled in if `resultCode` is `0`.
+|initParams|*Object*|Parameters for initialising javascript for Google Pay payment, filled in if `resultCode` is `0`.
 |**signature**|*String*|Response signature, encoded in BASE64.
 
-Description of the parameters of the `checkoutParams` object, the merchant fills in the given value in the unchanged form into js (see below) for initialization of Google Pay.
+Description of the parameters of the `initParams` object, the merchant fills in the given value in the unchanged form into js (see below) for initialization of Google Pay.
 
 | Item | Type | Description
 |---|---|---
@@ -95,7 +95,7 @@ Description of the parameters of the `checkoutParams` object, the merchant fills
   "dttm":"20220125131601",
   "resultCode": 0,
   "resultMessage":"OK",
-  "checkoutParams": {
+  "initParams": {
     "apiVersion": 2,
     "apiVersionMinor": 0,
     "paymentMethodType": "CARD",
@@ -127,9 +127,9 @@ Description of the parameters of the `checkoutParams` object, the merchant fills
  }
 ```
 
-When the merchant obtains the parameters passed in `checkoutParams` in response to the `googlepay/echo` call, merchant will insert/generate a javascript for initialising Google Pay payments on the e-shop side, javascript can be generated according to the following template, all occurrences need to be replaced variables that are listed in the format `${variable}`. 
+When the merchant obtains the parameters passed in `initParams` in response to the `googlepay/echo` call, merchant will insert/generate a javascript for initialising Google Pay payments on the e-shop side, javascript can be generated according to the following template, all occurrences need to be replaced variables that are listed in the format `${variable}`. 
 
-The parameters `${totalPrice}` and `${currencyCode}` are not part of `checkoutParams`, they need to be filled in according to the processed payment . Set the amount as a total amount to two decimal places. The currency format must conform to the `ISO 4217 alphabetic currency code`.
+The parameters `${totalPrice}` and `${currencyCode}` are not part of `initParams`, they need to be filled in according to the processed payment . Set the amount as a total amount to two decimal places. The currency format must conform to the `ISO 4217 alphabetic currency code`.
 
 
 ```
