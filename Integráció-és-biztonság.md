@@ -27,7 +27,7 @@ A fizetőoldal ismeri azt a *nyilvános kulcsot*, amelynek segítségével ellen
 **Jóváhagyás** - Az integrációs folyamat befejezését követően a kereskedő és elvégzi az [előírt teszteket](Éles-környezet-aktiválása), majd értesíti a K&H Pénzforgalmi szolgáltatót, aki, ellenőrzi az integráció helyességét. Ha az eredmény pozitív, megtörténik a kereskedő aktiválása.  
 
 **Éles környezethez kulcs létrehozása** - Ekkor a kereskedő már tud új, a éles környezetben, élesben használható kulcsokat generálni. A kereskedő az [éles környezet kulcsgeneráló](https://pay.khpos.hu/keygen) weboldalon elérhető éles kulcs generáló programot használja, ami az alábbiak szerint működik:
-1. Kéri a kereskedőt, hogy adja meg a merchantID (Merchant ID = vPOS Terminal ID / Gateway ID. (eg. M1TEST1234))-t és a regisztrált e-mail címet;
+1. Kéri a kereskedőt, hogy adja meg a merchantID-t (Merchant ID = vPOS Terminal ID / Gateway ID. (eg. M1TEST1234)) és a regisztrált e-mail címet;
  2. Ellenőrzi a fizetőoldalon, hogy regisztrálva van-e a kereskedő / elfogadóhely, és milyen szakaszban van a regisztrációja;
  3. Ellenőrzi, hogy aktiválva van-e már az kereskedő/ elfogadóhely, és lezárultak-e az integrációs tesztek;
  4. Helyben generál egy már élesben használható kulcspárt (*privát kulcs/nyilvános kulcs*);
