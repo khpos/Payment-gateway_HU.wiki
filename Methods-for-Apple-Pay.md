@@ -35,7 +35,7 @@ This operation allows you to get the parameters to initialise Apple Pay payment.
 
 | Item | Type | Description
 |---|---|---
-|**merchantId** |*String*|Merchant ID assigned by the payment gateway.
+|**merchantId** |*String*|Merchant ID is vPOS Terminal ID / Gateway ID. (eg. M1TEST1234).
 |**dttm**|String|Date and time the request was sent in the format `YYYYMMDDHHMMSS`.
 |**signature**  |*String*|Request signature, encoded in BASE64.
 
@@ -109,7 +109,7 @@ See also description of payment method [Apple Pay](Apple-Pay).
 
 | Item | Type | Description
 |---|---|---
-|**merchantId**	|*String*|Merchant ID assigned by the payment gateway.
+|**merchantId**	|*String*|Merchant ID is vPOS Terminal ID / Gateway ID. (eg. M1TEST1234).
 |**orderNo**	|*String*|The reference number of the order used for matching payments, which will also be stated on the bank statement. Numeric value, maximum length is 10 digits.
 |**dttm**|String|Date and time the request was sent in the format `YYYYMMDDHHMMSS`.
 |**clientIp**|String|IP address of the customer (his browser) accessing the merchant's e-shop, ipv4 or ipv6 format.
@@ -255,7 +255,7 @@ The operation starts processing an Apple Pay payment.
 
 | Item | Type | Description
 |---|---|---
-|**merchantId**|*String*|Merchant ID assigned by the payment gateway.
+|**merchantId**|*String*|Merchant ID is vPOS Terminal ID / Gateway ID. (eg. M1TEST1234).
 |**payId**|*String*|PayID obtained when creating an Apple Pay payment using the `applepay/init` operation. 
 |**dttm**|*String*|Date and time the request was sent in the format `YYYYMMDDHHMMSS`.
 |**fingerprint**|*Object*|Additional data for payment authentication. See structure [fingerprint](Methods-for-OneClick-payment#fingerprint).
