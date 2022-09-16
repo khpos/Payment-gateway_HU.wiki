@@ -2,7 +2,7 @@ Az **internetes kereskedelem** a nyílt interneten zajlik; a webshop rendszer é
 
 A fizetőoldal ismeri azt a *nyilvános kulcsot*, amelynek segítségével ellenőrizhető, hogy a kérést valóban az adott elfogadóhely hozta-e létre. A megfelelő működés érdekében egy *privát kulcs + nyilvános kulcs* párost kell létrehozni, a privát kulcsot a kereskedő rendszere felé (webshop, backoffice stb.), a nyilvános kulcsot pedig a fizetőoldal, vagyis a bank felé kell továbbítani. Ez a folyamat a kereskedő és a gateway integrációjának részét képezi.
 
-**Első szakasz**: az integráció első szakasza az internetes elfogadás szolgáltatás bank által történő engedélyezése után indul. A bank hozzárendel a kereskedőhöz,  vagy webshophoz egy *merchantID-t (Merchant ID = vPOS Terminal ID / Gateway ID. (eg. M1TEST1234)*, a kereskedő pedig megadja a banknak az e-mail címét, amelyet a vele való kommunikáció céljára használni kíván. Ebben a pillanatban a kereskedő önálló entitásként megjelenik a fizetőoldal rendszerben. További lépések az alábbiak szerint következnek:
+**Első szakasz**: az integráció első szakasza az internetes elfogadás szolgáltatás bank által történő engedélyezése után indul. A bank hozzárendel a kereskedőhöz,  vagy webshophoz egy *merchantID-t (Merchant ID = vPOS Terminal ID / Gateway ID. (eg. M1TEST1234))*, a kereskedő pedig megadja a banknak az e-mail címét, amelyet a vele való kommunikáció céljára használni kíván. Ebben a pillanatban a kereskedő önálló entitásként megjelenik a fizetőoldal rendszerben. További lépések az alábbiak szerint következnek:
 
 [[img/hu_HU/keys-concept-hu.png | height=718px]]
 
