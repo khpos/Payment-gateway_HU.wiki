@@ -9,7 +9,7 @@ A fizetőoldal ismeri azt a *nyilvános kulcsot*, amelynek segítségével ellen
 
 **Tesztkulcs létrehozása** A tesztkulcs létrehozásához használható eszközök itt érhetőek el: [Kulcsgenerálás a Teszt környezethez](https://sandbox.khpos.hu/keygen). A kulcs generáló program végrehajtja a következő lépéseket:
 
- 1. Kéri a felhasználót, hogy adja meg a merchantID / kereskedő azonosítót és a regisztrált e-mail címet;
+ 1. Kéri a felhasználót, hogy adja meg a merchantID (Merchant ID = vPOS Terminal ID / Gateway ID. (eg. M1TEST1234))-t és a regisztrált e-mail címet;
  2. A payment gateway-en / fizető oldalon ellenőrzi, hogy regisztrálva van-e a kereskedő, és milyen szakaszban van a regisztrációja;
  3. Csak tesztkulcsok létrehozását ajánlja fel lehetőségként;
  4. Helyben generál egy tesztkulcs-párt *(privát kulcs/nyilvános kulcs)*;
