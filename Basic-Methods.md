@@ -36,7 +36,7 @@ The parameters in **bold** are mandatory for calls.
 
 | Item | Type | Description
 |---|---|---
-|**merchantId**	|*String*|Merchant ID assigned by the payment gateway.
+|**merchantId**	|*String*|Merchant ID is vPOS Terminal ID / Gateway ID. (eg. M1TEST1234).
 |**orderNo**	|*String*|The reference number of the order used for matching payments, which will also be stated on the bank statement. Numeric value, maximum length 10 digits.
 |**dttm**|String|Date and time the request was sent in the format `YYYYMMDDHHMMSS`.
 |payOperation|*String*|Type of payment operation. Allowed values: `payment`, `oneclickPayment`. Default value: `payment`.
@@ -220,7 +220,7 @@ Redirection to the payment gateway after the previous payment initialisation. Un
 
 | Item | Type | Description
 |---|---|---
-|**merchantId**	|*String*|Merchant ID assigned by the payment gateway.
+|**merchantId**	|*String*|Merchant ID is vPOS Terminal ID / Gateway ID. (eg. M1TEST1234).
 |**payId**		|*String*|Unique payment ID (assigned by the payment gateway in the `payment/init` operace).
 |**dttm**		|*String*|Date and time the request was sent in the format `YYYYMMDDHHMMSS`.
 |**signature**	|*String*|Request signature, encoded in BASE64.
@@ -293,7 +293,7 @@ Payment status operations.
 
 | Item | Type | Description
 |---|---|---
-|**merchantId**	|*String*|Merchant ID assigned by the payment gateway.
+|**merchantId**	|*String*|Merchant ID is vPOS Terminal ID / Gateway ID. (eg. M1TEST1234).
 |**payId**		|*String*|Unique payment ID (assigned by the payment gateway in the init operation).
 |**dttm**		|*String*|Date and time the request was sent in the format `YYYYMMDDHHMMSS`.
 |**signature**	|*String*|Request signature, encoded in BASE64.
@@ -345,7 +345,7 @@ The reversal of an already authorised payment (cancelled prior to sending into b
 
 | Item | Type | Description
 |---|---|---
-|**merchantId**	|*String*|Merchant ID assigned by the payment gateway.
+|**merchantId**	|*String*|Merchant ID is vPOS Terminal ID / Gateway ID. (eg. M1TEST1234).
 |**payId**		|*String*|Unique payment ID (assigned by the payment gateway in the init operation).
 |**dttm**		|*String*|Date and time the request was sent in the format `YYYYMMDDHHMMSS`.
 |**signature**	|*String*|Request signature, encoded in BASE64.
@@ -400,7 +400,7 @@ Operation inserts payments into settlement.
 
 | Item | Type | Description
 |---|---|---
-|**merchantId**	|*String*|Merchant ID assigned by the payment gateway.
+|**merchantId**	|*String*|Merchant ID is vPOS Terminal ID / Gateway ID. (eg. M1TEST1234).
 |**payId**		|*String*|Unique payment ID (assigned by the payment gateway in the init operation).
 |**dttm**		|*String*|Date and time the request was sent in the format `YYYYMMDDHHMMSS`.
 |totalAmount		|*Number*|Total final price in hundredths of the base currency; the value must be positive and at the same time less than or equal to the original amount (see the `totalAmount` parameter in the `payment/init` operation). For 'HUF' currency the total amounts are accepted only in forints (no fillers are allowed).
@@ -469,7 +469,7 @@ As of eAPI v1.0, a so-called partial refund can be made by filling in the option
 
 | Item | Type | Description
 |---|---|---
-|**merchantId**	|*String*|Merchant ID assigned by the payment gateway.
+|**merchantId**	|*String*|Merchant ID is vPOS Terminal ID / Gateway ID. (eg. M1TEST1234).
 |**payId**		|*String*|Unique payment ID (assigned by the payment gateway in the init operation).
 |**dttm**		|*String*|Date and time the request was sent in the format `YYYYMMDDHHMMSS`.
 |amount		|*Number*|Required amount for a partial refund in hundredths of the base currency. For 'HUF' currency the total amounts are accepted only in forints (no fillers are allowed).
@@ -537,7 +537,7 @@ An auxiliary operation that is used to verify the correctness of the compiled si
 
 | Item | Type | Description
 |---|---|---
-|**merchantId**|*String*|Merchant ID assigned by the payment gateway.
+|**merchantId**|*String*|Merchant ID is vPOS Terminal ID / Gateway ID. (eg. M1TEST1234).
 |**dttm**|*String*|Date and time the request was sent in the format `YYYYMMDDHHMMSS`.
 |**signature**|*String*|Request signature, encoded in BASE64.
 
@@ -590,7 +590,7 @@ Operation to retrieve saved customer information.
 
 | Item | Type | Description
 |---|---|---
-|**merchantId**	|*String*|Merchant ID assigned by the payment gateway.
+|**merchantId**	|*String*|Merchant ID is vPOS Terminal ID / Gateway ID. (eg. M1TEST1234).
 |**customerId**	|*String*|Customer ID assigned in the e-shop, maximum length 50 characters.
 |**dttm**		|*String*|Date and time the request was sent in the format `YYYYMMDDHHMMSS`.
 |**signature**	|*String*|Request signature, encoded in BASE64.
