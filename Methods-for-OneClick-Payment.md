@@ -38,7 +38,7 @@ The operation detects the status of the OneClick template. It is recommended to 
 
 | Item | Type | Description
 |---|---|---
-|**merchantId**|*String*|Merchant ID assigned by the payment gateway.
+|**merchantId**|*String*|Merchant ID is vPOS Terminal ID / Gateway ID. (eg. M1TEST1234).
 |**origPayId**|*String*|payID *Oneclick template*.
 |**dttm**|*String*|Date and time the request was sent in the format `YYYYMMDDHHMMSS`.
 |**signature**|*String*|Request signature, encoded in BASE64.
@@ -101,7 +101,7 @@ The operation initiates a OneClick payment. The precondition is the existence of
 
 | Item | Type | Description
 |---|---|---
-|**merchantId** |*String*|Merchant ID assigned by the payment gateway.
+|**merchantId** |*String*|Merchant ID is vPOS Terminal ID / Gateway ID. (eg. M1TEST1234).
 |**origPayId** |*String*|PayID of previously created *Oneclick template*.
 |**orderNo** |*String*|The reference number of the order used for matching payments, which will also be stated on the bank statement. Numeric value, maximum length is 10 digits. 
 |**dttm** |*String*|Date and time the request was sent in the format `YYYYMMDDHHMMSS`.
@@ -304,7 +304,7 @@ The operation starts processing the OneClick payment.
 
 | Item | Type | Description
 |---|---|---
-|**merchantId**|*String*|Merchant ID assigned by the payment gateway
+|**merchantId**|*String*|Merchant ID is vPOS Terminal ID / Gateway ID. (eg. M1TEST1234).
 |**payId**|*String*|payID of *OneClick payment* created in the previous step using the `oneclick/init` operation.
 |**dttm**|*String*|Date and time the request was sent in the format `YYYYMMDDHHMMSS`.
 |fingerprint|*Object*|Additional data for payment authentication. If the `clientInitiated` = true in `oneclick/init`, then it is a mandatory parameter. See structure of [fingerprint](Methods-for-OneClick-payment#fingerprint).
