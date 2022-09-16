@@ -108,4 +108,4 @@ A webshop a részletes státusz adatokat arra használhatja, hogy jobb betekint�
 
 **A 6. számú státusz részletes státuszadatai (fizetés elutasítva – Payment declined)** a fizetés elutasításának vagy lejáratának okáról szolgáltatnak információt.
 
-** A 10. számú státusz részletes státuszadatai (fizetés visszatérítve / Payment returned)** lehetővé teszik a teljes összegű visszatérítés (az adott tranzakciónál további visszatérítés rögzítése már nem lehetséges) és a részösszeg-visszatérítés (az eredetileg engedélyezett összeg erejéig további visszatérítésekre van lehetőség) közti különbségtételt.
+**A 10. számú státusz részletes státuszadatai (fizetés visszatérítve / Payment returned)** lehetővé teszik a teljes összegű visszatérítés (az adott tranzakciónál további visszatérítés rögzítése már nem lehetséges) és a részösszeg-visszatérítés (az eredetileg engedélyezett összeg erejéig további visszatérítésekre van lehetőség) közti különbségtételt.
