@@ -60,7 +60,7 @@ A jelenleg támogatott verzió az 1.0. A fizetőoldal integráció régi API-ja,
 | Funkció | Hívás| 1.0 
 |:---|:---:|:---:
 | Egyszerű fizetés |`payment/init`|✔️
-| OneClick fizetés |`payment/oneclick`|✔️
+| OneClick fizetés |`oneclick/init`|✔️
 | Apple Pay |`applepay/init`|✔️
 | Google Pay |`googlepay/init`|✔️
 | Tranzakció sztornózása |`payment/reverse`|✔️
