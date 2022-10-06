@@ -41,7 +41,7 @@ The parameters in **bold** are mandatory for calls.
 |**dttm**|String|Date and time the request was sent in the format `YYYYMMDDHHMMSS`.
 |payOperation|*String*|Type of payment operation. Allowed values: `payment`, `oneclickPayment`. Default value: `payment`.
 |payMethod	|*String*|The type of implicit payment method to be offered to the customer. Allowed values:  `card` = card payment, `card#LVP` = card payment with _low value payment_. Default value: `card`.
-|**totalAmount**|*Number*|Total price in hundredths of the base currency. This value will be displayed on the payment gateway as the total amount to be paid. For 'HUF' currency the total amounts are accepted only in forints (no fillers are allowed).
+|**totalAmount**|*Number*|Total price in hundredths of the base currency. This value will be displayed on the payment gateway as the total amount to be paid. For 'HUF' currency the total amounts are accepted only in forints (value must be rounded to the whole forints, i.e. fillers are always set to 0). Examples: for USD 100.50 set up value 10050 (total amount is in minor units = in cents), for HUF 201 set up value 20100 (total amount is also in minor units, the value is rounded to the whole forints, so fillers are set to 0, the total amount value ends for HUF with "00" suffix).
 |**currency**	|*String*|Currency code. Allowed values: `HUF`, `EUR`, `USD`.
 |closePayment|*Boolean*|Indicates whether the payment should be automatically included in the closing and paid. Allowed values: `true` / `false`. Default value: `true`.
 |**returnUrl**	|*String*|URL address to which the client will be redirected back to the e-shop after payment. Maximum length 300 characters. Specification of [return values](Basic-methods#eshop-return-params) see below.
