@@ -113,7 +113,7 @@ See also description of payment method [Apple Pay](Apple-Pay).
 |**orderNo**	|*String*|The reference number of the order used for matching payments, which will also be stated on the bank statement. Numeric value, maximum length is 10 digits.
 |**dttm**|String|Date and time the request was sent in the format `YYYYMMDDHHMMSS`.
 |**clientIp**|String|IP address of the customer (his browser) accessing the merchant's e-shop, ipv4 or ipv6 format.
-|**totalAmount**|*Number*|Total price in hundredths of the base currency. This value will be displayed on the payment gateway as the total amount to be paid. For 'HUF' currency the total amounts are accepted only in forints (no fillers are allowed).
+|**totalAmount**|*Number*|Total price in hundredths of the base currency. This value will be displayed on the payment gateway as the total amount to be paid. For 'HUF' currency the total amounts are accepted only in forints (value must be rounded to the whole forints, i.e. fillers are always set to 0). Examples: for USD 100.50 set up value 10050 (total amount is in minor units = in cents), for HUF 201 set up value 20100 (total amount is also in minor units, the value is rounded to the whole forints, so fillers are set to 0, the total amount value ends for HUF with "00" suffix).
 |**currency**	|*String*|Currency code. Allowed values: `HUF`, `EUR`, `USD`.
 |closePayment|*Boolean*|Indicates whether the payment should be automatically included in the closing and paid. Allowed values: `true` / `false`. Default value: `true`.
 |**payload**|*String*|JSON data received by Apple Pay merchant (`paymentData` attribute in received [data](Apple-Pay#apple-pay-session) od Apple Pay). The merchant encodes as BASE64 and then passes in the `payload` parameter.
