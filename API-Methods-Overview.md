@@ -54,12 +54,3 @@ The Google Pay payment method requires the merchant to implement the following o
 |[googlepay/init](Methods-for-Google-Pay#googlepay-init-operation)|Initialisation of Google Pay payments for googlepay@shop.
 |[googlepay/process](Methods-for-Google-Pay#googlepay-process-operation)|Start of Google Pay payment process.
 
-
-
-### Auxiliary methods
-
-The following operations are optional: 
-
-|Method| Description
-|---|---
-|[echo/customer](Basic-methods#echo-customer-operation)|Operation to retrieve the stored customer data.
