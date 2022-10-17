@@ -58,7 +58,7 @@ TEXT_TO_SIGN = "M1MIPS0000|5547|20220125131559|payment|card|123400|HUF|true|http
 
 signature = BASE64_ENCODE(RSA_SIGN(TEXT_TO_SIGN))
 ```
-As can be seen, the optional `customerId` parameter is not filled in the request, nor is it part of the `TEXT_TO_SIGN` value. The value of `merchantData` is followed by the value of the parameter `language` - without the need to insert an extra delimiter `|` for an empty parameter. 
+As can be seen, the optional `ttlSec` parameter is not filled in the request, nor is it part of the `TEXT_TO_SIGN` value. The value of `language` is the last parameter - without the need to insert an extra delimiter `|` for an empty parameter. 
 
 When creating a `TEXT_TO_SIGN` value, the order of the items in the JSON request does not matter, which is determined by the order of the parameters specified in this specification.
 
