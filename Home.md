@@ -67,5 +67,10 @@ A jelenleg támogatott verzió az 1.0. A fizetőoldal integráció régi API-ja,
 | A tranzakció manuális zárása és elküldése elszámolásra és a részleges fizetés beszedése  |`payment/close`|✔️ 
 | Tranzakció-visszatérítés |`payment/refund`|✔️
 | A fizetőoldal elérhetőségének ellenőrzése |`echo`|✔️
-| Ügyfél ellenőrzése |`echo/customer`|✔️
+
+## Dokumentáció módosítások és frissítések
+
+| Dátum| Változás
+|:---:|:---:
+| 13.10.2022 | a nem használt, vagy szükségtelen `echo/customer` funkció, illetve`customerId` és`customerCode` paraméterek eltávolítva
 
