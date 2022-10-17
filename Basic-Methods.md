@@ -9,7 +9,6 @@
 |[payment/close](Basic-methods#payment-close-operation)|This operation inserts authorised uncharged payment into settlement.
 |[payment/refund](Basic-methods#payment-refund-operation)|This operation requests full or partial refund for the buyer.
 |[echo](Basic-methods#echo-operation)|Operations to verify the availability of the payment gateway or to verify the signature of the message for easier integration.
-|[echo/customer](Basic-methods#echo-customer-operation)|Operation to retrieve stored customer information.
 
 
 The following diagram shows the course of payment by card at the gateway:
@@ -50,12 +49,9 @@ The parameters in **bold** are mandatory for calls.
 |customer   |*Object*|Additional customer purchase data. See detailed description of the structure [`customer`](Purchase-metadata#customer).
 |order   |*Object*|Additional purchase data related to the order. See detailed description of the structure  [`order`](Purchase-metadata#order).
 |merchantData	|*String*|Any arbitrary data that will be returned in the redirect from the payment gateway to the merchant's site. These can be used, for example, to maintain the continuity of the process on the e-shop, they must be coded in BASE64. Maximum length after encoding 255 characters.
-|customerId		|*String*|Unique customer ID assigned by the e-shop. Maximum length 50 characters. It is used when saving the card and its subsequent use during the next visit to this e-shop.
 **language**|*String*|Preferred language version to be displayed to the customer at the payment gateway. Allowed values: `hu`,`en`,`de`,`fr`,`cs`,`it`,`ja`,`pl`,`pt`,`ro`,`ru`,`sk`,`es`,`tr`,`vi`,`hr`,`sl`,`sv`.
 |ttlSec	|*Number*|payment life setting, in seconds, min. allowed value 300, max. allowed value 1800 (5-30 min). Payment lifetime is calculated from the moment of `payment/init` call.
 |**signature**	|*String*|Request signature, encoded in BASE64.
-
->Note: if `payOperation` is set to `oneclickPayment`, the passed `customerId` parameter is ignored. When processing the *payment template* only a new card can be entered in the payment gateway interface, it is not possible to pay with a previously saved card.
 
 -----
 >#### **item** - Cart item (object *cart*) <a name="cart-items">&nbsp;</a>
@@ -171,7 +167,6 @@ The parameters in **bold** are mandatory for calls.
 |**resultCode**|*Number*|The result of the operation, [see list](API-integration#operation-return-code).
 |**resultMessage**|*String*|Text description of the operation result.
 |paymentStatus|*Number*|Payment status, see [payment lifecycle](Fizetés-életciklus#trx-life-cycle).
-|customerCode|*String*|Custom payment code for delivery to the customer. Returns only in the response for `payOperation` set to `customPayment` and only if the payment is in the *Payment created* (1) state.
 |statusDetail|*String*|The detailed status of the payment contains, for example, the reason for the payment being rejected, see [description](Fizetés-életciklus#status-detail).
 |**signature**|*String*|Response signature, encoded in BASE64.
 
@@ -186,19 +181,6 @@ The parameters in **bold** are mandatory for calls.
   "resultCode": 0,
   "resultMessage":"OK",
   "paymentStatus": 1,
-  "signature":"base64-encoded-response-signature"
- }
-```
-
-***Example for return values for the payment/init operation -- a successful custom-made payment:***
-```JSON
-{
-  "payId":"ff41e84b7e33@HA",
-  "dttm":"20220125131601",
-  "resultCode": 0,
-  "resultMessage":"OK",
-  "paymentStatus": 1,
-  "customerCode": "E61EC8",
   "signature":"base64-encoded-response-signature"
  }
 ```
@@ -581,51 +563,3 @@ Note: parameter values must be "URL encoded".
  }
 ```
 
---------
-### <i class="icon-refresh"></i>`echo/customer` method <a name="echo-customer-operation">&nbsp;</a>
-
-```POST https://api.khpos.hu/api/v1.0/echo/customer```
-
-Operation to retrieve saved customer information. 
-
-| Item | Type | Description
-|---|---|---
-|**merchantId**	|*String*|Merchant ID is vPOS Terminal ID / Gateway ID. (eg. M1TEST1234).
-|**customerId**	|*String*|Customer ID assigned in the e-shop, maximum length 50 characters.
-|**dttm**		|*String*|Date and time the request was sent in the format `YYYYMMDDHHMMSS`.
-|**signature**	|*String*|Request signature, encoded in BASE64.
-
-
-------
-
-***Example of request:***
-```JSON
-{
-  "merchantId":"M1MIPS0000",
-  "customerId":"customer@example.com",
-  "dttm":"20220125133015",
-  "signature":"base64-encoded-request-signature"
-}
-```
-
-#### Return values <a name="echo-customer-return-values">&nbsp;</a>
-
-
-| Item | Type | Description
-|---|---|---
-|**customerId**|*String*|Customer ID assigned in the e-shop.
-|**dttm**|*String*|Date and time of the response in the format `YYYYMMDDHHMMSS`.
-|**resultCode**|*Number*|The result of the operation, [see list](API-integration#operation-return-code).
-|**resultMessage**|*String*|Text description of the operation result.
-|**signature**|*String*|Request signature, encoded in BASE64.
-
-***Example of return values:***
-```JSON
-{
-  "customerId":"customer@example.com",
-  "dttm":"20220125133015",
-  "resultCode": 800,
-  "resultMessage":"Customer not found",
-  "signature":"base64-encoded-response-signature",
- }
-```
