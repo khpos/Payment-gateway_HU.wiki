@@ -270,7 +270,4 @@ Return code list <a name="operation-return-code">&nbsp;</a>
 |730	|**Oneclick template customer rejected** (the OneClick template was cancelled at the customer's request)
 |740	|**Oneclick template payment reversed** (OneClick template has been reversed)
 |750	|**Cardholder account closed** (OneClick template was cancelled due to the closed cardholder account)
-|800	|**Customer not found** (customer identified by `customerId` not found)
-|810	|**Customer found, no saved card(s)** (the customer identified using the `customerId` was found but has no previously stored cards at the payment gateway)
-|820	|**Customer found, found saved card(s)** (the customer identified using `customerId` was found and has cards stored on the payment gateway)
 |900	|**Internal error** (internal request processing error)
