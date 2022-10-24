@@ -16,13 +16,13 @@ A fizetőoldal ismeri azt a *nyilvános kulcsot*, amelynek segítségével ellen
  5. A *privát kulcsot* eltárolja a kereskedő számítógépén;
  6. A *nyilvános kulcsot* biztonságos csatornán keresztül továbbítja a payment gateway / fizetőoldal felé.
 
-**Integráció**: Ekkor a kereskedő elindíthatja az webshop fejlesztés és a fizetőoldal integrációját. A privát kulcs a fejlesztő részére továbbításra kerül, az integráció tesztelése a nyilvános iGateway-en történik. Létrehozása után a kulcs automatikusan használhatóvá válik.
+**Integráció**: Ekkor a kereskedő elindíthatja az webshop fejlesztés és a fizetőoldal integrációját. A privát kulcs a fejlesztő részére továbbításra kerül, az integráció tesztelése a nyilvános sandboxban történik. Létrehozása után a kulcs automatikusan használhatóvá válik.
 
 > **Integrációs környezet (teszteléshez)**
 >
 > A webshop tesztelése és a fizetőoldal eAPI-be való integrálása érdekében a kereskedő a `https://api.sandbox.khpos.hu` webhelyen elérhető integrációs környezet (az ún. Sandbox) használatával történik.
 >
-> A 3DS hitelesítés és fizetés engedélyezés feldolgozása szimulátor segítségével történik, továbbá a fizetőoldal más funkcionalitásai, ezen belül az eAPI és a felhasználói felület is ugyanolyanok, mint az éles környezetben. A kereskedő tesztelheti a webshopból a fizetőoldalra való átirányítást és fordítva (paraméterek cseréje), továbbá ellenőrizheti a fizetőoldal felhasználói felületét – a kereskedő, elérhetőségi adatait, a bevásárló kosár tartalmát.
+> A 3DS2 hitelesítés és fizetés engedélyezés feldolgozása szimulátor segítségével történik, továbbá a fizetőoldal más funkcionalitásai, ezen belül az eAPI és a felhasználói felület is ugyanolyanok, mint az éles környezetben. A kereskedő tesztelheti a webshopból a fizetőoldalra való átirányítást és fordítva (paraméterek cseréje), továbbá ellenőrizheti a fizetőoldal felhasználói felületét – a kereskedő, elérhetőségi adatait, a bevásárló kosár tartalmát.
 
 **Jóváhagyás** - Az integrációs folyamat befejezését követően a kereskedő és elvégzi az [előírt teszteket](Éles-környezet-aktiválása), majd értesíti a K&H Pénzforgalmi szolgáltatót, aki, ellenőrzi az integráció helyességét. Ha az eredmény pozitív, megtörténik a kereskedő aktiválása.  
 
