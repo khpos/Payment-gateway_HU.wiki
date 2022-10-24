@@ -63,6 +63,7 @@ A jelenleg támogatott verzió az 1.0. A fizetőoldal integráció régi API-ja,
 | OneClick fizetés |`oneclick/init`|✔️
 | Apple Pay |`applepay/init`|✔️
 | Google Pay |`googlepay/init`|✔️
+| Tranzakció státusz lekérdezése |`payment/status`|✔️
 | Tranzakció sztornózása |`payment/reverse`|✔️
 | A tranzakció manuális zárása és elküldése elszámolásra és a részleges fizetés beszedése  |`payment/close`|✔️ 
 | Tranzakció-visszatérítés |`payment/refund`|✔️
