@@ -104,3 +104,25 @@ Az aktuálisan érvényes tanúsítvány megtalálható a [https://api.khpos.hu]
 ## A generált kulcsot nem lehet letölteni Safari böngészővel
 
 A Safari régebbi verziói nem töltik le automatikusan a [kulcsgeneráló alkalmazás](https://pay.khpos.hu/keygen/) segítségével létrehozott kulcsokat, és a kulcs csak a böngészőben jelenik meg. Amennyiben nem tudja a Safarit újabb verzióra frissíteni, javasoljuk, hogy manuálisan tárolja a kulcsot a ⌘+S billentyűkombináció segítségével.
+
+## A 3DS SDK hibát ad a 1310-es hibakóddal és a "Sikertelen tanúsítványlánc ellenőrzése az acsSignedContentből" hibaüzenetet a sandbox környezetben
+
+A 3DS SDK használatával végzett hitelesítés sikeres teszteléséhez a sandbox (integrációs) környezetben a következő teszt Monet+ CA tanúsítványt kell konfigurálni a 3DS SDK-n belül. Ezt a tanúsítványt a sandbox környezetben a „kibocsátó” szimulátor oldalán használják, ugyanazt a tanúsítványt (VISA és MasterCard kártyákhoz is) kell használni a 3DS SDK-n belül. A tanúsítvány a kicserélt adatok védelmére szolgál.
+
+```
+MIIDRTCCAi2gAwIBAgIJAJLLxUToqEONMA0GCSqGSIb3DQEBBQUAMDkxCzAJBgNVBAMMAmNhMQ4wDAY
+DVQQKDAVNb25ldDENMAsGA1UEBwwEWmxpbjELMAkGA1UECAwCQ1owHhcNMTkwNTAyMTA1MDI4WhcNMz
+kwNDI3MTA1MDI4WjA5MQswCQYDVQQDDAJjYTEOMAwGA1UECgwFTW9uZXQxDTALBgNVBAcMBFpsaW4xC
+zAJBgNVBAgMAkNaMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApdbbhP/jFppHzJlvwAfs
+3OJwf6aE4KHtQNX9OxZQEYU9oIaka1skt6cDdYPgnBq0V/NZyT6QhELQH0Jz1ODO7k54uDfHPKVa6q2
+SCMHgtWzS1MnATTIs4Tk1MZmaUffcq0i8FZCkDUaTMvw3zjNXKNK63CTmzbZn780X5DsrOLe7PZhjY0
+Oh3/xHmkPJxv6VyrQZrwS7sLVnHRNehubpcdRbSjTQ6vKvJijHFVLWWOaMCNF1mCpNNlx2ryhI2B28/
+hjUoiWZOkuXENe2Zd6uGiyq4L3G6u5xQtb3agKYScly/Wsf4Um6WX/Fxq9rjvGFiuF8Taoat3UsC2WI
+RiweswIDAQABo1AwTjAdBgNVHQ4EFgQUetOWxknkAOSnbLkRKuaCrEnTEAMwHwYDVR0jBBgwFoAUetO
+WxknkAOSnbLkRKuaCrEnTEAMwDAYDVR0TBAUwAwEB/zANBgkqhkiG9w0BAQUFAAOCAQEAiobsm/gVej
+bD+bskg62Gg/X6dqn7TcixKT5EqseyIf32f+sUn2qG5UiK7L31wWzhhY5hvCrgDw0pHdVKNxC0Hm6DC
+bnEExHUxXJWZi3F51xj4VHlrn6ZcVbTG79S30fxe4X2XNlXpdIGuTmPY4pl9p7YnB8edDJXpaP5BltJ
+xTVhVIjwf7zxFemhW1ADOCg+Rv5SuakQjlR7Q2hKk0d7S/4urcEWRJABf4b4RsWJ/p7KJlBHRYSIX2z
+DOKfsBRly5VIJhSgU9+gqztybhmTaBkapilSLSBNR0tTAeDZWlHz4Lbfx0IqF9FE4AukC4Lyqj6n/xg
+Nvs8PfBjNaTLluIw==
+```
