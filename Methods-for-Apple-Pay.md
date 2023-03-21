@@ -123,6 +123,7 @@ See also description of payment method [Apple Pay](Apple-Pay).
 |order   |*Object*|Additional purchase data related to the order. See detailed description of the structure  [`order`](Purchase-metadata#order).
 |sdkUsed |*Boolean*|Indicates whether payment authentication is performed via 3DS SDK (in case of mobile application) or not (payment via browser). Allowed values: `true` / `false`. Default value: `false`.
 |merchantData|String|Any auxiliary data that the merchant passes to the gateway must be encoded in BASE64. The maximum length after encoding is 255 characters.
+|language|*String*|Preferred language version to be used in case the payment confirmation is required. Allowed values: `hu`,`en`,`de`,`fr`,`cs`,`it`,`ja`,`pl`,`pt`,`ro`,`ru`,`sk`,`es`,`tr`,`vi`,`hr`,`sl`,`sv`.
 |ttlSec	|*Number*|Payment life setting, in seconds, min. allowed value 300, max. allowed value 1800 (5-30 min). Default value: 1800. Payment lifetime is calculated from the moment of `applepay/init` call.
 |**signature**	|*String*|Request signature, encoded in BASE64.
 
