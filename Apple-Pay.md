@@ -92,8 +92,8 @@ A fenti eljárás biztosítja annak a kulcsnak a biztonságos generálását, am
  
 1. A [https://developer.apple.com/](https://developer.apple.com/), felületen létrehozott kereskedő azonosítóhoz válassza ki az "Add domain" lehetőséget az "Apple Pay Payment Processing on the Web” menüpontból.
 1. Adja meg a kereskedő webáruházának megfelelő domaint.
-1. Töltse le a `apple-developer-merchantid-domain-association.txt`fájlt és helyezze el a megfelelő `.well-known`  könyvtárba a webszerver gyökerében.
-1. Ellenőrizze [https://developer.apple.com/](https://developer.apple.com/) (az Apple ellenőrzi, hogy a megadott domain rendelkezik-e az `apple-developer-merchantid-domain-association.txt`fájlal és ellenőrzi annak konzisztenciáját)
+1. Töltse le a `apple-developer-merchantid-domain-association.txt` fájlt és helyezze el a megfelelő `.well-known` könyvtárba a webszerver gyökerében.
+1. Ellenőrizze [https://developer.apple.com/](https://developer.apple.com/) (az Apple ellenőrzi, hogy a megadott domain rendelkezik-e az `apple-developer-merchantid-domain-association.txt` fájlal és ellenőrzi annak konzisztenciáját)
 
 **Megjegyzés:** A fent leírt Apple Pay domain érvényesítését rendszeresen meg kell újítani, mivel annak érvényessége korlátozott.
 
@@ -107,7 +107,7 @@ openssl req -new -newkey-rsa: 2048 -nodes -keyout merchant_identity.key -out mer
 ```
 2. Az előző részben létrehozott Kereskedő azonosítóhoz válassza ki a "Create Certificate" lehetőséget az "Apple Pay Merchant Identity Certificate" menüpontból.
 1. Töltse fel az első lépésben létrehozott `merchant_identity.csr` fájlt
-1. Töltse le a létrehozott "Apple Pay Merchant Identity Certificate” tanúsítvány (`.CER`kiterjesztésű fájl, `merchant_identity.cer` az alábbi leírásban kerül felhasználásra)
+1. Töltse le a létrehozott "Apple Pay Merchant Identity Certificate” tanúsítvány (`.CER` kiterjesztésű fájl, `merchant_identity.cer` az alábbi leírásban kerül felhasználásra)
 1. A `merchant_identity.key` and `merchant_identity.cer` fájlokat a kereskedő állítja be a webáruház konfigurációjában, hogy azok segítségével - egy  ügyféltanúsítványt használva -  HTTPS-kapcsolatokat lehessen létesíteni az Apple szervereihez az *Apple Pay Session* eléréséhez ([lásd alább az Apple Pay munkamenet indításának leírását](Apple-Pay#apple-pay-session)).
  
 **Megjegyzés:** A tanúsítvány érvényességi ideje 25 hónap. Tehát az érvényességi idő lejárta előtt le kell cserélni a tanúsítványt. Az "Apple Pay Merchant Identity Certificate" csak a kereskedői oldalon használatos. A payment gateway-nek / vPOSnak nincs szüksége erre az *applepay@shop*-hoz, és nem működik vele.
