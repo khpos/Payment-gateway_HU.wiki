@@ -17,7 +17,7 @@ Az Apple Pay a böngészőben (csak a Safarin a Mac OS, iOS, iPadOS rendszereken
  
 ## Apple Pay tranzakciók kezelése a K&H Pénzforgalmi szogáltató payment gateway / vPOS-által
  
-Az Apple Pay fizetés - az ügyfél beavatkozásától eltekintve - minden szempontból szabályos kártyás fizetésnek minősül. A fizetés engedélyezések, és az olyan műveletek, mint a [manuális tranzakció lezárás](Basic-Methods#payment-close-operation), [Részfizetések kezelése](Részfizetések-kezelése) és [visszatérítések végrehajtása] (Basic-Methods#payment-refund-operation) megegyeznek a szokásos kártyás tranzakciókkal.
+Az Apple Pay fizetés - az ügyfél beavatkozásától eltekintve - minden szempontból szabályos kártyás fizetésnek minősül. A fizetés engedélyezések, és az olyan műveletek, mint a [manuális tranzakció lezárás](Basic-Methods#payment-close-operation), [Részfizetések kezelése](Részfizetések-kezelése) és [visszatérítések végrehajtása](Basic-Methods#payment-refund-operation) megegyeznek a szokásos kártyás tranzakciókkal.
  
 ## Apple Pay vagy OneClick
  
