@@ -114,7 +114,7 @@ openssl req -new -newkey-rsa: 2048 -nodes -keyout merchant_identity.key -out mer
  
 ### Az Apple Pay integrálása a kereskedő webáruházába
  
-Az Apple lehetővé teszi az Apple Pay integrálását a kereskedő webáruházába a **Payment Request API** (iOS 11.3 vagy újabb verzió esetén) vagy az **Apple Pay JS** (iOS 10 vagy újabb verzió esetén) használatával. A konkrét keretrendszer kiválasztása a kereskedőn múlik. A *Payment Request API* esetében javasoljuk az *Apple Pay JS* implementálását back up funkciónak. [Részletes információk itt érhetők el.](https://developer.apple.com/documentation/apple_pay_on_the_web/choosing_an_api_for_implementing_apple_pay_on_your_website).
+Az Apple lehetővé teszi az Apple Pay integrálását a kereskedő webáruházába a **Payment Request API** (iOS 11.3 vagy újabb verzió esetén) vagy az **Apple Pay JS** (iOS 10 vagy újabb verzió esetén) használatával. A konkrét keretrendszer kiválasztása a kereskedőn múlik. A *Payment Request API* esetében javasoljuk az *Apple Pay JS* implementálását back up funkciónak. [Részletes információk itt érhetők el](https://developer.apple.com/documentation/apple_pay_on_the_web/choosing_an_api_for_implementing_apple_pay_on_your_website).
  
 Egy példa az *Apple Pay JS* integrálására a következő címen érhető el [https://applepaydemo.apple.com/](https://applepaydemo.apple.com/) - itt található az Apple Payments szolgáltatás javascript integrálásának részletes leírása. A kereskedőnek a webáruház oldalán kell beállítania a fizetési paramétereket (ár, kosár, elfogadott kártyák stb.), és két végpontot kell létrehoznia az Apple Pay munkamenet beállításához és a tranzakció engedélyezéséhez.
  
