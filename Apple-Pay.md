@@ -118,11 +118,11 @@ Az Apple lehetővé teszi az Apple Pay integrálását a kereskedő webáruház�
  
 Egy példa az *Apple Pay JS* integrálására a következő címen érhető el [https://applepaydemo.apple.com/](https://applepaydemo.apple.com/) - itt található az Apple Payments szolgáltatás javascript integrálásának részletes leírása. A kereskedőnek a webáruház oldalán kell beállítania a fizetési paramétereket (ár, kosár, elfogadott kártyák stb.), és két végpontot kell létrehoznia az Apple Pay munkamenet beállításához és a tranzakció engedélyezéséhez.
  
-### Végpont létrehozása az Apple Pay Session (Apple Pay munkamenet) indításához <a name="apple-pay-session">&nbsp;</a>
+### Végpont létrehozása az Apple Pay Session (Apple Pay munkamenet) indításához
  
 A kereskedő a webáruház oldalán egy végpontot hoz létre az *Apple Pay Session* kezdeményezéséhez. A kereskedő végrehajtja a *HTTPS* kérést a kérésből kapott *validationUrl*-ra (az Apple szerver hívása, amely érvényesíti a kérést és elindítja az *Apple Pay Session* munkamenetét). Ezenkívül a kapcsolat létrehozásához szükség van a továbbiakra:  [Apple Pay Kereskedő Fizetési tanusítványra](Apple-Pay#generate-apple-pay-merchant-identity-cert) és [Apple Dokumentáció](https://developer.apple.com/documentation/apple_pay_on_the_web/apple_pay_js_api/requesting_an_apple_pay_payment_session).
  
-### Végpont létrehozása, ahova az engedélyezési kérést kell küldeni
+### Végpont létrehozása, ahova az engedélyezési kérést kell küldeni <a name="apple-pay-an-endpoint-to-send-an-authorization-request-implementation">&nbsp;</a>
  
 A kereskedő a webáruház oldalán létrehoz egy végpontot, amelyen keresztül feldolgozza az engedélyezési kérelmet. A JSON formátumban kapott adatok a következő szerkezetűek (az egyes attribútumok értékei az egyértelműség érdekében lerövidítve szerepelnek):
  
