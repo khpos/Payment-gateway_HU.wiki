@@ -10,9 +10,9 @@ Ezt az esetek többségében a helytelen aláírás okozza. A leggyakoribb hibá
 
 Az aláírás létrehozásához és ellenőrzéséhez SHA-256 alapú algoritmust kell használni. Például Java-ban használja a „SHA256withRSA” algoritmust a `java.security.Signature` osztály inicializálásához, PHP-ban pedig az „OPENSSL_ALGO_SHA256” algoritmust az `openssl_sign()` és az `openssl_verify()` funkcióhoz.
 
- [Példa Java-ban megvalósított titkosítási műveletre](https://github.com/khpos/Payment-gateway_HU/blob/master/examples/eApi%20v1.0/java/eAPI-v10-hu-connector/src/main/java/cz/monetplus/mips/eapi/v10hu/service/CryptoServiceImpl.java)
+ [Példa Java-ban megvalósított titkosítási műveletre](https://github.com/khpos/Payment-gateway_EN/blob/main/examples/eApi%20v1.0/java/eAPI-v10-hu-connector/src/main/java/cz/monetplus/mips/eapi/v10hu/service/CryptoServiceImpl.java)
 
-[Példa .NET keretrendszerben megvalósított titkosítási műveletre](https://github.com/khpos/Payment-gateway_HU/blob/master/examples/eAPI%20v1.0/dotNET/KhpsGatewayExampleSnippet.cs)
+[Példa .NET keretrendszerben megvalósított titkosítási műveletre](https://github.com/khpos/Payment-gateway_EN/blob/main/examples/eApi%20v1.0/dotNET/KHGTWDemo/KHGatewayClientExample/Security/Crypto.cs)
 
 ## Hány tétel adható hozzá a kosárhoz?
 
@@ -63,7 +63,7 @@ $publicKey = openssl_get_publickey ( $content );
 
 ### .NET
 
-Example of sign() and verify() operations [in this snippet](https://github.com/khpos/Payment-gateway_HU/blob/master/examples/eAPI%20v1.0/dotNET/KhpsGatewayExampleSnippet.cs).
+Example of sign() and verify() operations [in this snippet](https://github.com/khpos/Payment-gateway_EN/blob/main/examples/eApi%20v1.0/dotNET/KHGTWDemo/KHGatewayClientExample/Security/Crypto.cs).
 
 ## A fizetés/feldolgozás hívás „404 Nem található” HTTP-állapottal tér vissza
 
