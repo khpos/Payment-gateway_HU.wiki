@@ -78,6 +78,7 @@ Használja a [`CET/CEST` időzónát](API-Integration#dttm-validation). A fizet�
 Az eAPI hívásokban szereplő JSON kérésekben UTF-8 kódolást kell használni.
 
 ## SSL hiba miatt sikertelen a fizetés konfigurálása
+
 Lehetséges, hogy nem támogatott/régi OpenSSL verziót, esetleg SSL v2/v3, TLS v1.0, illetve TLS v1.1 titkosítási protokollt használ. Ha a rendszer SSL hibát jelez, javasoljuk, hogy frissítsen egy TLS v1.2 protokollt támogató OpenSSL verzióra.
 ```
 reason: error:14077410:SSL routines:SSL23 _GET_SERVER_HELLO:sslv3 alert handshake failure
@@ -99,7 +100,6 @@ Ez azon ügyfelek számára fontos, akik beállították a megbízható tanúsí
 A kiszolgáló tanúsítványának érvényessége 2023. június 22-án, hétfőn lejár. Egy hónappal e dátum előtt közzétesszük a kiszolgálótanúsítvány cseréjének határidejét. Felhívjuk a figyelmét, hogy az új tanúsítványokkal együtt az összes felső szintű CA tanúsítvány is cserére kerül.
 
 Az aktuálisan érvényes tanúsítvány megtalálható a [https://api.khpos.hu](https://api.khpos.hu/api) webhelyen.
-
 
 ## A generált kulcsot nem lehet letölteni Safari böngészővel
 
