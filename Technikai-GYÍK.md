@@ -20,7 +20,7 @@ Az v1.0 eAPI használatakor minimum egy tételt (pl. „egyenlegfeltöltés”) 
 
 ## A payment/init művelet meghívásakor 900-as válaszkódot kapok
 
-Ügyeljen arra, hogy a kosárban lévő tételek helyes formátumban legyenek megadva. A fizetőoldal egy listát vár a 'cart' (kosár) paraméterhez rendelt tételekről, vagyis a tételeket abban az esetben is `[` és `]` közé kell tenni, ha csak egyetlen tétel van a kosárban.
+Ügyeljen arra, hogy a kosárban lévő tételek helyes formátumban legyenek megadva. A fizetőoldal egy listát vár a `cart` (kosár) paraméterhez rendelt tételekről, vagyis a tételeket abban az esetben is `[` és `]` közé kell tenni, ha csak egyetlen tétel van a kosárban.
 
 Helyes formátum: 
 ```
