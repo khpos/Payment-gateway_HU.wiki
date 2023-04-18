@@ -171,7 +171,7 @@ Response signature verification procedure <a name="response-verification">&nbsp;
 
 The signature contained in the `signature` parameter is always returned in responses from the payment gateway with the http response code `200` (for a more detailed description, see [API Integration](API-Integration)).
 
-Similarly as with the creation of the request signature, a `TEXT_TO_SIGN` is created from the individual response items to verify the signature of the response and the public key of the payment gateway is used to verify the signature.
+Similarly as with the creation of the request signature, a `TEXT_TO_SIGN` is created from the individual response items to verify the signature of the response and the [public key](https://github.com/khpos/Payment-gateway_HU/tree/master/keys) of the payment gateway is used to verify the signature.
 
 For the following response to create a payment using `payment/init`
 ```JSON
