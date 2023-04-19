@@ -33,7 +33,7 @@ Természetesen. Önnek semmit sem kell változtatnia az Ön oldalán, a fizetőo
 
 ### Mikor írják jóvá az összeget a bankszámlánkra?
 
-A kereskedőtől érkező fizetéseket a következő munkanap során írjuk jóvá 
+A kereskedőtől érkező fizetéseket a következő munkanap során írjuk jóvá. 
 
 ### Szükség lesz-e a technikai megvalósítás módosítására, ha a jövőben új funkciókat vezetnek be?
 
