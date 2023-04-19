@@ -29,7 +29,6 @@ Az Apple Pay webáruházban vagy mobilalkalmazásban történő használata sor�
  
 Az Apple Pay a kereskedők számára ingyenes. Az Apple a kártyakibocsátóktól szed díjat.
  
-
 ### Vásárlási (kosár) információk az Apple Pay számára és a payment gateway / vPOS 
  
 A tranzakció kezdeményezése során az Apple Pay-ben használja legalább a vásárlás megnevezését, vagy még jobb, ha a kosártartalmat ad meg. Az Apple Pay az ügyfél elsődleges kapcsolódási pontja a fizetés során. Ott az ügyfél hozzájárulását adja a fizetés teljesítéséhez. Az ügyfél nem találkozik a payment gateway-t / vPOSt az Apple Pay-jel történő fizetés során. Ezért a normál kártyás fizetéstől eltérően a kosártartalom nem kerül elküldésre a payment gateway-nek / vPOS-nak.
@@ -74,14 +73,14 @@ A payment gateway-jel / vPOS-szal történő integráción kívül a kereskedők
 1. Jelentkezzen be a [https://developer.apple.com/](https://developer.apple.com/) felületre
 1. Lépjen be a "Certificates, Identifiers & Profiles" menüpontba.
 1. Válassza ki a "Create Certificate” menüpontot az "Apple Pay Payment Processing Certificate" menüpontból
-1. Töltse fel a kereskedő által az előző lépésben létrehozott.CSR`fájlt a [K&H POS 24](https://manage.khpos.hu) felületre
-1. Töltse le a generált tanúsítványt - ez egy `.CER`kiterjesztésű fájl.
+1. Töltse fel a kereskedő által az előző lépésben létrehozott `.CSR` fájlt a [K&H POS 24](https://manage.khpos.hu) felületre
+1. Töltse le a generált tanúsítványt - ez egy `.CER` kiterjesztésű fájl.
 
 ### Az "Apple Pay Payment Processing Certificate" letöltése és aktiválása a K&H POS 24 rendszerben
 
 1. Jelentkezzen be a [K&H POS 24](https://manage.khpos.hu) rendszerbe és lépjen be a „Payment Gateways" menüpontba.
 1. Keresse meg a megfelelő payment gateway-t / vPOSt, amelyhez az "Apple Pay Payment Processing Certificate” tanúsítványt fel kell tölteni az Apple Pay-be.
-1. A kiválasztott payment gateway-en / vPOSon kattintson az "Apple Pay Certificates" ikonra, keresse meg a megfelelő tanúsítványt a tanúsítvány listában, és töltse fel az előző lépésben létrehozott .CER` kiterjesztésű fájlt.
+1. A kiválasztott payment gateway-en / vPOSon kattintson az "Apple Pay Certificates" ikonra, keresse meg a megfelelő tanúsítványt a tanúsítvány listában, és töltse fel az előző lépésben létrehozott `.CER` kiterjesztésű fájlt.
 1. Aktiválja a kiválasztott tanúsítványt a [K&H POS 24](https://manage.khpos.hu) felületen (egyszerre csak egy tanúsítvány lehet aktív, az aktív tanúsítványnak meg kell egyeznie a [https://developer.apple.com/](https://developer.apple.com/) felületen regisztrált érvényes "aktív" tanúsítvánnyal.
 
 A fenti eljárás biztosítja annak a kulcsnak a biztonságos generálását, amelyet a payment gateway / vPOS az Apple Pay tranzakció engedélyezéséhez szükséges adatokat tartalmazó *payload* dekódolásához használ. Csak a payment gateway / vPOS, mint a kulcs tulajdonosa, lesz képes visszafejteni és engedélyezni a payload-ot.
