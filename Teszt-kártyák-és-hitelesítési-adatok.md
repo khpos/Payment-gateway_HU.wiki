@@ -31,7 +31,7 @@ A következő tesztkártyák **a 3DS SDK-val integrált mobilalkalmazásból elv
 
 A fizetési sablon mintájául szolgáló legelső OneClick fizetés végrehajtásához használja a `4000007000030004` kártyát a fizetőoldalnál. Adjon meg bármilyen lejáratot, a CVC `100`-as értéket és az `1234` OTP kódot a fizetés megerősítésben.
 
-Ezt követő OneClick fizetéskor a visszaigazolás eredményének szimulációja a fizetés teljes összegétől függ - állítsa a `totalAmount` paramétert a [`oneclick/init`](Methods-for-OneClick-Payment#oneclick-init-operation)-n belül az alábbi táblázatban szereplő megfelelő értékre (a fizetési tétel teljes értéke az alap devizanem századrészében kifejezve, míg a ` currency ` paraméter esetében a szerződött devizanemet válassza).
+Ezt követő OneClick fizetéskor a visszaigazolás eredményének szimulációja a fizetés teljes összegétől függ - állítsa a `totalAmount` paramétert a [`oneclick/init`](Methods-for-OneClick-Payment#oneclick-init-operation)-n belül az alábbi táblázatban szereplő megfelelő értékre (a fizetési tétel teljes értéke az alap devizanem századrészében kifejezve, míg a `currency` paraméter esetében a szerződött devizanemet válassza).
 
 Az alábbiakban felsorolt kombinációk lehetővé teszik a fizetés ellenőrzésének tesztelését böngésző ujjlenyomattal vagy anélkül (ha böngésző ujjlenyomat szükséges, akkor az *actions.fingerprint.browserInit* struktúra az `oneclick/init` hívás válaszaként kerül visszaküldésre). Ezek a tesztek az ügyfél jelenlétében történő OneClick-fizetésekre vonatkoznak (azaz a `clientInitiated` paraméter értéke `true`).
 
