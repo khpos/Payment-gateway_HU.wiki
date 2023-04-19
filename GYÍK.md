@@ -24,8 +24,8 @@ A Visa és a Mastercard által kifejlesztett biztonsági technológia. Minden bi
 A fizetőoldalról, valamint a fizetési terminálokról (kivéve softpos) származó összes tranzakció a [K&H POS 24](https://mange.khpos.hu) rendszerben ellenőrizhető (a hozzáférési adatokért ellenőrizze a szerződését).
 
 ### Az eredeti megrendelésnek csak egy részét szállítottuk ki az ügyfélnek. Hogyan téríthetjük vissza a pénzt?
-Kérjük, használja a [`payment/refund`](Basic-Methods#payment-refund-operation)  API műveletet a részleges visszatérítés kezdeményezéséhez. 
 
+Kérjük, használja a [`payment/refund`](Basic-Methods#payment-refund-operation)  API műveletet a részleges visszatérítés kezdeményezéséhez. 
 
 ### Okostelefonokhoz és táblagépekhez is biztosítanak fizetőoldalt?
 
