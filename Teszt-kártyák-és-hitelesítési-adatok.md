@@ -8,7 +8,6 @@ Az integrációs környezetben a fizetőoldal tesztelése egy szimulátorban tö
 
 A visszaigazolás eredménye a használt tesztkártyától függ. Ha egy adott tesztkártyához a fizetés megerősítése szükséges, egy visszaigazoló képernyő jelenik meg, ahol az ügyfél egy numerikus (One Time Password - OTP) kódot ad meg. A szimulátor a megadott értéknek megfelelően jeleníti meg a fizetés visszaigazolásának eredményét. Ha a visszaigazolás sikeres, a későbbi fizetési engedélyezés csak a megadott CVC/CVV kódtól függ.
 
-
 ## Tesztkártyák
 
 A következő tesztkártyák az **az ügyfél böngészőjéből** történő fizetés visszaigazolásának tesztelésére szolgálnak.
@@ -35,7 +34,6 @@ Ezt követő OneClick fizetéskor a visszaigazolás eredményének szimulációj
 
 Az alábbiakban felsorolt kombinációk lehetővé teszik a fizetés ellenőrzésének tesztelését böngésző ujjlenyomattal vagy anélkül (ha böngésző ujjlenyomat szükséges, akkor az *actions.fingerprint.browserInit* struktúra az `oneclick/init` hívás válaszaként kerül visszaküldésre). Ezek a tesztek az ügyfél jelenlétében történő OneClick-fizetésekre vonatkoznak (azaz a `clientInitiated` paraméter értéke `true`).
 
-
 | teljes összeg | Ismertetés
 |:-:|---
 |**100 (1 HUF) vagy 10000 (100 HUF)**|Szimuláció a **sikeres** visszaigazolásról olyan esetekben, amikor az ügyfélnek nem kell megerősíteni a fizetést. A böngésző ujjlenyomat feldolgozása **szükséges** ehhez a kártyához. Az engedélyezés folytatódik, a fizetés visszaigazolása megtörténik.
@@ -45,11 +43,9 @@ Az alábbiakban felsorolt kombinációk lehetővé teszik a fizetés ellenőrzé
 |**500 (5 HUF) vagy 50000 (500 HUF)**| A fizetés ellenőrzésének szimulációja, beleértve a fizetés ügyfél általi megerősítését.A böngésző ujjlenyomat feldolgozása **nem szükséges** ehhez a kártyához. Az ügyfél egy, az egyszer használatos jelszó, azaz az OTP-kód megadására szolgáló hitelesítési képernyőt lát. A beírt értéktől függően kerül sor az ellenőrzés eredményének szimulálására:<br/>`1234` = sikeres visszaigazolás (az engedélyezés folytatódik, a fizetés megerősítésre kerül) <br/> mármilyen más kód = az ellenőrzés megtagadva, az engedélyezés nem folytatódik, a kifizetés elutasításra kerül.
 |**XXX**|A fentiektől eltérő összegek a fizetés visszaigazolásának szimulációját váltják ki, a fizetés ügyfél általi megerősítésével. A böngésző ujjlenyomat feldolgozása **szükséges** ehhez a kártyához. Az ügyfélnek egy hitelesítési képernyő fog megjelenni az OTP-kód megadásához. A beírt értéktől függően kerül sor a visszaigazolás eredményének szimulálására:<br/>`1234`  = sikeres visszaigazolás (az engedélyezés folytatódik, a fizetést a rendszer visszaigazolja)<br/>bármilyen más kód = a visszaigazolás elutasítva, az engedélyezés nem folytatódik, a fizetést a rendszer elutasítja.
 
-
-
 ## Apple Pay és Google Pay fizetések tesztelése integrációs környezetben
 
-Az Apple Pay és Google Pay fizetések esetében nem a valódi kártyaszámot használjuk az integrációs környezetben, a tesztkártya cseréje a fizetés teljes összegétől függ – a `totalAmount` paraméter beállítása itt: [`applepay/init`](Methods-for-Apple-Pay#applepay-init-operation) or [`googlepay/init`](Methods-for-Google-Pay#googlepay-init-operation) történik, az alábbi táblázatban megadott megfelelő értékre (a fizetési tétel teljes értéke az alap devizanem századrészében kifejezve, míg a ` currency ` paraméter tetszőlegesen választható).
+Az Apple Pay és Google Pay fizetések esetében nem a valódi kártyaszámot használjuk az integrációs környezetben, a tesztkártya cseréje a fizetés teljes összegétől függ – a `totalAmount` paraméter beállítása itt: [`applepay/init`](Methods-for-Apple-Pay#applepay-init-operation) or [`googlepay/init`](Methods-for-Google-Pay#googlepay-init-operation) történik, az alábbi táblázatban megadott megfelelő értékre (a fizetési tétel teljes értéke az alap devizanem századrészében kifejezve, míg a `currency` paraméter tetszőlegesen választható).
 
 Az alábbiakban felsorolt kombinációk lehetővé teszik a fizetés ellenőrzésének tesztelését böngésző ujjlenyomattal vagy anélkül (ha böngésző ujjlenyomat szükséges, akkor az *actions.fingerprint.browserInit* struktúra az *init* hívás válaszaként kerül visszaküldésre).
 
@@ -61,8 +57,6 @@ Az alábbiakban felsorolt kombinációk lehetővé teszik a fizetés ellenőrzé
 |**400 (4 HUF) vagy 40000 (400 HUF)**|A **sikertelen** ellenőrzés szimulációja (az ügyfélnek nem kell megerősítenie a fizetést). A böngésző ujjlenyomat feldolgozása **nem szükséges** ehhez a kártyához. Az engedélyezés nem folytatódik, a fizetés nem kerül visszaigazolásra.
 |**500 (5 HUF) vagy 50000 (500 HUF)**| A fizetés ellenőrzésének szimulációja, beleértve a fizetés ügyfél általi megerősítését.A böngésző ujjlenyomat feldolgozása **nem szükséges** ehhez a kártyához. Az ügyfél egy, az egyszer használatos jelszó, azaz az OTP-kód megadására szolgáló hitelesítési képernyőt lát. A beírt értéktől függően kerül sor az ellenőrzés eredményének szimulálására:<br/>`1234` = sikeres visszaigazolás (az engedélyezés folytatódik, a fizetés megerősítésre kerül) <br/> mármilyen más kód = az ellenőrzés megtagadva, az engedélyezés nem folytatódik, a kifizetés elutasításra kerül.
 |**XXX**|A fentiektől eltérő összegek a fizetés visszaigazolásának szimulációját váltják ki, a fizetés ügyfél általi megerősítésével. A böngésző ujjlenyomat feldolgozása **szükséges** ehhez a kártyához. Az ügyfélnek egy hitelesítési képernyő fog megjelenni az OTP-kód megadásához. A beírt értéktől függően kerül sor a visszaigazolás eredményének szimulálására:<br/>`1234`  = sikeres visszaigazolás (az engedélyezés folytatódik, a fizetést a rendszer visszaigazolja)<br/>bármilyen más kód = a visszaigazolás elutasítva, az engedélyezés nem folytatódik, a fizetést a rendszer elutasítja.
-
-
 
 ## Tranzakciók engedélyezési szabályai
 
@@ -79,6 +73,3 @@ Az alábbiakban felsorolt kombinációk lehetővé teszik a fizetés ellenőrzé
 ### Lejárati dátum
 
 Bármilyen jelenlegi vagy jövőbeli értéket megadhat HH/ÉÉ értékként. Az érték semmilyen módon nem befolyásolja az engedélyezés eredményét.
-
-
-
