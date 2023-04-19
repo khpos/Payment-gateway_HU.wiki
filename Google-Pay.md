@@ -76,7 +76,7 @@ Ha más fiókot használ regisztrációjához, mindenképpen tegyen meg még egy
 7. Alakítsa ki az új API módszereket a K&H payment gatewayhez csatlakozó back-end interfészén 
 [`googlepay/echo`](Methods-for-Google-Pay#googlepay-echo-operation); 
 [`googlepay/init`](Methods-for-Google-Pay#googlepay-init-operation); 
-[`googlepay/process`](Methods-for-Google-Pay#googlepay-process-operation)). A fejlesztéshez és teszteléshez kérjük, használja az integrációs környezetet („sandbox”). Az integrációs környezet automatikusan visszaadja a Google Pay tesztkörnyezetének paraméterezését (környezet: „TEST”). A teszteléshez használhatja telefonját és valódi kártyáit – a Google Pay tesztkörnyezet nem fogja ezeket a kártyákat a payment gateway-nak átadni (a számlája nem kerül terhelésre). Kérjük, figyelmesen olvassa el a [specification of API methods for Google Pay](Methods-for-Google-Pay).
+[`googlepay/process`](Methods-for-Google-Pay#googlepay-process-operation)). A fejlesztéshez és teszteléshez kérjük, használja az integrációs környezetet („sandbox”). Az integrációs környezet automatikusan visszaadja a Google Pay tesztkörnyezetének paraméterezését (környezet: `TEST`). A teszteléshez használhatja telefonját és valódi kártyáit – a Google Pay tesztkörnyezet nem fogja ezeket a kártyákat a payment gateway-nak átadni (a számlája nem kerül terhelésre). Kérjük, figyelmesen olvassa el a [specification of API methods for Google Pay](Methods-for-Google-Pay).
 
 Ha elkészült az integrációval a tesztkörnyezetben, és képes képernyőképeket készíteni az ügyfél fizetési folyamatáról, folytassa a következő lépésekkel:
 
