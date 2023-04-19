@@ -43,7 +43,7 @@ Az [Apple Pay](Apple-Pay)  a fizetési terminálokon elérhető egyértintéses 
 
 Minden sikeres fizetés a következő munkanapon kerül kifizetésre az Ön bankszámlájára. Részletes tranzakciós kimutatások állnak rendelkezésre a fizetések egyeztetéséhez. A kimutatások formátuma nem változik az új fizetőoldal bevezetésével. 
 Bármely fizetés visszatéríthető a [`fizetés/visszatérítés`](Basic-Methods#payment-refund-operation) művelettel (részben is, több alkalommal is, az eredeti fizetés összegéig) a sikeres fizetési engedélyezést követő 12 hónapon belül.
-A fizetőoldal lehetővé teszi azt is, hogy [az ügyfélnek az engedélyezett és a fizetéskor hitelesített összegnél alacsonyabb összeget számítson fel](Collecting-partial-card-payment) . Az engedélyezett összeg 7 napig zárolásra kerül az ügyfél számláján, azaz a kereskedő számára a fizetés erre az időszakra garantált. Jellemzően olyan helyzetekben fog alacsonyabb összegű elszámolást alkalmazni, amikor a vásárlás pontos összege nem ismert előre. Ez vonatkozhat például az olyan online élelmiszervásárlásra, amikor súly alapján elszámolt áruk is a vásárlás részét képezik.
+A fizetőoldal lehetővé teszi azt is, hogy [az ügyfélnek az engedélyezett és a fizetéskor hitelesített összegnél alacsonyabb összeget számítson fel](Collecting-partial-card-payment). Az engedélyezett összeg 7 napig zárolásra kerül az ügyfél számláján, azaz a kereskedő számára a fizetés erre az időszakra garantált. Jellemzően olyan helyzetekben fog alacsonyabb összegű elszámolást alkalmazni, amikor a vásárlás pontos összege nem ismert előre. Ez vonatkozhat például az olyan online élelmiszervásárlásra, amikor súly alapján elszámolt áruk is a vásárlás részét képezik.
 
 ## Támogatott API verziók
 
