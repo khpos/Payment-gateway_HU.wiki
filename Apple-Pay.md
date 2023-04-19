@@ -151,4 +151,4 @@ A kereskedő átveszi a `paymentData` paraméter tartalmát ...
 ``` JSON
 {"version": "EC_v1", "data": "zDwclQ1 ...", "signature": "MIAGCSqGSI ...", "header": {"ephemeralPublicKey": "MFkwEwY ...", "publicKeyHash" ":" bHAaZK2k0SM ... "," transactionId ":" 5324b499fab7 ... "}
 ```
-... Base64-be kódolja és továbbítja a K&H payment gateway-nek / vPOSnak elsőként a [`applepay/init`](Methods-for-Apple-Pay#applepay-init-operation) módszert hívja meg (tranzakció kezdeményezés), ahol a kereskedő elküldi a Base64-re átalakított `paymentData` adatokat a `payload` paraméterbe), részleteket az[Apple Pay eAPI methods specification](Methods-for-Apple-Pay) tartalmazza.
+... Base64-be kódolja és továbbítja a K&H payment gateway-nek / vPOSnak elsőként a [`applepay/init`](Methods-for-Apple-Pay#applepay-init-operation) módszert hívja meg (tranzakció kezdeményezés), ahol a kereskedő elküldi a Base64-re átalakított `paymentData` adatokat a `payload` paraméterbe), részleteket az [Apple Pay eAPI methods specification](Methods-for-Apple-Pay) tartalmazza.
