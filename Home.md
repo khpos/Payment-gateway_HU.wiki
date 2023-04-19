@@ -1,7 +1,6 @@
 ## Üdvözöljük a K&H Pénzforgalmi Szolgáltató új online fizetőoldalán!
 
-:arrow_right:  _Kérjük a jobb oldali tartalomjegyzéket használja navigációhoz_
-_ 
+:arrow_right:  _Kérjük a jobb oldali tartalomjegyzéket használja navigációhoz_ 
 
 A K&H Pénzforgalmi Szolgáltató új online fizetési megoldást vezet be, amely jelentősen kibővíti az Ön webáruházában vagy mobilalkalmazásában, az ügyfelek fizetési tranzakcióinak kényelmes lebonyolítására vonatkozó lehetőségeket . 
 Az új payment gateway / fizetőoldal teljes mértékben kiváltja a jelenlegi változatát, új kereskedői API-t és új fizetési módokat vezet be. 
