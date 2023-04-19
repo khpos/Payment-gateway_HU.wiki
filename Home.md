@@ -73,5 +73,4 @@ A jelenleg támogatott verzió az 1.0. A fizetőoldal integráció régi API-ja,
 
 | Dátum| Változás
 |:---:|:---
-| 13.10.2022 | a nem használt, vagy szükségtelen `echo/customer` funkció, illetve`customerId` és`customerCode` paraméterek eltávolítva
-
+| 13.10.2022 | a nem használt, vagy szükségtelen `echo/customer` funkció, illetve `customerId` és `customerCode` paraméterek eltávolítva
