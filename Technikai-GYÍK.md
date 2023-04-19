@@ -4,13 +4,13 @@ Ezt az esetek többségében a helytelen aláírás okozza. A leggyakoribb hibá
 
 – helytelen az aláírás kiszámításához használt karakterlánc, vagy hibás az aláírást kiszámoló algoritmus. További részletekért olvassa el az [integrációt és az API biztonságát](Integráció-és-biztonság) ismertető szakaszt.
 – helytelen titkos kulcsot használtak a kérés aláírásához (pl. Összekeveredtek az integrációs és az éles környezetben használt kulcsok).
-– 'payment/init' művelet során (pontosabban a 'closePayment' paraméterben) nem használható az alapesetben engedélyezett 'true', illetve 'false' érték – helyettük (php esetén) '1', illetve '0' használandó.
+– `payment/init` művelet során (pontosabban a `closePayment` paraméterben) nem használható az alapesetben engedélyezett `true`, illetve `false` érték – helyettük (php esetén) `1`, illetve `0` használandó.
 
 ## Milyen algoritmusra van szükség az aláírás létrehozásához és ellenőrzéséhez?
 
 Az aláírás létrehozásához és ellenőrzéséhez SHA-256 alapú algoritmust kell használni. Például Java-ban használja a „SHA256withRSA” algoritmust a `java.security.Signature` osztály inicializálásához, PHP-ban pedig az „OPENSSL_ALGO_SHA256” algoritmust az `openssl_sign()` és az `openssl_verify()` funkcióhoz.
 
- [Példa Java-ban megvalósított titkosítási műveletre](https://github.com/khpos/Payment-gateway_EN/blob/main/examples/eApi%20v1.0/java/eAPI-v10-hu-connector/src/main/java/cz/monetplus/mips/eapi/v10hu/service/CryptoServiceImpl.java)
+[Példa Java-ban megvalósított titkosítási műveletre](https://github.com/khpos/Payment-gateway_EN/blob/main/examples/eApi%20v1.0/java/eAPI-v10-hu-connector/src/main/java/cz/monetplus/mips/eapi/v10hu/service/CryptoServiceImpl.java)
 
 [Példa .NET keretrendszerben megvalósított titkosítási műveletre](https://github.com/khpos/Payment-gateway_EN/blob/main/examples/eApi%20v1.0/dotNET/KHGTWDemo/KHGatewayClientExample/Security/Crypto.cs)
 
@@ -23,11 +23,13 @@ Az v1.0 eAPI használatakor minimum egy tételt (pl. „egyenlegfeltöltés”) 
 Ügyeljen arra, hogy a kosárban lévő tételek helyes formátumban legyenek megadva. A fizetőoldal egy listát vár a `cart` (kosár) paraméterhez rendelt tételekről, vagyis a tételeket abban az esetben is `[` és `]` közé kell tenni, ha csak egyetlen tétel van a kosárban.
 
 Helyes formátum: 
+
 ```
 "cart":[ { "name":"Reservation", "quantity":1, "amount":10000 } ]
 ```
 
 Helytelen formátum: 
+
 ```
 "cart": { "name":"Reservation", "quantity":1, "amount":10000 }
 ```
@@ -80,6 +82,7 @@ Az eAPI hívásokban szereplő JSON kérésekben UTF-8 kódolást kell használn
 ## SSL hiba miatt sikertelen a fizetés konfigurálása
 
 Lehetséges, hogy nem támogatott/régi OpenSSL verziót, esetleg SSL v2/v3, TLS v1.0, illetve TLS v1.1 titkosítási protokollt használ. Ha a rendszer SSL hibát jelez, javasoljuk, hogy frissítsen egy TLS v1.2 protokollt támogató OpenSSL verzióra.
+
 ```
 reason: error:14077410:SSL routines:SSL23 _GET_SERVER_HELLO:sslv3 alert handshake failure
 ```
