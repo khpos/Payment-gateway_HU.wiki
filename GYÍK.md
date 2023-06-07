@@ -1,6 +1,6 @@
-## Small useful information
+## Hasznos információk / Small useful information
 
-| Hungarian | English
+| Magyar| English
 |:-:|---
 |**Kosár tartalom** javasoljuk paraméterként a teljes összeget (végösszeget) megjeleníteni - jelenleg max. két termék adható meg - a megadott paraméter(ek) a fizetési felületen megjelennek! Ennek figyelembevételével kell megadni az értéket.|**Cart content** we recommend to display the total amount (final amount) as a parameter - currently max. two products can be entered - the given parameter(s) will be displayed in the payment interface! The value should be entered taking this into account.
 |**Google ID**  a Google Pay Business Console-on belül, a cégprofiljában található: [Google Pay Business Console](https://pay.google.com/business/console/)|**Google ID**  located within Google Pay Business Console. Look at [Google Pay Business Console](https://pay.google.com/business/console/) website.
