@@ -43,6 +43,15 @@ Az alábbiakban felsorolt kombinációk lehetővé teszik a fizetés ellenőrzé
 |**500 (5 HUF) vagy 50000 (500 HUF)**|A fizetés ellenőrzésének szimulációja, beleértve a fizetés ügyfél általi megerősítését.A böngésző ujjlenyomat feldolgozása **nem szükséges** ehhez a kártyához. Az ügyfél egy, az egyszer használatos jelszó, azaz az OTP-kód megadására szolgáló hitelesítési képernyőt lát. A beírt értéktől függően kerül sor az ellenőrzés eredményének szimulálására:<br/>`1234` = sikeres visszaigazolás (az engedélyezés folytatódik, a fizetés megerősítésre kerül) <br/> mármilyen más kód = az ellenőrzés megtagadva, az engedélyezés nem folytatódik, a kifizetés elutasításra kerül.
 |**XXX**|A fentiektől eltérő összegek a fizetés visszaigazolásának szimulációját váltják ki, a fizetés ügyfél általi megerősítésével. A böngésző ujjlenyomat feldolgozása **szükséges** ehhez a kártyához. Az ügyfélnek egy hitelesítési képernyő fog megjelenni az OTP-kód megadásához. A beírt értéktől függően kerül sor a visszaigazolás eredményének szimulálására:<br/>`1234`  = sikeres visszaigazolás (az engedélyezés folytatódik, a fizetést a rendszer visszaigazolja)<br/>bármilyen más kód = a visszaigazolás elutasítva, az engedélyezés nem folytatódik, a fizetést a rendszer elutasítja.
 
+## Kibocsátói és regionális korlátozások tesztelése
+
+| Kártyaszám | Leírás
+|:-:|---
+|**4407520211155310**|Ha csak K&H kártyákra kívánja korlátozni a kártyaelfogadást, kérjük, használja ezt a kártyát tesztelésre. Minden más kártya nem lesz használható - a kártya átjáróba történő bevitelekor a "kereskedő csak K&H kártyákat fogad el" soron belüli érvényesítési hibát kapja. 
+|**4550550001000207**|A Magyarországon kibocsátott kártyák kártya korlátozásának teszteléséhez készült. Ezt a kártyát a tesztelés során csak olyan kereskedők fogják használni, akik csak Magyarországon kibocsátott kártyákat kívánnak elfogadni. A kártya egy másik európai országban kibocsátott kártyát szimulál. 
+|**4543320001000205**|Európán kívül kibocsátott kártyát szimulál. Ezt a kártyát abban az esetben használja, ha csak Európában kibocsátott kártyákra vonatkozó elfogadási korlátozást szeretne tesztelni. Ez a kártya az USA-ban kibocsátott kártyát szimulálja.
+
+
 ## Apple Pay és Google Pay fizetések tesztelése integrációs környezetben
 
 Az Apple Pay és Google Pay fizetések esetében nem a valódi kártyaszámot használjuk az integrációs környezetben, a tesztkártya cseréje a fizetés teljes összegétől függ – a `totalAmount` paraméter beállítása itt: [`applepay/init`](Methods-for-Apple-Pay#applepay-init-operation) or [`googlepay/init`](Methods-for-Google-Pay#googlepay-init-operation) történik, az alábbi táblázatban megadott megfelelő értékre (a fizetési tétel teljes értéke az alap devizanem századrészében kifejezve, míg a `currency` paraméter tetszőlegesen választható).
