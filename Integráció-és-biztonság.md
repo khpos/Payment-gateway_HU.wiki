@@ -6,8 +6,7 @@ A fizetőoldal ismeri azt a *nyilvános kulcsot*, amelynek segítségével ellen
 
 [[img/hu_HU/keys-concept-hu.png | height=718px]]
 
-
-**Tesztkulcs létrehozása** A tesztkulcs létrehozásához használható eszközök itt érhetőek el: [Kulcsgenerálás a Teszt környezethez](https://sandbox.khpos.hu/keygen), a kulcsgenerálás folyamat részleteit [A kulcsgenerálás](https://github.com/khpos/Payment-gateway_HU/wiki/A-kulcs-gener%C3%A1l%C3%A1s) weboldalaon ismerheti meg. A kulcs generáló program végrehajtja a következő lépéseket:
+**Tesztkulcs létrehozása** A tesztkulcs létrehozásához használható eszközök itt érhetőek el: [Kulcsgenerálás a Teszt környezethez](https://sandbox.khpos.hu/keygen), a kulcsgenerálás folyamat részleteit [A kulcsgenerálás](A-kulcs-generálás) weboldalaon ismerheti meg. A kulcs generáló program végrehajtja a következő lépéseket:
 
  1. Kéri a felhasználót, hogy adja meg a merchantID (Merchant ID = vPOS Terminal ID / Gateway ID. (eg. M1TEST1234))-t és a regisztrált e-mail címet;
  2. A payment gateway-en / fizető oldalon ellenőrzi, hogy regisztrálva van-e a kereskedő, és milyen szakaszban van a regisztrációja;
@@ -26,7 +25,7 @@ A fizetőoldal ismeri azt a *nyilvános kulcsot*, amelynek segítségével ellen
 
 **Jóváhagyás** - Az integrációs folyamat befejezését követően a kereskedő és elvégzi az [előírt teszteket](Éles-környezet-aktiválása), majd értesíti a K&H Pénzforgalmi szolgáltatót, aki, ellenőrzi az integráció helyességét. Ha az eredmény pozitív, megtörténik a kereskedő aktiválása.  
 
-**Éles környezethez kulcs létrehozása** - Ekkor a kereskedő már tud új, a éles környezetben, élesben használható kulcsokat generálni. A kereskedő az [éles környezet kulcsgeneráló](https://pay.khpos.hu/keygen) weboldalon elérhető éles kulcs generáló programot használja, a kulcsgenerálás folyamat részleteit [A kulcsgenerálás](https://github.com/khpos/Payment-gateway_HU/wiki/A-kulcs-gener%C3%A1l%C3%A1s) weboldalaon ismerheti meg, a generálás az alábbiak szerint működik:
+**Éles környezethez kulcs létrehozása** - Ekkor a kereskedő már tud új, a éles környezetben, élesben használható kulcsokat generálni. A kereskedő az [éles környezet kulcsgeneráló](https://pay.khpos.hu/keygen) weboldalon elérhető éles kulcs generáló programot használja, a kulcsgenerálás folyamat részleteit [A kulcsgenerálás](A-kulcs-generálás) weboldalaon ismerheti meg, a generálás az alábbiak szerint működik:
 1. Kéri a kereskedőt, hogy adja meg a merchantID-t (Merchant ID = vPOS Terminal ID / Gateway ID. (eg. M1TEST1234)) és a regisztrált e-mail címet;
  2. Ellenőrzi a fizetőoldalon, hogy regisztrálva van-e a kereskedő / elfogadóhely, és milyen szakaszban van a regisztrációja;
  3. Ellenőrzi, hogy aktiválva van-e már az kereskedő/ elfogadóhely, és lezárultak-e az integrációs tesztek;
