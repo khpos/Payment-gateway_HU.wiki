@@ -129,3 +129,12 @@ xTVhVIjwf7zxFemhW1ADOCg+Rv5SuakQjlR7Q2hKk0d7S/4urcEWRJABf4b4RsWJ/p7KJlBHRYSIX2z
 DOKfsBRly5VIJhSgU9+gqztybhmTaBkapilSLSBNR0tTAeDZWlHz4Lbfx0IqF9FE4AukC4Lyqj6n/xg
 Nvs8PfBjNaTLluIw==
 ```
+
+## A készülék ujjlenyomata és annak használata  
+
+Az API-ban az ujjlenyomat struktúrának két előfordulása van, a kereskedőnek a következő módon kell használnia:  
+
+- böngészős fizetés esetén, és ha a kibocsátó a feldolgozáshoz megköveteli az eszköz ujjlenyomatát, az ujjlenyomat-struktúra a _init_ hívás válaszában kerül vissza (az adatok az `actions.fingerprint.browserInit`-ben kerülnek visszaadásra). Alkalmazásalapú fizetés esetén (integrált SDK-val) az ujjlenyomat-struktúra az SDK inicializálása érdekében az _init_ hívás válaszában (`actions.fingerprint.sdkInit`) kerül visszaküldésre.  
+- az ujjlenyomat struktúra egy _process_ hívás kérésében kerül elküldésre. További adatokat tartalmaz a fizetési hitelesítéshez (vagy a böngésző paramétereit, vagy a fizetési hitelesítéshez szükséges SDK paramétereket). Ha az `clientInitiated` paraméter true-ra van állítva az `oneclick/init` műveletben, akkor az ujjlenyomat struktúra az `oneclick/process`-ben kötelező. Az `applepay/process` és a `googlepay/process` hívásoknál mindig kötelező. 
+
+Böngészőn keresztül történő fizetés esetén a kártyakibocsátónak kell eldöntenie, hogy szükséges-e böngésző-ujjlenyomat (a kereskedő köteles feldolgozni a böngésző-ujjlenyomatot, ha az _init_)hívás válaszában az `actions.fingerprint.browserInit` visszaküldésre kerül). Bár a kibocsátó nem követeli meg a böngésző ujjlenyomatát, a kereskedőnek a 3DS hitelesítéshez szükséges összes paramétert el kell küldenie a process-hívás kérésében. A kereskedőnek további adatokat kell gyűjtenie a fizetési hitelesítéshez (lásd [dokumentáció](https://github.com/khpos/Payment-gateway_HU/wiki/Methods-for-OneClick-payment#fingerprintbrowser-data-)) az eshop oldalán, az összes paramétert ezután töltse be az `fingerprint.browser` struktúrába, és küldje el egy _process_ hívásban).
