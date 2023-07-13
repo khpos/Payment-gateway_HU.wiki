@@ -454,7 +454,7 @@ As of eAPI v1.0, a so-called partial refund can be made by filling in the option
 |**merchantId**	|*String*|Merchant ID is vPOS Terminal ID / Gateway ID. (eg. M1TEST1234).
 |**payId**		|*String*|Unique payment ID (assigned by the payment gateway in the init operation).
 |**dttm**		|*String*|Date and time the request was sent in the format `YYYYMMDDHHMMSS`.
-|amount		|*Number*|Required amount for a partial refund in hundredths of the base currency. For 'HUF' currency the total amounts are accepted only in forints (no fillers are allowed).
+|amount		|*Number*|Required amount for a partial refund in hundredths of the base currency. For 'HUF' currency the total amounts are accepted only in forints (value must be rounded to the whole forints, i.e. fillers are always set to 0). Examples: for USD 100.50 set up value 10050 (total amount is in minor units = in cents), for HUF 201 set up value 20100 (total amount is also in minor units, the value is rounded to the whole forints, so fillers are set to 0, the total amount value ends for HUF with "00" suffix).
 |**signature**	|*String*|Request signature, encoded in BASE64.
 
 ------
