@@ -1,4 +1,4 @@
-A fizetőoldal lehetővé teszi, hogy a fizetéskor engedélyezett és hitelesített összegnél alacsonyabb összeget számítson fel az ügyfélnek. Az engedélyezett összeg 7 napig zárolásra kerül az ügyfél számláján, azaz a kereskedő számára a fizetés erre az időszakra garantált.
+A fizetőoldal lehetővé teszi, hogy a fizetéskor engedélyezett és hitelesített összegnél alacsonyabb összeget számítson fel az ügyfélnek. Az engedélyezett összeg 3 napig zárolásra kerül az ügyfél számláján, azaz a kereskedő számára a fizetés erre az időszakra garantált.
 
 ## Felhasználási esetek
 
@@ -9,7 +9,7 @@ Az eredeti tranzakció összegnél alacsonyabb összegű elszámolást jellemző
 Amikor tranzakciót hoz létre a payment gateway-en ([`payment/init`](Basic-Methods#payment-init-operation) módszer), válassza a tranzakció manuális lezárását (a `closePayment` paraméter értékét állítsa `false`-ra).
 Ha már tudja a pontos árat, küldje be a tranzakciót elszámolásra a [`payment/close`](Basic-Methods#payment-close-operation) funkcióval. Adja meg a pontos árat az `amount` paraméterben. Ez az összeg kerül „terhelésre„ a kártyához tartozó számlára.
 
-Figyelem! A tranzakciót a fizetés engedélyezését követő hét naptári napon belül le kell zárni (be kell küldeni elszámolásra). Ellenkező esetben a fizetés a payment gateway-nél lejár, és nem fog pénzt kapni az ügyféltől.
+Figyelem! A tranzakciót az engedélyezését követő három naptári napon belül le kell zárni (be kell küldeni elszámolásba). Ellenkező esetben a fizetés a payment gateway-nél lejár, és nem fog pénzt kapni az ügyféltől. 
 
 ## A funkció elérhetősége
 
