@@ -60,7 +60,13 @@ Amint befejezte az összes forgatókönyv tesztelését vagy kérdése van, kér
 
 ## Az éles környezet aktiválása
 
-A tesztek sikeres befejezésének ellenőrzése után tájékoztatjuk Önt az éles környezet aktiválásáról. Ettől a ponttól kezdve tényleges fizetéseket végezhet és pénzösszegeket fogadhat az ügyfelektől. Ne felejtse el átkonfigurálni a fizetőoldal behívását az integrációs környezetről (`https://api.sandbox.khpos.hu`) az éles fizetőoldalra (`https://api.khpos.hu`).
+A tesztek sikeres befejezésének ellenőrzése után tájékoztatjuk Önt az éles környezet aktiválásáról. Ettől a ponttól kezdve tényleges fizetéseket végezhet és pénzösszegeket fogadhat az ügyfelektől. Ne felejtse el elvégezni a következő lépéseket: 
+
+- Ne felejtse el átkonfigurálni a fizetőoldal behívását az integrációs környezetről (`https://api.sandbox.khpos.hu`) az éles fizetőoldalra (`https://api.khpos.hu`). 
+- ellenőrizze, hogy a kereskedő privát kulcsa (amelyet a kérések aláírásához használnak) be van-e állítva az éles környezetben. 
+- ellenőrizze, hogy a fizetőoldal [nyilvános kulcsa](https://github.com/khpos/Payment-gateway_HU/tree/main/keys) (a válasz aláírásának ellenőrzéséhez használt) konfigurálva van-e az éles környezetben. 
+- amennyiben a kereskedő applepay@shopot használ, az Apple Pay éles konfigurációját kell használni (pl. kereskedőID, Apple Pay tanúsítvány stb., lásd az [Apple Pay](https://github.com/khpos/Payment-gateway_HU/wiki/Apple-Pay) fizetési mód leírását) 
+- a googlepay@shop kereskedő általi használata esetén a Google Pay éles konfigurációt kell használni (lásd a [Google Pay](https://github.com/khpos/Payment-gateway_HU/wiki/Google-Pay) fizetési mód leírását) 
 
 ## Az éles környezet tesztje
 
