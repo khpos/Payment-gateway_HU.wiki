@@ -1,4 +1,4 @@
-A fizetőoldal az API 1.0 verzióban támogatja a „bővítményeket”. A bővítmények lehetővé teszik az Ön számára fontos – de más kereskedők szempontjából esetleg zavaró – további paraméterek lekérdezését. A bővítmények egymástól függetlenek, és egyszerre több bővítmény is használható. Kérjük, hogy az adott bővítmény(ek) aktiválása érdekében írjon a saleskhpos@kh.hu vagy a khpos@kh.hu e-mail címre.
+A fizetőoldal az API 1.0 verzióban támogatja a „bővítményeket”. A bővítmények lehetővé teszik az Ön számára fontos – de más kereskedők szempontjából esetleg zavaró – további paraméterek lekérdezését. A bővítmények egymástól függetlenek, és egyszerre több bővítmény is használható. A bővítmények aktívak.
 
 Technikai szempontból a bővítmények nagyobb rugalmasságot biztosítanak, mint az API (API: alkalmazásprogramozási felület) alapstruktúrájába beépített módosítások, mivel a bővítmények nem befolyásolják az alapvető API műveletek titkosított aláírását. Minden bővítményhez külön aláírás tartozik, melynek feldolgozása során a fizetőoldal ellenőrzi a kereskedői kéréseket, és ugyanígy a kereskedő is ellenőrzi a kapott válaszokat.
 
