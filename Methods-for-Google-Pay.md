@@ -79,8 +79,8 @@ Description of the parameters of the `initParams` object, the merchant fills in 
 |**billingAddressParametersFormat**|*String*|The format of the returned billing address will be pre-filled based on the payment gateway settings, for example: `FULL`.
 |**tokenizationSpecificationType**|*String*|Specifies the method of processing payment data, it will be pre-filled based on the payment gateway settings, example: `PAYMENT_GATEWAY`.
 |**gateway**|*String*|Google-registered payment gateway/provider identifier used to authorise the payment.
-|**gatewayMerchantId**|*String*|The merchant identifier assigned by the payment gateway is used to check the consistency of the transmitted payload.
-|**googlepayMerchantId**|*String*|Merchant ID assigned by Google upon completion of the merchant registration.
+|**gatewayMerchantId**|*String*|Merchant ID assigned by Google upon completion of the merchant registration (note: description of gatewayMerchantId and googlepayMerchantId parameters were mixed up, fixed 01/2024. The usage of these fields in the js example below was correct).
+|**googlepayMerchantId**|*String*|The merchant identifier assigned by the payment gateway is used to check the consistency of the transmitted payload (note: description of gatewayMerchantId and googlepayMerchantId parameters were mixed up, fixed 01/2024. The usage of these fields in the js example below was correct).
 |**merchantName**|*String*|The name of the merchant that appears in the GooglePay wallet to pay for the payment.
 |**environment**|*String*|Specifies the environment in which the payment takes place, possible values are `TEST`, `PRODUCTION`.
 |**totalPriceStatus**|*String*|The type of the transmitted price will be preset by the payment gateway to the value `FINAL`.
@@ -106,8 +106,8 @@ Description of the parameters of the `initParams` object, the merchant fills in 
     "billingAddressParametersFormat": "FULL",
     "tokenizationSpecificationType": "PAYMENT_GATEWAY",
     "gateway":"khps",
-    "gatewayMerchantId":"M1MIPS0000",
-    "googlepayMerchantId":"01234567890123456789",
+    "gatewayMerchantId":"01234567890123456789",
+    "googlepayMerchantId":"M1MIPS0000",
     "merchantName":"Example.com",
     "environment":"TEST",
     "totalPriceStatus":"FINAL",
