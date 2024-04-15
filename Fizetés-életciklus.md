@@ -94,7 +94,7 @@ A művelet csak akkor alkalmazható, ha a tranzakció elszámolási listába tö
 **Visszatérítési kérés / Refund request** [`payment/refund`](Basic-Methods#payment-refund-operation)
 A művelet alkalmazására akkor kerül sor, ha a vevő részére pénzt kell visszatéríteni. Erre a leggyakoribb példák: reklamáció, a megrendelés törlése vagy elállás a webshopban való vásárlástól az elévülési időn belül. A payment gateway támogatásával lehetőség van az eredeti tranzakció összegénél alacsonyabb – részösszeg – összeg visszatérítésére. A funkció akkor a leghasznosabb, amikor a vevő több megvásárolt termék közül csak egyetlen tétel árának visszatérítését kéri.
 
-Részletes státusz adatok <a name="status-detail">&nbsp;</a>
+# Részletes státusz adatok <a name="status-detail">&nbsp;</a>
 
 A tranzakció státuszának részletes adatai révén a webshop részletesebb információt kaphat a tranzakció feldolgozásának előrehaladásáról vagy státuszáról. A részletes státuszadatok megtekintése kiegészítő funkció, és használata opcionális. A fizetőoldalon végrehajtott tranzakciók kezeléséhez nem szükséges a részletes státuszadatok ismerete. (Alapesetben) elegendő a tranzakció életciklusának alapállapotaival foglalkozni. A fizetőoldal megadja a státusz részleteit a webshop által adott válaszban, amely tartalmazza a tranzakció feldolgozás státuszát (azaz válaszul a [`payment/status`](Basic-Methods#payment-status-operation)-ra/re). 
 
