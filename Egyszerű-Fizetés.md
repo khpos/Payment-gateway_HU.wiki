@@ -2,7 +2,9 @@ A fizető oldalon történő fizetés a K&H payment gateway-en / fizető oldalon
 
 ## Fizetési módok
 
-A payment gatewayhez történő átirányítás után az ügyfél fizethet bankkártyával (megadva annak adatait – kártyaszám, érvényesség és CVC kód), vagy választhatja az [Apple Pay](Apple-Pay) mobiltárca használatát. A különböző fizetési módok elérhetősége a szerződött szolgáltatások beállításaitól függ. Ha úgy érzi, hogy beállítása nem megfelelő, vagy szeretne több fizetési módot kínálni ügyfeleinek, kérjük, lépjen kapcsolatba velünk, írjon a saleskhpos@kh.hu vagy khpos@kh.hu email címre. 
+A payment gatewayhez történő átirányítás után az ügyfél fizethet bankkártyával (megadva annak adatait – kártyaszám, érvényesség és CVC kód), vagy választhatja az [Apple Pay](Apple-Pay) / [Google Pay](Google-Pay) mobiltárcák használatát. A különböző fizetési módok elérhetősége a szerződött szolgáltatások beállításaitól függ. Ha úgy érzi, hogy beállítása nem megfelelő, vagy szeretne több fizetési módot kínálni ügyfeleinek, kérjük, lépjen kapcsolatba velünk, írjon a saleskhpos@kh.hu vagy khpos@kh.hu email címre. 
+
+Ha a Vpost/ fizetési felületet mobilalkalmazásban (Android / iOS) nyitja meg, ne használja a WebView technológiát. A Vpost/ fizetési felület teljes körű működéséhez az alkalmazásban olyan technológiákat használjon, amelyek lehetővé teszik a böngésző teljesen működőképes és natív megjelenítését. Androidhoz a [Chrome Custom Tabs](https://developer.chrome.com/docs/android/custom-tabs/), iOS-hez az [SFSafariViewController-t](https://developer.apple.com/documentation/safariservices/sfsafariviewcontroller) ajánljuk.
 
 ## Fizetések hitelesítése
 
@@ -10,6 +12,7 @@ A kártyás fizetést a payment gatewayen 3-D Secure használatával kell hitele
 
 Az [Apple Pay](Apple-Pay) fizetés ellenőrzése Touch ID, Face ID vagy Apple Watch segítségével történik.
 
+A [Google Pay](Google-Pay) szintén a Touch ID vagy az Face ID segítségével authenticálható. A Google-fiókban (nem Android-tárcában) tárolt kártya használata esetén a fizetés további ellenőrzésre kerül a 3D Secure segítségével.
 
 ## A fizetési idő hosszának megválasztása
 
