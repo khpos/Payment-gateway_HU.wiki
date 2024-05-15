@@ -297,7 +297,7 @@ curl -v -X GET https://api.khpos.hu/api/v1.0/payment/status/M1MIPS0000/ff41e84b7
 |**resultCode**|*Number*|The result of the operation, [see list](API-Integration#operation-return-code).
 |**resultMessage**|*String*|Text description of the operation result.
 |paymentStatus|*Number*|Payment status, see [payment lifecycle](Fizetés-életciklus#trx-life-cycle).
-|authCode|*String*|Payment authorisation code. It is returned only if the payment is in the Payment confirmed (4) status or in the Waiting for settlement (7) state or in the Payment settled (8) state.
+|authCode|*String*|Payment authorisation code. It is returned only if the payment is in the Payment confirmed (4), Waiting for settlement (7) , Payment settled (8), Refund processing (9) or in Payment returned (10) state.
 |statusDetail|*String*|Detailed status of payment, it includes, for example, the reason for the declined payment, see [description](Fizetés-életciklus#status-detail).
 |actions|*Object*|Structure for transmitting the necessary data for execution _confirmation_ within _payment confirmation_, relevant for oneclick@shop, applepay@shop a googlepay@shop payment methods. See structure [actions](Methods-for-OneClick-payment#actions).
 |**signature**|*String*|Response signature, encoded in BASE64.
@@ -489,7 +489,7 @@ As of eAPI v1.0, a so-called partial refund can be made by filling in the option
 |**resultCode**|*Number*|The result of the operation, [see list](API-Integration#operation-return-code).
 |**resultMessage**|*String*|Text description of the operation result.
 |paymentStatus|*Number*|Payment status, see [payment lifecycle](Fizetés-életciklus#trx-life-cycle).
-|authCode|*String*|Payment authorisation code. It is returned only if the payment is in the Payment confirmed (4) status or in the Waiting for settlement (7) state or in the Payment settled (8) state.
+|authCode|*String*|Payment authorisation code. It is returned only if the payment is in the Payment settled (8), Refund processing (9) or in Payment returned (10) state.
 |statusDetail|*String*|Detailed status of payment, contains reason for the payment decline, see [description](Fizetés-életciklus#status-detail).
 |**signature**|*String*|Response signature, encoded in BASE64.
 
