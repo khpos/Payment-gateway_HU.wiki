@@ -100,7 +100,7 @@ A tanúsítvány vagy tanúsítványok truststore fájlhoz adására vonatkozó 
 
 Ez azon ügyfelek számára fontos, akik beállították a megbízható tanúsítványok ellenőrzését a [https://api.khpos.hu](https://api.khpos.hu/api) webhelyen.
 
-A kiszolgáló tanúsítványának érvényessége 2024. június 21-án, hétfőn lejár. Egy hónappal e dátum előtt közzétesszük a kiszolgálótanúsítvány cseréjének határidejét. Felhívjuk a figyelmét, hogy az új tanúsítványokkal együtt az összes felső szintű CA tanúsítvány is cserére kerül.
+A kiszolgáló tanúsítványának érvényessége 2025. június 25-án, hétfőn lejár. Egy hónappal e dátum előtt közzétesszük a kiszolgálótanúsítvány cseréjének határidejét. Felhívjuk a figyelmét, hogy az új tanúsítványokkal együtt az összes felső szintű CA tanúsítvány is cserére kerül.
 
 Az aktuálisan érvényes tanúsítvány megtalálható a [https://api.khpos.hu](https://api.khpos.hu/api) webhelyen.
 
