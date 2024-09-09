@@ -54,7 +54,7 @@ Bár az ügyfélnek nincs lehetősége arra, hogy a kártya kibocsátó bankján
 
 1. A regisztrációs fizetés nem zárult le sikeresen – ha az első fizetés nem hitelesített, nem engedélyezett és nem megy át a teljes elszámoláson, akkor nem tekinthető első regisztrációs fizetésnek a OneClick céljára. Ha a fizetés kézi lezárását használja (beleértve a kisebb összegre történő lezárást is), ne felejtse el lezárni a fizetést.
 
-2. Az utolsó OneClick tranzakció óta több mint 12 hónap telt el.
+2. Az utolsó OneClick tranzakció óta több mint 13 hónap telt el.
 
 3. A OneClick fizetéshez regisztrált kártya lejárt.
 
