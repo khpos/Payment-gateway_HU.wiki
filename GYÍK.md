@@ -59,7 +59,7 @@ Szerződéskötéskor kérje a megfelelő formátum beállítását. Jelenleg tx
 
 ### Lehetséges, hogy előre engedélyezzük a tranzakciót, és csak akkor terheljük meg az ügyfél számláját, amikor elküldjük az árut?
 
-Igen. Minden egyes tranzakciót meg lehet jelölni, hogy nap végén vagy később kerüljön sor a pénz automatikus utalására. Ha úgy dönt, hogy a tranzakciót később küldi be feldolgozásra akkor azzal legfeljebb 3 naptári  napot tud várni – tehát  a tranzakciót 3 napon belül kell be kell küldeni az eAPI segítségével. A tranzakciót az eAPI segítségével a webáruháza back-end rendszeréből végezheti el.
+Igen. Minden egyes tranzakciót meg lehet jelölni, hogy nap végén vagy később kerüljön sor a pénz automatikus utalására. Ha úgy dönt, hogy a tranzakciót később küldi be feldolgozásra akkor azzal legfeljebb 7 naptári  napot tud várni – tehát  a tranzakciót 7 napon belül kell be kell küldeni az eAPI segítségével. A tranzakciót az eAPI segítségével a webáruháza back-end rendszeréből végezheti el.
 
 
 ### Az ügyfél panaszkodik, hogy nem tud online fizetni az Ön fizetőoldalán. Mi lehet a probléma oka?
