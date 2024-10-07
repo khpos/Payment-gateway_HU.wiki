@@ -73,7 +73,7 @@ A payment gateway-jel / vPOS-szal történő integráción kívül a kereskedők
 1. Jelentkezzen be a [https://developer.apple.com/](https://developer.apple.com/) felületre
 1. Lépjen be a "Certificates, Identifiers & Profiles" menüpontba.
 1. Válassza ki a "Create Certificate” menüpontot az "Apple Pay Payment Processing Certificate" menüpontból
-1. Töltse fel a kereskedő által az előző lépésben létrehozott `.CSR` fájlt a [K&H POS 24](https://manage.khpos.hu) felületre
+1. Töltse fel a kereskedő által az előző lépésben a [K&H POS 24](https://manage.khpos.hu) felületen létrehozott `.CSR` fájlt 
 1. Töltse le a generált tanúsítványt - ez egy `.CER` kiterjesztésű fájl.
 
 ### Az "Apple Pay Payment Processing Certificate" letöltése és aktiválása a K&H POS 24 rendszerben
