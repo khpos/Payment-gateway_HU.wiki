@@ -102,7 +102,7 @@ Az alábbi eljárás biztosítja a biztonságos kulcsgenerálást és az Apple P
 
 1. A kereskedő tanúsítvány kérelmet generál, pl. egy megrendelés segítségével.
 ```
-openssl req -new -newkey-rsa:2048 -nodes -keyout merchant_identity.key -out merchant_identity.csr
+openssl req -new -newkey -rsa:2048 -nodes -keyout merchant_identity.key -out merchant_identity.csr
 ```
 2. Az előző részben létrehozott Kereskedő azonosítóhoz válassza ki a "Create Certificate" lehetőséget az "Apple Pay Merchant Identity Certificate" menüpontból.
 1. Töltse fel az első lépésben létrehozott `merchant_identity.csr` fájlt
