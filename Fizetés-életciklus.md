@@ -96,7 +96,9 @@ A művelet alkalmazására akkor kerül sor, ha a vevő részére pénzt kell vi
 
 # Részletes státusz adatok <a name="status-detail">&nbsp;</a>
 
-A tranzakció státuszának részletes adatai révén a webshop részletesebb információt kaphat a tranzakció feldolgozásának előrehaladásáról vagy státuszáról. A részletes státuszadatok megtekintése kiegészítő funkció, és használata opcionális. A fizetőoldalon végrehajtott tranzakciók kezeléséhez nem szükséges a részletes státuszadatok ismerete. (Alapesetben) elegendő a tranzakció életciklusának alapállapotaival foglalkozni. A fizetőoldal megadja a státusz részleteit a webshop által adott válaszban, amely tartalmazza a tranzakció feldolgozás státuszát (azaz válaszul a [`payment/status`](Basic-Methods#payment-status-operation)-ra/re). 
+A tranzakció státuszának részletes adatai révén a webshop részletesebb információt kaphat a tranzakció feldolgozásának előrehaladásáról vagy státuszáról. Jelenleg a fizetési átjáró nem küld részletes státuszokat. Ezt a funkciót egy későbbi felhasználásra készítettük elő.
+
+A részletes státuszadatok megtekintése kiegészítő funkció, és használata opcionális. A fizetőoldalon végrehajtott tranzakciók kezeléséhez nem szükséges a részletes státuszadatok ismerete. (Alapesetben) elegendő a tranzakció életciklusának alapállapotaival foglalkozni. A fizetőoldal megadja a státusz részleteit a webshop által adott válaszban, amely tartalmazza a tranzakció feldolgozás státuszát (azaz válaszul a [`payment/status`](Basic-Methods#payment-status-operation)-ra/re). 
 
 # Részletes státusz adatok használata <a name="status-detail-use">&nbsp;</a>
 
