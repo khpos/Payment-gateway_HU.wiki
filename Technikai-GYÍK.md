@@ -90,7 +90,6 @@ reason: error:14077410:SSL routines:SSL23 _GET_SERVER_HELLO:sslv3 alert handshak
 ## A fizetés konfigurálása sikertelen egy, az API-val folytatott kommunikációban használt nem megbízható tanúsítvány miatt.
 
 A kereskedő kiszolgálója – az a rendszer, amelyen a kereskedő webáruháza fut – a következő URL-címen keresztül kommunikál az eAPI-val: `https://api.khpos.hu`. Ezt a webhelyet HTTPS protokoll védi. Az integrációhoz a kereskedőnek mindössze a fizetőoldal címét kell megadnia a webáruház oldalon, azonban az alkalmazott technológiától függően (például Java használata esetén), további konfigurálás is szükséges, ami a `https://api.khpos.hu` részére kiadott tanúsítványok úgynevezett *truststore* fájlhoz adásával végezhető el. A webáruház oldalon ez biztosítja, hogy a `https://api.khpos.hu` kiszolgálóval létrehozandó biztonságos kapcsolat kiépítése során a webáruház megbízhatónak tekintse a kiszolgálót. Az, hogy a megbízható tanúsítványok hogyan vannak implementálva, a harmadik fél alkalmazásának programozójától függ. Javasoljuk, hogy biztonsági okokból ezt az integrációt használják.
-A `https://api.khpos.hu` részére létrehozott tanúsítványok csak korlátozott időre szólnak. A tanúsítványok érvényességét és cseréjét a következő, _Tanúsítványcsere_ című szakasz ismerteti.
 
 Amennyiben kapcsolódási probléma merülne fel a `https://api.khpos.hu` kiszolgálóval, le kell tölteni egy új tanúsítványt a [https://api.khpos.hu](https://api.khpos.hu/api) webhelyről az új tanúsítvány aláírásához használt összes CA tanúsítvánnyal együtt. Ezt a CA tanúsítványokat is tartalmazó új tanúsítványt azután hozzá kell adni a truststore fájlhoz (például Java).
  
@@ -100,9 +99,7 @@ A tanúsítvány vagy tanúsítványok truststore fájlhoz adására vonatkozó 
 
 Ez azon ügyfelek számára fontos, akik beállították a megbízható tanúsítványok ellenőrzését a [https://api.khpos.hu](https://api.khpos.hu/api) webhelyen.
 
-A kiszolgáló tanúsítványának érvényessége 2025. április 15-án, hétfőn lejár. Egy hónappal e dátum előtt közzétesszük a kiszolgálótanúsítvány cseréjének határidejét. Felhívjuk a figyelmét, hogy az új tanúsítványokkal együtt az összes felső szintű CA tanúsítvány is cserére kerül.
-
-Az aktuálisan érvényes tanúsítvány megtalálható a [https://api.khpos.hu](https://api.khpos.hu/api) webhelyen.
+Az aktuálisan érvényes tanúsítvány megtalálható a [https://api.khpos.hu](https://api.khpos.hu/api) webhelyen. A tanúsítvány lejárata előtti cseréje a kereskedő felelőssége. Ez a folyamat magában foglalja a tanúsítvány újrakonfigurálását a kereskedő saját tanúsítványtárolóján (truststore) belül.
 
 ## A generált kulcsot nem lehet letölteni Safari böngészővel
 
