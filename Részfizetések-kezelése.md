@@ -9,7 +9,7 @@ Az eredeti tranzakció összegnél alacsonyabb összegű elszámolást jellemző
 Amikor tranzakciót hoz létre a payment gateway-en ([`payment/init`](Basic-Methods#payment-init-operation) módszer), válassza a tranzakció manuális lezárását (a `closePayment` paraméter értékét állítsa `false`-ra).
 Ha már tudja a pontos árat, küldje be a tranzakciót elszámolásra a [`payment/close`](Basic-Methods#payment-close-operation) funkcióval. Adja meg a pontos árat az `amount` paraméterben. Ez az összeg kerül „terhelésre„ a kártyához tartozó számlára.
 
-Figyelem! A tranzakciót az engedélyezését követő hét naptári napon belül le kell zárni (be kell küldeni elszámolásba). Ellenkező esetben a fizetés a payment gateway-nél lejár, és nem fog pénzt kapni az ügyféltől. 
+Figyelem! A tranzakciót az engedélyezését követő egy naptári napon belül le kell zárni (be kell küldeni elszámolásba). Ellenkező esetben a fizetés a payment gateway-nél lejár, és nem fog pénzt kapni az ügyféltől. 
 
 ## A funkció elérhetősége
 
