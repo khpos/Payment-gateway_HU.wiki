@@ -38,7 +38,7 @@ The parameters in **bold** are mandatory for calls.
 |**merchantId**	|*String*|Merchant ID is vPOS Terminal ID / Gateway ID. (eg. M1TEST1234).
 |**orderNo**	|*String*|The reference number of the order used for matching payments, which will also be stated on the bank statement. Numeric value, maximum length 10 digits.
 |**dttm**|String|Date and time the request was sent in the format `YYYYMMDDHHMMSS`.
-|payOperation|*String*|Type of payment operation. Allowed values: `payment`, `oneclickPayment`. Default value: `payment`.
+|payOperation|*String*|Type of payment operation. Allowed values: `payment`, `oneclickPayment`, `customPayment`. Default value: `payment`.
 |payMethod	|*String*|The type of implicit payment method to be offered to the customer. Allowed values:  `card` = card payment, `card#LVP` = card payment with _low value payment_. Default value: `card`.
 |**totalAmount**|*Number*|Total price in hundredths of the base currency. This value will be displayed on the payment gateway as the total amount to be paid. The amount must correspond with the total value of the individual items in the cart (if the cart contains two items, the sum of the amounts must be the same as the total price). For 'HUF' currency the total amounts are accepted only in forints (value must be rounded to the whole forints, i.e. fillers are always set to 0). Examples: for USD 100.50 set up value 10050 (total amount is in minor units = in cents), for HUF 201 set up value 20100 (total amount is also in minor units, the value is rounded to the whole forints, so fillers are set to 0, the total amount value ends for HUF with "00" suffix).
 |**currency**	|*String*|Currency code. Allowed values: `HUF`, `EUR`, `USD`.
@@ -50,7 +50,8 @@ The parameters in **bold** are mandatory for calls.
 |order   |*Object*|Additional purchase data related to the order. See detailed description of the structure  [`order`](Purchase-metadata#order).
 |merchantData	|*String*|Any arbitrary data that will be returned in the redirect from the payment gateway to the merchant's site. These can be used, for example, to maintain the continuity of the process on the e-shop, they must be coded in BASE64. Maximum length after encoding 255 characters.
 **language**|*String*|Preferred language version to be displayed to the customer at the payment gateway. Allowed values: `hu`,`en`,`de`,`fr`,`cs`,`it`,`ja`,`pl`,`pt`,`ro`,`ru`,`sk`,`es`,`tr`,`vi`,`hr`,`sl`,`sv`.
-|ttlSec	|*Number*|payment life setting, in seconds, min. allowed value 300, max. allowed value 1800 (5-30 min). Payment lifetime is calculated from the moment of `payment/init` call.
+|ttlSec	|*Number*|payment life setting, in seconds, min. allowed value 300, max. allowed value 1800 (5-30 min). Payment lifetime is calculated from the moment of `payment/init` call. If the payment type `payOperation` is set to `customPayment`, this payment life `ttlSec` is ignored and the customer is able to complete the payment for up to 60 days, set in the `customExpiry` parameter.
+|customExpiry	|*String*|Custom payment expiration, format `YYYYMMDDHHMMSS` (an optional parameter that is checked only if `payOperation` is set to `customPayment`). The value entered must not be in the past. The maximum allowed validity of a custom-made payment is 60 days. If `customExpiry` is not specified, the custom payment validity is set to 60 days.
 |**signature**	|*String*|Request signature, encoded in BASE64.
 
 -----
@@ -167,6 +168,7 @@ The parameters in **bold** are mandatory for calls.
 |**resultCode**|*Number*|The result of the operation, [see list](API-integration#operation-return-code).
 |**resultMessage**|*String*|Text description of the operation result.
 |paymentStatus|*Number*|Payment status, see [payment lifecycle](Fizetés-életciklus#trx-life-cycle).
+|customerCode|*String*|Custom payment code for delivery to the customer. Returns only in the response for `payOperation` set to `customPayment` and only if the payment is in the *Payment created* (1) state.
 |statusDetail|*String*|The detailed status of the payment contains, for example, the reason for the payment being rejected, see [description](Fizetés-életciklus#status-detail).
 |**signature**|*String*|Response signature, encoded in BASE64.
 
@@ -184,6 +186,21 @@ The parameters in **bold** are mandatory for calls.
   "signature":"base64-encoded-response-signature"
  }
 ```
+
+
+***Example for return values for the payment/init operation -- a successful custom-made payment:***
+```JSON
+{
+  "payId":"ff41e84b7e33@HA",
+  "dttm":"20220125131601",
+  "resultCode": 0,
+  "resultMessage":"OK",
+  "paymentStatus": 1,
+  "customerCode": "E61EC8",
+  "signature":"base64-encoded-response-signature"
+ }
+```
+
 
 In the event of an invalid request, the payment gateway returns a response containing a description of the error. A detailed description is given on the page [API-integration](API-integration#operation-return-code).
 
