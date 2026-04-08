@@ -8,7 +8,7 @@
 1. [Fizetés hitelesítése](Fizetés-hitelesítése)
 1. [Egyszerű Fizetés](Egyszerű-Fizetés)
 1. [OneClick fizetés](OneClick-fizetés)
-1. [Fizetési link](Fizetési link)
+1. [Fizetési link](Fizetési-link)
 1. [Apple Pay](Apple-Pay)
 1. [Google Pay](Google-Pay)
 1. [Részfizetések kezelése](Részfizetések-kezelése)
