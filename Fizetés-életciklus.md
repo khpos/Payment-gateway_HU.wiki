@@ -50,9 +50,9 @@ Amikor egy kártyás fizetés sikertelen, ez nem jelenti azt, hogy a vevő kárt
 
 **8) Fizetés elszámolva / Payment settled** a kereskedő szempontjából ez a kívánt végső státusz: minden lebonyolódott, a tranzakció elszámolási listában sorban állt, a K&H PS oldali elszámolás megtörtént, és az összeg úton van. Noha ez a státusz végleges, a kereskedő dönthet úgy, hogy törli a tranzakciót (például a vevő törli a megrendelést, vagy a termékeket az elévülési időn belül visszaküldik), és elindíthatja a **visszatérítés / refund** műveletét. 
 
-**9) Visszatérítés folyamatban / Refund processing** –Ebbe a státuszba kerül a tranzakció, amikor a kereskedő visszatérítés feldolgozását kéri, és a művelet folyamatban van. A tranzakció elfogadásra, vagy elutasításra kerülhet a kibocsátó által, ezért a Visszatérítés tranzakció eredményét mindenkor ellenőrizze! Elutasítás esetén a kártyabirtokossal fel kell venni a kapcsolatot a visszatérítés kezelése érdekében.  ['For checking the changes in refund pls read FAQ'](https://github.com/khpos/Payment-gateway_EN/wiki/Payment-methods-and-processing-FAQ#notification-of-change-in-refund-processing)
+**9) Visszatérítés folyamatban / Refund processing** –Ebbe a státuszba kerül a tranzakció, amikor a kereskedő visszatérítés feldolgozását kéri, és a művelet folyamatban van. A tranzakció elfogadásra, vagy elutasításra kerülhet a kibocsátó által, ezért a Visszatérítés tranzakció eredményét mindenkor ellenőrizze! Elutasítás esetén a kártyabirtokossal fel kell venni a kapcsolatot a visszatérítés kezelése érdekében.  ['A visszítérítés tranzakcióval kapcsolatos változásokat kérjük olvassa el a GYIK oldalunkon'](https://github.com/khpos/Payment-gateway_EN/wiki/Payment-methods-and-processing-FAQ#notification-of-change-in-refund-processing)
 
-**10) Fizetés visszatérítve / Payment returned** – A tranzakció az életciklusa során azután kerül ebbe a szakaszba, miután a visszatérítést jóváhagyták és a tranzakció a vevő részére jóváírásra került. 
+**10) Fizetés visszatérítve / Payment returned** – A tranzakció az életciklusa során azután kerül ebbe a szakaszba, miután a visszatérítést jó### váhagyták és a tranzakció a vevő részére jóváírásra került. 
 
 **A fizetési folyamat lépései** <a name="trx-process-steps">&nbsp;</a>
 ---
