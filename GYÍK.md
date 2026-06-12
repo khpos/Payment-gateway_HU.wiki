@@ -11,6 +11,42 @@
 |**Banner** megjelenítendő banner   [K&H PS Banner](https://khpos.hu/sw/static/file/Magyar_webshop_cimke.pdf).|**Banner** banner to be displayed [K&H PS Banner](https://khpos.hu/sw/static/file/Angol_webshop_cimke.pdf).
 |**Email sikeres tranzakcióról** 1. Sikeres tranzakció esetében kereskedő alkalmazása jelenítse meg a banki tranzakció sikerességét a webáruházba történő visszatéréskor . 2. Sikeres tranzakció esetében igazoló emailt kell küldeni a vásárló részére az alábbi kötelező elemekkel. - e-mail tartalma (pay_id, összeg (amount), valutanem (ccy), banki engedélyszám (auth code), kereskedő (elfogadó) cégszerű neve, kereskedő (elfogadó), internet címe, áru/szolgáltatás megnevezése)|**Email about successful transaction** 1.In case of a successful transaction, merchant application should display the success of the bank transaction when returning to the webshop. 2.In case of a successful transaction, a confirmation email will be sent to the customer with the following mandatory elements. - email content (pay_id, amount, currency (ccy), bank authorisation number (auth code), company name of merchant (acquirer), merchant (acquirer), internet address of the acquirer, description of goods/services).
 
+### Értesítés a visszatérítés-kezelés változásáról
+Tisztelt Ügyfeleink!
+
+A kártyakibocsátó szervezetek által bevezetett új szabályok miatt 2026 június 24-től változik a visszatérítések kezelésének módja. A visszatérítéseket ezentúl online visszatérítésként („Visszatérítések”) kezeljük.
+
+A jövőben az online visszatérítéseket – a szokásos fizetésekhez hasonlóan – közvetlenül a kártyakibocsátó engedélyezi, ami azt jelenti, hogy az engedélyezés a visszatérítési kérelem kezdeményezésének pillanatában történik. Korábban a visszatérítéseket aszinkron módon, „értesítő” üzenetként dolgozták fel, ami azt jelentette, hogy a kibocsátó nem utasíthatta el őket. Az Önök által kapott válasz nem tükrözte a visszatérítés tényleges kimenetelét, így nem volt valós idejű rálátásuk a végleges állapotra.
+
+Az új folyamat keretében a kártyakibocsátók online banki szolgáltatások vagy egyéb eszközök segítségével értesíthetik a kártyabirtokosokat, ha a visszatérítési kérelmet elfogadták. Ez csökkenti a visszatérítéssel kapcsolatos érdeklődések számát, és ezáltal a kártyakibocsátók és a kereskedők ügyfélszolgálataihoz érkező hívások számát is, ami végső soron javítja az ügyfél-elégedettséget.
+
+A projekt bevezetése után képesek leszünk a tényleges visszatérítési státuszt visszajelezni Önnek (a kereskedőnek). Ha a visszatérítés nem sikerül, meg tud majd különböztetni a technikai hibát a kereskedővel kapcsolatos (üzleti) hibától.
+
+Ezekkel a változásokkal az ügyfelek azonnal megtudják, hogy online visszatérítési kérelmüket jóváhagyták-e vagy elutasították.
+
+Kérjük, vegye figyelembe, hogy az ügyfelek több visszatérítési kísérletet is benyújthatnak. Ha egy kérelmet technikai okok miatt utasítanak el (pl. ideiglenes szolgáltatáshiány, időtúllépés, hálózati problémák), indokolt az újbóli kísérlet.
+
+Ha azonban a visszatérítést üzleti okok miatt utasítják el, a további kísérletek nem segítenek. Ezért üzleti hiba esetén legfeljebb egy további kísérletet javaslunk. Ha a második kísérletet is elutasítják, a visszatérítést a fizetési átjárón kívül kell kezelni.
+
+A kereskedő szempontjából az azonnali döntés egyértelműséget biztosít a visszatérítés állapotáról, kiküszöböli a felesleges manuális lépéseket és csökkenti a hibák kockázatát. Ez javítja a belső hatékonyságot és felgyorsítja a vitás ügyek rendezését, hozzájárulva a jobb cash flow fenntartásához.
+
+### Hogyan működött eddig
+Eddig a meglévő fizetési/visszatérítési módszert használta, és a fizetési átjárótól azonnali (milliszekundumokon belüli) visszaigazolást kapott arról, hogy a kérelmet feldolgozásra elfogadták. A visszatérítés állapotát fizetési/állapotkéréssel ellenőrizhette. Az első visszatérítésnél az állapot 8-ról (elszámolva) 10-re (visszaadva) változott, miután a visszatérítést feldolgozták.
+
+Az első visszatérítés után azonban további állapotváltozás nem volt elérhető, így nem tudta ellenőrizni, hogy a további visszatérítéseket valóban feldolgozták-e.
+
+### Mi változik
+Amikor a fizetési/visszatérítési módszert hívja meg, mostantól valamivel tovább kell várnia az eredményre, mivel a kérést a kártyakibocsátó dolgozza fel.
+Az átjáró válasza továbbra is gyors lesz, de a végső eredmény általában 3–7 másodpercet vesz igénybe, és ritka, nagy terhelésű esetekben akár 32 másodpercet is.
+### ### Műszaki hibák
+Ha az HTTP-állapotkód 500–599 között van, és a resultCode értéke 900, ez műszaki hibát jelez.
+Ilyen esetekben célszerű megismételni a visszatérítési kísérletet.
+A probléma oka lehet a rendszer ideiglenes elérhetetlensége vagy a kapcsolat megszakadása. Javasoljuk, hogy egy kis idő elteltével (pl. 1 óra múlva) próbálja meg újra a visszatérítési kérelmet.
+### ### Üzleti hibák
+Ha a HTTP-állapotkód 200–299 között van, és a resultCode értéke 190, ez üzleti hibára utal.
+Ezek általában kibocsátói elutasítások, és a tapasztalatok szerint az újrapróbálkozások is elutasításra kerültek.
+Ezért azt javasoljuk, hogy csak egy további kísérletet tegyen. Ha ez a kísérlet is sikertelen, a visszatérítést a fizetési átjárón kívül kell rendeznie.
+
 
 ### Elfogadhatunk EUR fizetéseket? 
 
