@@ -26,12 +26,12 @@ Ezekkel a változásokkal az ügyfelek azonnal megtudják, hogy online visszaté
 
 Kérjük, vegye figyelembe, hogy az ügyfelek több visszatérítési kísérletet is benyújthatnak. Ha egy kérelmet technikai okok miatt utasítanak el (pl. ideiglenes szolgáltatáshiány, időtúllépés, hálózati problémák), indokolt az újbóli kísérlet.
 
-Ha azonban a visszatérítést üzleti okok miatt utasítják el, a további kísérletek nem segítenek. Ezért üzleti hiba esetén legfeljebb egy további kísérletet javaslunk. Ha a második kísérletet is elutasítják, a visszatérítést a fizetési átjárón kívül kell kezelni.
+Ha azonban a visszatérítést üzleti okok miatt utasítják el, a további kísérletek nem segítenek. Ezért üzleti hiba esetén legfeljebb egy további kísérletet javaslunk. Ha a második kísérletet is elutasítják, a visszatérítést a fizetési felületen (VPos-on) kívül kell kezelni/rendezni.
 
 A kereskedő szempontjából az azonnali döntés egyértelműséget biztosít a visszatérítés állapotáról, kiküszöböli a felesleges manuális lépéseket és csökkenti a hibák kockázatát. Ez javítja a belső hatékonyságot és felgyorsítja a vitás ügyek rendezését, hozzájárulva a jobb cash flow fenntartásához.
 
 ### Hogyan működött eddig
-Eddig a meglévő fizetési/visszatérítési módszert használta, és a fizetési átjárótól azonnali (milliszekundumokon belüli) visszaigazolást kapott arról, hogy a kérelmet feldolgozásra elfogadták. A visszatérítés állapotát fizetési/állapotkéréssel ellenőrizhette. Az első visszatérítésnél az állapot 8-ról (elszámolva) 10-re (visszaadva) változott, miután a visszatérítést feldolgozták.
+Eddig a meglévő fizetési/visszatérítési módszert használta, és a fizetési felülettől azonnali (milliszekundumokon belüli) visszaigazolást kapott arról, hogy a kérelmet feldolgozásra elfogadták. A visszatérítés állapotát fizetési/állapotkéréssel ellenőrizhette. Az első visszatérítésnél az állapot 8-ról (elszámolva) 10-re (visszaadva) változott, miután a visszatérítést feldolgozták.
 
 Az első visszatérítés után azonban további állapotváltozás nem volt elérhető, így nem tudta ellenőrizni, hogy a további visszatérítéseket valóban feldolgozták-e.
 
@@ -45,7 +45,7 @@ A probléma oka lehet a rendszer ideiglenes elérhetetlensége vagy a kapcsolat 
 ### ### Üzleti hibák
 Ha a HTTP-állapotkód 200–299 között van, és a resultCode értéke 190, ez üzleti hibára utal.
 Ezek általában kibocsátói elutasítások, és a tapasztalatok szerint az újrapróbálkozások is elutasításra kerültek.
-Ezért azt javasoljuk, hogy csak egy további kísérletet tegyen. Ha ez a kísérlet is sikertelen, a visszatérítést a fizetési átjárón kívül kell rendeznie.
+Ezért azt javasoljuk, hogy csak egy további kísérletet tegyen. Ha ez a kísérlet is sikertelen, a visszatérítést a fizetési felületen (vpos-on) kívül kell rendeznie.
 
 
 ### Elfogadhatunk EUR fizetéseket? 
