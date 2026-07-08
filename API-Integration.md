@@ -263,7 +263,7 @@ Return code list <a name="operation-return-code">&nbsp;</a>
 |160	|**Payment method disabled** (the operation is not allowed, the merchant must contractually request the settings)
 |170	|**Payment method unavailable** (unavailability of the method provider, the service is not available at this time)
 |180	|**Operation not allowed** (unauthorised operation)
-|190	|**Payment method error** (processing error at method provider)
+|190	|**Payment method error** (processing error at method provider, transaction is declined by the issuer bank)
 |700	|**Oneclick template not found** (OneClick template has not been found)
 |710	|**Oneclick template payment expired** (OneClick the template has not been used for more than 13 months, the payment has expired)
 |720	|**Oneclick template card expired** (the card for the OneClick template has expired)
