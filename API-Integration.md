@@ -2,7 +2,8 @@ For the development and integration of the solution, a test payment gateway for 
 
 Migration to the production environment (after approval of the solution by the bank) can be achieved by replacement of the test keys with the production keys and redirecting api to https://api.khpos.hu/.
 
-
+The IP address behind **api.khpos.hu** or **api.sandbox.khpos.hu** may change from time to time. Therefore, please always use **api.khpos.hu** or **api.sandbox.khpos.hu** to access our services and do not rely on the underlying IP address.
+Using the hostname ensures uninterrupted service in the event of infrastructure or network changes.
 
 > **Authorisation restrictions in the integration environment**
 > 
