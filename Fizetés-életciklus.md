@@ -13,7 +13,7 @@ A tranzakció életciklusa <a name="trx-life-cycle">&nbsp;</a>
 ---
 **A fizetési tranzakciók** több lépésből állnak, amelyek mindegyikét befolyásolja a kereskedő, a vevő, valamint a fizetési kártya státusza. A következő ábra bemutatja a teljes életciklust, a fizetés kezdeményezésétől a fizetés teljesüléséig, beleértve a kereskedő által kezdeményezett további lehetséges státuszokra is. A részletes leírás az ábra alatt található:
 
-[[img/hu_HU/state-transitions-hu.png | height=662px]]
+[[img/hu_HU/state-transitions-v2-hu.png | height=662px]]
 
 **1) Fizetés kezdeményezése / Payment initiated** – ez a tranzakció kezdeti státusza a [`payment/init`](Basic-Methods#payment-init-operation) fizetési mód meghívását követően. Amennyiben a payment/init sikeres, a vevőnek várnia kell, amíg átirányítják a webshop oldaláról a fizetőoldalra / payment gateway-re. Amennyiben a tranzakció kezdeményezése sikertelen, például azért, mert a vevő helytelen adatokat adott meg, vagy a kereskedő nem jogosult ilyen művelet végrehajtására, a fizetési igény [6) Fizetés visszautasítva / Payment denied](Fizetés-életciklus#payment-denied-state) fizetés elutasítva státuszúvá változik.
 
