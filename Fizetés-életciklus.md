@@ -15,6 +15,10 @@ A tranzakció életciklusa <a name="trx-life-cycle">&nbsp;</a>
 
 [[img/hu_HU/state-transitions-v2-hu.png | height=662px]]
 
+Az első visszatérítés esetén a tranzakció állapota _8-Fizetés teljesítve_-ről _9-Visszatérítés feldolgozása_ állapotra változik (a); ha az engedélyezés sikeres, az állapot _10-Fizetés visszautalva_ állapotra változik (b). Ha a visszatérítést elutasítják, a tranzakció állapota visszatér a _8-Fizetés teljesítve_ állapotra (c). A kártyakibocsátó által a visszatérítés elutasítását [a leírás](https://github.com/khpos/Payment-gateway_HU/wiki/GY%C3%8DK#%C3%A9rtes%C3%ADt%C3%A9s-a-visszat%C3%A9r%C3%ADt%C3%A9s-kezel%C3%A9s-v%C3%A1ltoz%C3%A1s%C3%A1r%C3%B3l) szerint jelzik.
+
+A második vagy az azt követő visszatérítés esetén a tranzakció állapota _10-Fizetés visszautalva_-ról _9-Visszatérítés feldolgozása_ állapotra változik (d); az engedélyezés befejezése után az állapot visszaváltozik _10-Fizetés visszautalva_-ra (b). A kártyakibocsátó által a visszatérítés elutasítását a [leírás](https://github.com/khpos/Payment-gateway_HU/wiki/GY%C3%8DK#%C3%A9rtes%C3%ADt%C3%A9s-a-visszat%C3%A9r%C3%ADt%C3%A9s-kezel%C3%A9s-v%C3%A1ltoz%C3%A1s%C3%A1r%C3%B3l) szerint jelzik.
+
 **1) Fizetés kezdeményezése / Payment initiated** – ez a tranzakció kezdeti státusza a [`payment/init`](Basic-Methods#payment-init-operation) fizetési mód meghívását követően. Amennyiben a payment/init sikeres, a vevőnek várnia kell, amíg átirányítják a webshop oldaláról a fizetőoldalra / payment gateway-re. Amennyiben a tranzakció kezdeményezése sikertelen, például azért, mert a vevő helytelen adatokat adott meg, vagy a kereskedő nem jogosult ilyen művelet végrehajtására, a fizetési igény [6) Fizetés visszautasítva / Payment denied](Fizetés-életciklus#payment-denied-state) fizetés elutasítva státuszúvá változik.
 
 **2) Fizetés folyamatban / Payment in progress** – a státusz miután a vevő átirányításra került a payment gateway-re / fizetőoldalra. A háttérben számos fizetési lépés zajlik, ezek azonban rejtve maradnak a kereskedők előtt, mivel őket kizárólag az eredmény érdekli. Az eredmény a következő lehet: 
